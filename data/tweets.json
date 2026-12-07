@@ -1,0 +1,295 @@
+{
+  "handles": [
+    "justinsuntron",
+    "elonmusk"
+  ],
+  "updatedAt": "2026-12-07T00:30:26.013Z",
+  "meta": {
+    "lastRun": "2026-12-07T00:30:26.014Z",
+    "addedThisRun": 2,
+    "totalTweets": 22,
+    "sources": [
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
+        "ok": true,
+        "status": 0,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
+        "ok": true,
+        "status": 0,
+        "note": ""
+      }
+    ],
+    "possibleGap": false,
+    "gapDetail": [],
+    "runs": 16
+  },
+  "tweets": [
+    {
+      "id": "2129732693239984165",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129732693239984165",
+      "publishedAt": 1796602817000,
+      "text": "Gates talks nonsense",
+      "quoteAuthor": "DataRepublican (small r)",
+      "quoteText": "🚨🚨PROJECTION: Bill Gates says DOGE didn’t read the grants. Turns out, he didn’t.🚨\n\nImagine my surprise when I started researching the Gates Foundation and found out that Bill Gates’s go-to example of DOGE incompetence was condoms in Mozambique.\n\nGuess what? I am the source of the Mozambique grant story. In a couple of minutes, Gates got a bunch of basic facts wrong:\n\n•That DOGE was involved\n•That a mix-up happened at all at the White House\n•That the award was cancelled (it wasn’t)\n•That there wasn’t actually money going to reproductive health in the Gaza Strip, which @Oilfield_Rando found\n\nGates exhibits the exact same incompetence he alleges of DOGE. It’s all projection.\n\nPlease correct the record, @BillGates. And while at it, @NickKristof please retract your post on this claim.",
+      "mediaCount": 0,
+      "firstSeenAt": 1796603424512
+    },
+    {
+      "id": "2129718744012218491",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129718744012218491",
+      "publishedAt": 1796599491000,
+      "text": "This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable!\n\nThe prices we are being offered are eye-wateringly high. Feels almost wrong.",
+      "quoteAuthor": "Gavin Baker",
+      "quoteText": "Training spend is going to accelerate given these loss curves even if the cost of the final pretraining run asymptotes to zero.\n\nThe expense is not in the final run, it’s in all of the experimentation and ablation to get there. Experiments drive AI progress and experiments are compute intensive. RSI is going to amplify all of this by massively amplifying the number of experiments that labs can/should run.\n\nThe ROI on training is going up and spend is following.\n\nHence Elon seeing rental prices for large coherent GPU clusters increase rapidly.",
+      "mediaCount": 0,
+      "firstSeenAt": 1796603424512
+    },
+    {
+      "id": "2129706654359036267",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129706654359036267",
+      "publishedAt": 1796596609000,
+      "text": "Be sure to claim your child’s account!\n\nHoping to be able to distribute the first SpaceX shares within a week or so.\n\nThen another SpaceX share from me personally as soon as my lockup expires in June next year.",
+      "quoteAuthor": "Brad Gerstner",
+      "quoteText": "Update: 3 MILLION kids 530A | Trump Accts claimed in last 7 days.  Huge bi-partisan momentum.  Every parent wants their kid’s shares of @SpaceX for Christmas. Download app or claim at https://trumpaccount.com. Every child a shareholder in America!  🇺🇸🤍🚀",
+      "mediaCount": 0,
+      "firstSeenAt": 1796598480719
+    },
+    {
+      "id": "2129705065392832542",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129705065392832542",
+      "publishedAt": 1796596230000,
+      "text": "Vindication",
+      "quoteAuthor": "周周聊搞钱",
+      "quoteText": "🚨突发！大反转！老黄危机解除！\n\n3天前，国会山还在喊着要把老黄送进监狱； 今天，美国司法部长直接在全美王牌节目里给英伟达发了“良民证”！\n\n前两天，舆论场简直要把老黄生吞活剥。先是传出被司法部传唤，接着老黄在听证会上实话实说了一句“我不否认存在走私”，伊丽莎白·沃伦这帮政客立刻扑上来喊着要公诉，恨不得把引领 AI 时代的天才当成罪犯按在地上摩擦。\n\n结果在 NBC 王牌节目《Meet the Press》上，主持人直球拷问司法部长托德·布兰奇：“看过听证会了，你觉得黄仁勋违法了吗？”\n\n布兰奇直接一盆冰水，把国会山浇了个透心凉：\n\n原来司法部查的根本不是英伟达，而是倒卖服务器的走私犯，所谓“传唤”只是请老黄协助查案！\n\n更离谱的是，遵守法规本是下游公司的义务，走私分子为了绕过审查，不仅伪造文件，甚至拿完全造假的照片去骗英伟达，假装自己绝对合规。\n\n听听这有多荒唐：老黄踏踏实实做产品、搞合规，被人拿假照片骗得团团转，自己才是冤大头；政客不抓骗子，反倒揪着受害者喊打喊杀！\n\n最后，布兰奇当着全美镜头一锤定音：“我们没有证据表明英伟达违反美国刑法。他们是一家负责任的良好企业公民，该配合的都做到了。”\n\n真是太解气了！华盛顿管不住黑产走私，就专挑科技天才演戏赚流量。好在司法部没跟着发疯，一巴掌拍碎了这场政治闹剧。\n\n想靠泼脏水把老黄拉下马？这回彻底踢到铁板了！",
+      "mediaCount": 0,
+      "firstSeenAt": 1796598480719
+    },
+    {
+      "id": "2129704773683388520",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129704773683388520",
+      "publishedAt": 1796596160000,
+      "text": "275X is a big number",
+      "quoteAuthor": "Kane 謝凱堯",
+      "quoteText": "\"we're not going to pit racial groups against each other\"\n\nGreat! That would be awesome. Which group is the one not getting with the program?",
+      "mediaCount": 0,
+      "firstSeenAt": 1796598480719
+    },
+    {
+      "id": "2129691375545303187",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129691375545303187",
+      "publishedAt": 1796592966000,
+      "text": "Grok Bot can preheat your oven for you while you’re on your way home",
+      "quoteAuthor": "Katie Miller",
+      "quoteText": "I can now control my kitchen appliances from Grok @Bot.\n\nWith one text, I can turn the oven on and it alerts me when it’s preheated.\n\nIn the mornings, I text the bot so the oven is ready when I come downstairs.\n\nI set a nightly routine so it preheats at the same time every night for dinner. With four kids and lots of chaos, it helps keep everything running on time.",
+      "mediaCount": 0,
+      "firstSeenAt": 1796598480719
+    },
+    {
+      "id": "2129594694841819165",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2129594694841819165",
+      "publishedAt": 1796569915000,
+      "text": ". @monero 0 fees on @Poloniex",
+      "quoteAuthor": "Poloniex Exchange",
+      "quoteText": "🚨 ZERO TRADING FEES ON $XMR ARE NOW LIVE ON POLONIEX! 🔥\n\nSome call it principle. Others call it good policy. We call it ZERO trading fees!\n\n@monero, we’re officially in the club. 💚\n\n🪧https://poloniex.com/trade/XMR_USDT",
+      "mediaCount": 0,
+      "firstSeenAt": 1796598479083
+    },
+    {
+      "id": "2129507934644396418",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129507934644396418",
+      "publishedAt": 1796549230000,
+      "text": "Colossus 2 will be ~double that number within ~30 days",
+      "quoteAuthor": "Tesla Owners Silicon Valley",
+      "quoteText": "Colossus 2 is the largest AI data center in the world.\n\n1,246 MW of IT power, ahead of Amazon's New Carlisle campus at 1,037 MW and OpenAI's Stargate Abilene at 824 MW.\n\nSource: Epoch AI\nhttps://epoch.ai/data/ai-data-centers/directory/colossus-2",
+      "mediaCount": 0,
+      "firstSeenAt": 1796554821361
+    },
+    {
+      "id": "2129481901467488282",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129481901467488282",
+      "publishedAt": 1796543023000,
+      "text": "True",
+      "quoteAuthor": "tetsuo",
+      "quoteText": "Bitcoin is EXTREMELY safe.\n\nBitcoin's keyspace is about 10^77.\nEvery miner on Earth combined does roughly 10^21 hashes a second. Aim all of it at one key and you wait 10^48 years. The universe is 10^10 years old.\n\nThe best known shortcut still costs 2^128 operations meaning it would take about 10 billion years. For one key.\n\n\"But quantum.\" The attack needs 1,200+ error-corrected qubits. The best machines have 100 and a signature upgrade is a trivial migration.\n\nCoins get stolen through leaked keys, bad randomness, and exchanges. Never through the math.",
+      "mediaCount": 0,
+      "firstSeenAt": 1796544017936
+    },
+    {
+      "id": "2129478288037089565",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129478288037089565",
+      "publishedAt": 1796542162000,
+      "text": "Checkmate 🤣🤣",
+      "quoteAuthor": "SMX 🇺🇸",
+      "quoteText": "That funniest moment when Elon Musk had the funniest idea to test if SNL was actually live\n\n“Is Saturday Night Live really live, or is there a delay? Well, tonight… we’re gonna find out. And the way I’ll do it is by taking my… “🫢🤣",
+      "mediaCount": 0,
+      "firstSeenAt": 1796544017936
+    },
+    {
+      "id": "2129476414072402287",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129476414072402287",
+      "publishedAt": 1796541715000,
+      "text": "Payola",
+      "quoteAuthor": "Liz Churchill",
+      "quoteText": "Bill Gates handed $166,216,526 to 59 media outlets…\n\nThey're not journalists…\nThey're on Bill Gates' payroll…\nThat’s NOT charity…\nTHIS is a PR department…",
+      "mediaCount": 0,
+      "firstSeenAt": 1796544017936
+    },
+    {
+      "id": "2129475674222317961",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129475674222317961",
+      "publishedAt": 1796541539000,
+      "text": "Yeah",
+      "quoteAuthor": "Brivael Le Pogam",
+      "quoteText": "USAID was the GATES Foundation.",
+      "mediaCount": 0,
+      "firstSeenAt": 1796544017936
+    },
+    {
+      "id": "2129290161989042477",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129290161989042477",
+      "publishedAt": 1796497309000,
+      "text": "Super Heavy",
+      "quoteAuthor": "SpaceX",
+      "quoteText": "Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida",
+      "mediaCount": 0,
+      "firstSeenAt": 1796522626228
+    },
+    {
+      "id": "2129282899773960357",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129282899773960357",
+      "publishedAt": 1796495578000,
+      "text": "Try 𝕏 Money. It is secure and awesome.",
+      "quoteAuthor": "X Money",
+      "quoteText": "X Money is post-quantum ready, with browser connections over TLS 1.3 only, X25519MLKEM768 key exchange (protecting traffic from future decryption), and P-384 certificates that align with interim NSA guidance.",
+      "mediaCount": 0,
+      "firstSeenAt": 1796522626228
+    },
+    {
+      "id": "2129280423226380508",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129280423226380508",
+      "publishedAt": 1796494987000,
+      "text": "Did a walkthrough of SpaceX Colossus 1 & 2 last night and then our Duke powerplant & Colossus 2 again this morning. They look amazing!\n\nMassive thank you to the SpaceX team and contractors who are doing amazing work setting world speed records bringing an incredible amount of compute online!! ❤️❤️🦾🦾\n\nThank you also to Tennessee, Mississippi, and especially Memphis and Southaven for your support.\n\nWe will make sure that our supercomputer clusters are a significant long-term asset for your communities. This is both the right thing to do and the only way that we would ever deserve your support.",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1796522626228
+    },
+    {
+      "id": "2129272563310239873",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2129272563310239873",
+      "publishedAt": 1796493113000,
+      "text": "Next year will be even bigger",
+      "quoteAuthor": "Nima Owji",
+      "quoteText": "WHAT FEATURES DID X AND XAI (SPACEXSI) ADD IN 2026?\n\nLET’S TAKE A LOOK!",
+      "mediaCount": 0,
+      "firstSeenAt": 1796522626228
+    },
+    {
+      "id": "2129229311383314704",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2129229311383314704",
+      "publishedAt": 1796482801000,
+      "text": "USDT on TRON, with @Aave and @StaniKulechov. 🔻",
+      "quoteAuthor": "TRON DAO",
+      "quoteText": "https://x.com/i/article/2128242545654419456",
+      "mediaCount": 0,
+      "firstSeenAt": 1796521393955
+    },
+    {
+      "id": "2129202881912094804",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2129202881912094804",
+      "publishedAt": 1796476500000,
+      "text": "Priority is separate. #JustinSunPrize",
+      "quoteAuthor": "The Justin Sun Prize",
+      "quoteText": "Priority for a mathematical solution and a Lean formalization is decided separately.\n\nBeing first to solve a problem does not establish priority for its formalization, and the reverse does not hold either.\n\n#JustinSunPrize FAQ 👇\nhttps://www.hejustinsun.com/prize/faq",
+      "mediaCount": 0,
+      "firstSeenAt": 1796521393955
+    },
+    {
+      "id": "2129168879343837570",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2129168879343837570",
+      "publishedAt": 1796468393000,
+      "text": "November on TRON. 🔻",
+      "quoteAuthor": "TRON DAO",
+      "quoteText": "TRON continues to expand its role as public blockchain infrastructure for stablecoin transfers, payments, and financial applications.\n\nNovember highlighted new integrations, greater accessibility, and ecosystem developments.\n\nHere’s your monthly recap 👇",
+      "mediaCount": 0,
+      "firstSeenAt": 1796521393955
+    },
+    {
+      "id": "2129155841433698608",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2129155841433698608",
+      "publishedAt": 1796465285000,
+      "text": "TRON is building a new world with small step!",
+      "quoteAuthor": "Φ",
+      "quoteText": "Looks like @TRON_INC is the only crypto treasury company not in total free fall. 👀 Glad that this is the only one that I'm holding 😂 @justinsuntron @trondao",
+      "mediaCount": 0,
+      "firstSeenAt": 1796521393955
+    },
+    {
+      "id": "2125797463047258119",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2125797463047258119",
+      "publishedAt": 1795664585000,
+      "text": "Every child in America will receive two SpaceX shares, one from the company and one from me personally",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1796522626228
+    },
+    {
+      "id": "1905324113851547790",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/1905324113851547790",
+      "publishedAt": 1743099642000,
+      "text": "From a visionary to a global force — honored to be featured on Forbes as Crypto’s Billionaire Barker. TRON’s journey continues, powering a global payment system with 300 million users and counting. Decentralization will prevail.",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1796521393955
+    }
+  ]
+}

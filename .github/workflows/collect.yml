@@ -1,0 +1,73 @@
+name: collect
+
+# 每天 8 次（每 3 小时）在 GitHub 的境外网络里抓 X 帖子，落盘 data/tweets.json。
+# 本机（国内）直连 x.com 被墙，这一步就是为了拿到干净的数据。
+# 之所以要 8 次：RSSHub 单次只回最近约 5 条，马斯克属于爆发式发帖（实测 70 分钟内连发 4 条），
+# 次数太少会漏掉两轮之间的帖子。
+on:
+  schedule:
+    # GitHub cron 一律按 UTC 解释，目标时间是中国时间（UTC+8），即 UTC 减 8 小时：
+    #   01:00 CST = 17:00 UTC 前一天     04:00 CST = 20:00 UTC 前一天
+    #   07:00 CST = 23:00 UTC 前一天     10:00 CST = 02:00 UTC
+    #   13:00 CST = 05:00 UTC            16:00 CST = 08:00 UTC
+    #   19:00 CST = 11:00 UTC            22:00 CST = 14:00 UTC
+    - cron: '0 17,20,23,2,5,8,11,14 * * *'
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: '重建全部按天归档（archive/*.txt）'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+
+      - name: setup node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: collect tweets
+        id: collect
+        continue-on-error: true
+        run: node collect.mjs
+        env:
+          ARCHIVE_BACKFILL: ${{ inputs.backfill }}
+
+      - name: 提交数据（即使采集失败也提交，保留心跳避免 60 天自动停用）
+        if: always()
+        run: |
+          set -e
+          mkdir -p data
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > data/heartbeat.txt
+          git config user.name "x-post-relay-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/tweets.json data/heartbeat.txt
+          if [ -d archive ]; then git add archive; fi
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: 采集更新 $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git pull --rebase --autostash || true
+            git push
+          fi
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 采集失败则让工作流标红
+        if: always() && steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::本轮所有数据源都抓取失败，见上方日志"
+          exit 1
