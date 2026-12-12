@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-12T16:04:15.328Z",
+  "updatedAt": "2026-12-12T20:07:37.873Z",
   "meta": {
-    "lastRun": "2026-12-12T16:04:15.328Z",
-    "addedThisRun": 0,
-    "totalTweets": 30,
+    "lastRun": "2026-12-12T20:07:37.873Z",
+    "addedThisRun": 4,
+    "totalTweets": 34,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -30,9 +30,57 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 21
+    "runs": 22
   },
   "tweets": [
+    {
+      "id": "2131818281640001606",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2131818281640001606",
+      "publishedAt": 1797100060000,
+      "text": "Funny 😂",
+      "quoteAuthor": "Matt Walsh",
+      "quoteText": "“The rich” are not the ones stomping your head into the pavement",
+      "mediaCount": 0,
+      "firstSeenAt": 1797106056373
+    },
+    {
+      "id": "2131816697417924914",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2131816697417924914",
+      "publishedAt": 1797099682000,
+      "text": "Most powerful vehicle of any kind ever made by humans",
+      "quoteAuthor": "SpaceX",
+      "quoteText": "Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16",
+      "mediaCount": 0,
+      "firstSeenAt": 1797106056373
+    },
+    {
+      "id": "2131804590106431526",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2131804590106431526",
+      "publishedAt": 1797096795000,
+      "text": "Before buying things for your business or home, ask Grok @Bot to research the best products and prices.\n\nIt will save you thousands of dollars immediately.",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1797106056373
+    },
+    {
+      "id": "2131796049769513259",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2131796049769513259",
+      "publishedAt": 1797094759000,
+      "text": "Nothing is sacred to SI 😂",
+      "quoteAuthor": "Elessar | 𐱅𐰇𐰼𐰜 🇹🇷 🇪🇸",
+      "quoteText": "589 year old Gollum is suing Frodo Baggins over a ring. Unfortunately for both of them Judge Judy has read the paperwork",
+      "mediaCount": 0,
+      "firstSeenAt": 1797106056373
+    },
     {
       "id": "2131700189425766689",
       "handle": "justinsuntron",
