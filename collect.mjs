@@ -30,15 +30,16 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const KEEP = 600; // 两个账号、每天 8 次采集，600 条约覆盖最近 5-7 天
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-const RSSHUB_BASES = [
+// 2026-12-12：公共实例大多没配 Twitter token，/twitter/user 会 503/403/404（实测 GitHub runner 上全部失败）。
+// 实测 hub.slarker.me 可用（返回最近 5 条），放最前；其余保留作兜底。
+// 以后某实例挂了，可不动代码，用仓库变量 RSSHUB_BASES（逗号分隔）覆盖。
+const RSSHUB_BASES = (process.env.RSSHUB_BASES || [
+  'https://hub.slarker.me',
   'https://rsshub.ktachibana.party',
   'https://rsshub.rssforever.com',
   'https://rsshub.liumingye.cn',
   'https://rsshub.app',
-  'https://rsshub.pseudoyu.com',
-  'https://rsshub.owo.nz',
-  'https://rss.shab.fun',
-];
+].join(',')).split(',').map((s) => s.trim()).filter(Boolean);
 
 const NITTER_BASES = [
   'https://nitter.net',
