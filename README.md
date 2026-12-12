@@ -38,16 +38,16 @@ GitHub Actions（本仓库，每天 8 次）
 ## 手动触发
 
 ```bash
-gh workflow run collect.yml -R alex990077-rgb/x-post-watch
-gh workflow run collect.yml -R alex990077-rgb/x-post-watch -f backfill=true
-gh run list -R alex990077-rgb/x-post-watch --limit 10
+gh workflow run collect.yml -R alexking9900/x-post-watch
+gh workflow run collect.yml -R alexking9900/x-post-watch -f backfill=true
+gh run list -R alexking9900/x-post-watch --limit 10
 ```
 
 ## 观察定时是否生效
 
 ```bash
 # 只看 schedule 触发的运行
-gh run list -R alex990077-rgb/x-post-watch --limit 30 --json event,createdAt,conclusion \
+gh run list -R alexking9900/x-post-watch --limit 30 --json event,createdAt,conclusion \
   --jq '.[] | select(.event=="schedule") | "\(.createdAt) \(.conclusion)"'
 ```
 
