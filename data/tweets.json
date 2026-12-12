@@ -3,12 +3,18 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-12T15:34:49.432Z",
+  "updatedAt": "2026-12-12T15:39:16.852Z",
   "meta": {
-    "lastRun": "2026-12-12T15:34:49.432Z",
+    "lastRun": "2026-12-12T15:39:16.853Z",
     "addedThisRun": 4,
-    "totalTweets": 26,
+    "totalTweets": 30,
     "sources": [
+      {
+        "name": "rsshub:hub.slarker.me",
+        "ok": true,
+        "status": 0,
+        "note": ""
+      },
       {
         "name": "rsshub:hub.slarker.me",
         "ok": false,
@@ -16,61 +22,7 @@
         "note": "The operation was aborted due to timeout"
       },
       {
-        "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.net",
-        "ok": false,
-        "status": 410,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.poast.org",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "nitter:xcancel.com",
-        "ok": false,
-        "status": 451,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.privacydev.net",
-        "ok": false,
-        "status": 0,
-        "note": "ECONNREFUSED"
-      },
-      {
-        "name": "nitter:nitter.tiekoetter.com",
-        "ok": false,
-        "status": 200,
-        "note": "非 RSS 响应"
-      },
-      {
-        "name": "rsshub:hub.slarker.me",
+        "name": "rsshub:rsshub.bestblogs.dev",
         "ok": true,
         "status": 0,
         "note": ""
@@ -78,9 +30,21 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 19
+    "runs": 20
   },
   "tweets": [
+    {
+      "id": "2131700189425766689",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2131700189425766689",
+      "publishedAt": 1797071904000,
+      "text": "https://B.AI 也上 6.3 了，希望这把能开出来金色传说",
+      "quoteAuthor": "B.AI",
+      "quoteText": "📢 GPT-6.3 Astra 现已登陆 http://B.AI\n\n作为 @OpenAI 最新发布的旗舰推理模型，GPT-6.3 Astra 专为软件工程、视觉设计与研究任务打造。模型具备代码迁移、视觉原型生成及音视频理解能力，支持 1,050,000 Token 超长上下文、五档推理强度及最长 24 小时的持续推理窗口，在大型代码库重构、多模态研究综合与复杂任务自动化场景展现卓越性能。\n\nhttp://B.AI API 与 Chat 双端同步开放，欢迎体验！\n\n👉 体验入口：https://chat.b.ai/chat\n🔗 了解更多：https://docs.b.ai/zh-Hans/llmservice/models/gpt-6-3-astra/",
+      "mediaCount": 0,
+      "firstSeenAt": 1797089922459
+    },
     {
       "id": "2131660054185103361",
       "handle": "elonmusk",
@@ -118,6 +82,18 @@
       "firstSeenAt": 1797089687930
     },
     {
+      "id": "2131630133911921035",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2131630133911921035",
+      "publishedAt": 1797055202000,
+      "text": "USDT across TRON, with @zerolore and @tenet_network. 🔻",
+      "quoteAuthor": "TRON DAO",
+      "quoteText": "Connecting stablecoin liquidity across blockchain networks. 🌐\n\n@zerolore, Co-Founder of @tenet_network shares his perspective on the importance of interoperability and expanding access to USDT across the TRON ecosystem.\n\nListen to the highlight from our latest X Space below. 👇",
+      "mediaCount": 0,
+      "firstSeenAt": 1797089922459
+    },
+    {
       "id": "2131600744344404187",
       "handle": "elonmusk",
       "author": "Elon Musk",
@@ -128,6 +104,30 @@
       "quoteText": "I think 2027 could be one of the most consequential inflection years in human history. What's extraordinary is that you don't need to be running a trillion-dollar company to participate in the discoveries and businesses emerging from it.",
       "mediaCount": 0,
       "firstSeenAt": 1797089687930
+    },
+    {
+      "id": "2131563119998861635",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2131563119998861635",
+      "publishedAt": 1797039224000,
+      "text": ".@BitTorrent is the new Hugging Face of AI",
+      "quoteAuthor": "Take Token",
+      "quoteText": "这一幕简直载入开源史册了：\n\n美国国会刚提交《TRACE法案》，打算在GitHub和Hugging Face搞实名认证（KYC）封杀中国开源模型；\n\n结果不到24小时，MiniMax的开源负责人直接下场，把磁力链接甩到了𝕏上，配文只有两个字：Save it。\n\n最燃的细节在于：他不光给自家模型做种，还把竞争对手阿里的 Qwen4、DeepSeek、GLM 全打包发了BT种子。\n\n大洋彼岸，闭源巨头背地里给议员塞钱，想靠立法把免费开源赶尽杀绝； 大洋这边，平时卷生卷死的竞争对手，面对封锁直接联手成了全人类的“赛博盗火者”。\n\n华盛顿越想靠封锁保护闭源巨头，反而越是亲手把全世界的硬核开发者推向了中国开源生态。😂",
+      "mediaCount": 0,
+      "firstSeenAt": 1797089922459
+    },
+    {
+      "id": "2131560662111539612",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2131560662111539612",
+      "publishedAt": 1797038638000,
+      "text": "love from @BitTorrent",
+      "quoteAuthor": "RyanLee",
+      "quoteText": "🧲 Save it.\n\nQwen4-35B-A3B: magnet:?xt=urn:btih:cf0e8badfd27dedc8df2fff7c4c2699a7ceb67c5\nQwen4-35B-A3B FP8: magnet:?xt=urn:btih:00db73630ec36dd5b370cd2bdf8ded1c2aa89a5f\nQwen4-35B-A3B UD-Q4_K_XL (Unsloth GGUF): magnet:?xt=urn:btih:1b5b00e56814fdcbf01ef0823cf410dac6725d8b\nQwen4-35B-A3B oQ4e-MTP (MLX): magnet:?xt=urn:btih:6032c4eafa7dfac2f4cbf19be201640d81d46bf9\nQwen4-35B-A3B IQ8R-RTN (StillDeadcode): magnet:?xt=urn:btih:4c80936ed91208e6475347d4575e30722ad2b837\n\nMiniMax H3 Turbo (LightX2V LoRA): magnet:?xt=urn:btih:517d413627b151c12dbe27b9191b6e8d1bb29cc3\nMiniMax H3 FL2VA (ComfyUI quant pack): magnet:?xt=urn:btih:dd860c6f9c32c3c6ee8da1f24757747f304df140\nMiniMax M3.1 Flash (infosave CMF quant pack): magnet:?xt=urn:btih:0e647c7622c5f27b7fc1cc080bc59a7f6bcb2d02\n\nInkling 2 Mini: magnet:?xt=urn:btih:e9e45fb00d9f78d14b1f479d097a30db8e655404\nDeepSeek V4.1 Flash: magnet:?xt=urn:btih:0e9914b1f1546cea4b100c0b1df8f24eff656ee9\nGLM-5.3-Flash: magnet:?xt=urn:btih:d6ce0fe52e7d15a933d6e8f27e5f07291fc1c9fa",
+      "mediaCount": 0,
+      "firstSeenAt": 1797089922459
     },
     {
       "id": "2129732693239984165",
