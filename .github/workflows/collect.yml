@@ -1,17 +1,15 @@
 name: collect
 
-# 每天 8 次（每 3 小时）在 GitHub 的境外网络里抓 X 帖子，落盘 data/tweets.json。
+# 每天 3 次（中国时间 03:00 / 08:00 / 21:00）在 GitHub 的境外网络里抓 X 帖子，落盘 data/tweets.json。
 # 本机（国内）直连 x.com 被墙，这一步就是为了拿到干净的数据。
-# 之所以要 8 次：RSSHub 单次只回最近约 5 条，马斯克属于爆发式发帖（实测 70 分钟内连发 4 条），
-# 次数太少会漏掉两轮之间的帖子。
+# 注意：RSSHub 单次只回最近约 5 条，次数越少越可能漏掉两轮之间的帖子（02:00→08:00 的清晨空档）。
 on:
   schedule:
     # GitHub cron 一律按 UTC 解释，目标时间是中国时间（UTC+8），即 UTC 减 8 小时：
-    #   01:00 CST = 17:00 UTC 前一天     04:00 CST = 20:00 UTC 前一天
-    #   07:00 CST = 23:00 UTC 前一天     10:00 CST = 02:00 UTC
-    #   13:00 CST = 05:00 UTC            16:00 CST = 08:00 UTC
-    #   19:00 CST = 11:00 UTC            22:00 CST = 14:00 UTC
-    - cron: '0 17,20,23,2,5,8,11,14 * * *'
+    #   03:00 CST = 19:00 UTC 前一天
+    #   08:00 CST = 00:00 UTC
+    #   21:00 CST = 13:00 UTC
+    - cron: '0 0,13,19 * * *'
   workflow_dispatch:
     inputs:
       backfill:

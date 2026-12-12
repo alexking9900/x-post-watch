@@ -4,14 +4,14 @@ X（推特）指定账号的**定时自动抓取**仓库。与 `x-post-relay` �
 「GitHub Actions 自己的 `schedule` 能否可靠地按时自动触发」，不依赖任何本机计划任务。
 
 - 监控：`justinsuntron`（孙宇晨）、`elonmusk`（埃隆·马斯克）
-- 采集频率：每天 8 次（中国时间 01/04/07/10/13/16/19/22，cron 见 workflow）
+- 采集频率：每天 3 次（中国时间 **03:00 / 08:00 / 21:00**，cron 见 workflow）
 - 数据源：公共 RSSHub 实例的 `/twitter/user/:id`，多实例重试 + Nitter 兜底
 - 翻译：**不在本仓库做**，由本机 `x-watch.mjs` 用本地 Qwen 模型翻译后推送 Server酱
 
 ## 数据流
 
 ```
-GitHub Actions（本仓库，每天 8 次）
+GitHub Actions（本仓库，每天 3 次：03:00 / 08:00 / 21:00）
    └─ collect.mjs → RSSHub /twitter/user/:id
         ├─ data/tweets.json      程序接口（最近 600 条，滚动）
         ├─ archive/YYYY-MM-DD.txt 按天归档（英文原文，永久）
@@ -30,7 +30,7 @@ GitHub Actions（本仓库，每天 8 次）
 | 文件 | 说明 |
 |---|---|
 | `collect.mjs` | 采集脚本（零依赖 Node 20+）：多实例重试 + 二次转义 HTML 解析 + 并集合并 + 漏帖缺口检测 |
-| `.github/workflows/collect.yml` | 每天 8 次；失败标红；每次提交心跳防 60 天停用；支持 `backfill` 手动回填 |
+| `.github/workflows/collect.yml` | 每天 3 次（03:00/08:00/21:00）；失败标红；每次提交心跳防 60 天停用；支持 `backfill` 手动回填 |
 | `data/tweets.json` | 程序接口：最近 600 条，滚动覆盖 |
 | `archive/YYYY-MM-DD.txt` | 按天归档（英文），只增不改 |
 | `archive-zh/YYYY-MM-DD.txt` | 按天归档（中文），由本机翻译后推回 |
