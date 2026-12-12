@@ -3,13 +3,19 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-12T15:34:08.477Z",
+  "updatedAt": "2026-12-12T15:34:49.432Z",
   "meta": {
-    "lastRun": "2026-12-12T15:34:08.477Z",
-    "addedThisRun": 0,
-    "totalTweets": 22,
+    "lastRun": "2026-12-12T15:34:49.432Z",
+    "addedThisRun": 4,
+    "totalTweets": 26,
     "sources": [
       {
+        "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
         "name": "rsshub:rsshub.ktachibana.party",
         "ok": false,
         "status": 503,
@@ -32,24 +38,6 @@
         "ok": false,
         "status": 404,
         "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.pseudoyu.com",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "rsshub:rsshub.owo.nz",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "rsshub:rss.shab.fun",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
       },
       {
         "name": "nitter:nitter.net",
@@ -82,83 +70,65 @@
         "note": "非 RSS 响应"
       },
       {
-        "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.pseudoyu.com",
-        "ok": false,
+        "name": "rsshub:hub.slarker.me",
+        "ok": true,
         "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "rsshub:rsshub.owo.nz",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "rsshub:rss.shab.fun",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "nitter:nitter.net",
-        "ok": false,
-        "status": 410,
         "note": ""
-      },
-      {
-        "name": "nitter:nitter.poast.org",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "nitter:xcancel.com",
-        "ok": false,
-        "status": 451,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.privacydev.net",
-        "ok": false,
-        "status": 0,
-        "note": "ECONNREFUSED"
-      },
-      {
-        "name": "nitter:nitter.tiekoetter.com",
-        "ok": false,
-        "status": 200,
-        "note": "非 RSS 响应"
       }
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 18
+    "runs": 19
   },
   "tweets": [
+    {
+      "id": "2131660054185103361",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2131660054185103361",
+      "publishedAt": 1797062335000,
+      "text": "Kiko is great",
+      "quoteAuthor": "另一面",
+      "quoteText": "马斯克最怕SpaceX有一天也变成波音那样，又慢又没冲劲。\n\n但现在管SpaceX所有发射的副总裁，就是一个当年波音看不上的实习生。\n\n他叫基科·邓契夫，本科和研究生读的都是航空航天，然后拿到了梦寐以求的波音实习。\n可在波音没待多久，邓契夫就发现，公司的气氛沉闷又死板，好像不是他想要的。\n\n有一次，他去SpaceX找朋友玩，看见一群穿着大T恤，露着文身的年轻工程师，在拼命攻难关，他觉得自己和他们才是一路人。\n\n回到公司，邓契夫找到了波音一位副总裁，提议公司可以学学SpaceX的工作气氛，如果再不改，顶尖人才就要跑光了。\n\n没想到副总裁非常冷漠的回复他，波音公司不需要搞颠覆的人，比起顶尖人才，他们想要的是能踏踏实实长期干下去的员工。\n\n邓契夫听完很失望，立刻就递了辞呈。\n\n辞职后，他就去了SpaceX应聘，那时候SpaceX招工程师，马斯克每个都要亲自面。\n面试约在下午3点，可马斯克临时有事，所以就让他改天再来。\n\n但邓契夫没有走，在马斯克的隔间外面一坐就是5个小时，晚上8点终于见上了马斯克的面。\n\n他跟马斯克讲了自己的经历，也讲了自己在波音怎么被泼冷水。\n马斯克招人一向看态度胜过简历，他要的就是这种拼了命也想干成事的人。\n于是他当场就拍板录用了这个小伙子，那是2010年。\n\n事实证明，马斯克没看走眼。\n马斯克最怕SpaceX变慢，而邓契夫这些年干的，就是让发射越来越快。\n\n邓契夫从做电池干起，后来管龙飞船的地面操作，2020年接手了SpaceX所有的发射和回收，2022年当上了管发射的副总裁。\n他接手那年，SpaceX一年发射26次，去年猎鹰9号发射了165次，差不多两天一次，占了全世界火箭发射的一半多。\n\n2022年，佛州那个发射台两次发射之间最快也要隔8天，今年1月被压到了45个小时，上个月在加州又压到了32个小时，他说下一个目标是24个小时。\n\n而波音的飞船，2024年把两名宇航员困在了空间站上，最后还是SpaceX的龙飞船去把他们接回了家。\n\n上周六，邓契夫在X上说，佛州的星舰发射台建好了，随时可以发射。\n当年那个被波音看不上的实习生，正准备把世界上最大的火箭，从佛州送上天。",
+      "mediaCount": 0,
+      "firstSeenAt": 1797089687930
+    },
+    {
+      "id": "2131659360837529719",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2131659360837529719",
+      "publishedAt": 1797062170000,
+      "text": "Yes",
+      "quoteAuthor": "DogeDesigner",
+      "quoteText": "Just a reminder on the USAID cuts:\n\nOnly the fraudulent parts were cut. Anything found even slightly useful was transferred to the State Department, not deleted.\n\nDon’t trust the narrative the media is pushing.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797089687930
+    },
+    {
+      "id": "2131656444990640444",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2131656444990640444",
+      "publishedAt": 1797061475000,
+      "text": "Tesla Reality View is so beautiful",
+      "quoteAuthor": "Electric CyberFarmer (soon) 😳",
+      "quoteText": "WOW!  V15 has definitely improved the speed limit map data issue AND it will roll past a stop sign and stop at the correct place for visibility now like a human would instead of stopping creeping and stopping again!",
+      "mediaCount": 0,
+      "firstSeenAt": 1797089687930
+    },
+    {
+      "id": "2131600744344404187",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2131600744344404187",
+      "publishedAt": 1797048195000,
+      "text": "True",
+      "quoteAuthor": "Peter H. Diamandis, MD",
+      "quoteText": "I think 2027 could be one of the most consequential inflection years in human history. What's extraordinary is that you don't need to be running a trillion-dollar company to participate in the discoveries and businesses emerging from it.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797089687930
+    },
     {
       "id": "2129732693239984165",
       "handle": "elonmusk",
