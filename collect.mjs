@@ -35,6 +35,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 // 以后某实例挂了，可不动代码，用仓库变量 RSSHUB_BASES（逗号分隔）覆盖。
 const RSSHUB_BASES = (process.env.RSSHUB_BASES || [
   'https://hub.slarker.me',
+  'https://rsshub.bestblogs.dev',
   'https://rsshub.ktachibana.party',
   'https://rsshub.rssforever.com',
   'https://rsshub.liumingye.cn',
@@ -153,9 +154,16 @@ async function collectFor(handle) {
   const tweets = new Map();
   const srcStats = [];
   for (const base of RSSHUB_BASES) {
-    const r = await tryUrl(`rsshub:${base.replace(/^https?:\/\//, '')}`, `${base}/twitter/user/${encodeURIComponent(handle)}`, handle);
+    const r = await tryUrl(`rsshub:${base.replace(/^https?:\/\//, '')}`, `${base}/twitter/user/${encodeURIComponent(handle)}`, handle, 30000);
     srcStats.push({ name: r.name, ok: r.ok, status: r.status || 0, note: r.note || '' });
     if (r.ok) { for (const t of r.tweets) tweets.set(t.id, t); results.push(r); break; } // 一个 RSSHub 成功就够
+  }
+  if (!results.length) {
+    for (const base of RSSHUB_BASES.slice(0, 2)) {
+      const r = await tryUrl(`rsshub-retry:${base.replace(/^https?:\/\//, '')}`, `${base}/twitter/user/${encodeURIComponent(handle)}`, handle, 45000);
+      srcStats.push({ name: r.name, ok: r.ok, status: r.status || 0, note: r.note || '' });
+      if (r.ok) { for (const t of r.tweets) tweets.set(t.id, t); results.push(r); break; }
+    }
   }
   if (!results.length) {
     for (const base of NITTER_BASES) {
