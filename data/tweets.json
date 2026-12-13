@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-13T01:04:25.481Z",
+  "updatedAt": "2026-12-13T14:15:22.711Z",
   "meta": {
-    "lastRun": "2026-12-13T01:04:25.482Z",
-    "addedThisRun": 0,
-    "totalTweets": 34,
+    "lastRun": "2026-12-13T14:15:22.712Z",
+    "addedThisRun": 2,
+    "totalTweets": 36,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -30,9 +30,33 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 23
+    "runs": 24
   },
   "tweets": [
+    {
+      "id": "2131935989064978834",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2131935989064978834",
+      "publishedAt": 1797128123000,
+      "text": "今晚，我的团队与各地民众一同来到 Fort Hamilton Parkway 地铁站，向 Jacky Liang 致敬，缅怀他。\n\nJacky 是一个勤劳的厨师，是一个孝顺的儿子，也是一个慈爱的父亲。他有深爱他的家人，也有本该继续走下去的人生与光明的未来。\n\n他本该平安回家。\n\n现场每一份真挚的悼念、每一次彼此守望，都深深触动了我们。在悲痛中，我们更应携手站在一起，彼此关怀，也在不公发生时勇敢发声。\n\n此刻，我们牵挂着 Jacky 的家人、亲友，以及所有为他悲伤的人。\n\n愿 Jacky 被世人铭记。愿他的故事提醒我们以更多善意、理解与团结相待，让这份温暖穿过悲伤，继续传递下去。\n\n#JusticeForJacky #JackyLiangDay",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1797171319619
+    },
+    {
+      "id": "2131935921562132673",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2131935921562132673",
+      "publishedAt": 1797128107000,
+      "text": "Tonight, my team joined the community at Fort Hamilton Parkway station to honor and remember Jacky Liang.\n\nJacky was a chef, a son, and a father. He had a family who loved him and a future ahead of him.\n\nHe deserved to make it home.\n\nWe were deeply moved by the compassion, and solidarity of everyone who came to pay their respects. As we mourn Jacky’s loss, may we stand together, care for one another, and find the courage to speak up in the face of injustice.\n\nOur thoughts are with Jacky’s family, his loved ones, and all those mourning his loss.\n\nMay his memory inspire us to meet one another with greater kindness, understanding, and unity.\n\n#JusticeForJacky #JackyLiangDay",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1797171319619
+    },
     {
       "id": "2131818281640001606",
       "handle": "elonmusk",
