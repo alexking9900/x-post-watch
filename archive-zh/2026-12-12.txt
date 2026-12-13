@@ -1,0 +1,51 @@
+========== 2026-12-12  X 帖子归档（中文翻译版）==========
+账号：孙宇晨 @justinsuntron、埃隆·马斯克 @elonmusk　共 8 条
+说明：英文原文取自 GitHub 中继（Actions 在境外采集）；中文由本机本地模型翻译，机器译文仅供快速阅读
+
+--- 09:23  孙宇晨 @justinsuntron  id=2131560662111539612 ---
+【原文】love from @BitTorrent
+【中文】[object Object]
+【引用 @RyanLee】🧲 Save it. Qwen4-35B-A3B: magnet:?xt=urn:btih:cf0e8badfd27dedc8df2fff7c4c2699a7ceb67c5 Qwen4-35B-A3B FP8: magnet:?xt=urn:btih:00db73630ec36dd5b370cd2bdf8ded1c2aa89a5f Qwen4-35B-A3B UD-Q4_K_XL (Unsloth GGUF): magnet:?xt=urn:btih:1b5b00e56814fdcbf01ef0823cf410dac6725d8b Qwen4-35B-A3B oQ4e-MTP (MLX): magnet:?xt=urn:btih:6032c4eafa7dfac2f4cbf19be201640d81d46bf9 Qwen4-35B-A3B IQ8R-RTN (StillDeadcode): magnet:?xt=urn:btih:4c80936ed91208e6475347d4575e30722ad2b837 MiniMax H3 Turbo (LightX2V LoRA): magn
+【链接】https://x.com/justinsuntron/status/2131560662111539612
+
+--- 09:33  孙宇晨 @justinsuntron  id=2131563119998861635 ---
+【原文】.@BitTorrent is the new Hugging Face of AI
+【中文】[object Object]
+【引用 @Take Token】这一幕简直载入开源史册了： 美国国会刚提交《TRACE法案》，打算在GitHub和Hugging Face搞实名认证（KYC）封杀中国开源模型； 结果不到24小时，MiniMax的开源负责人直接下场，把磁力链接甩到了𝕏上，配文只有两个字：Save it。 最燃的细节在于：他不光给自家模型做种，还把竞争对手阿里的 Qwen4、DeepSeek、GLM 全打包发了BT种子。 大洋彼岸，闭源巨头背地里给议员塞钱，想靠立法把免费开源赶尽杀绝； 大洋这边，平时卷生卷死的竞争对手，面对封锁直接联手成了全人类的“赛博盗火者”。 华盛顿越想靠封锁保护闭源巨头，反而越是亲手把全世界的硬核开发者推向了中国开源生态。😂
+【链接】https://x.com/justinsuntron/status/2131563119998861635
+
+--- 12:03  埃隆·马斯克 @elonmusk  id=2131600744344404187 ---
+【原文】True
+【中文】[object Object]
+【引用 @Peter H. Diamandis, MD】I think 2027 could be one of the most consequential inflection years in human history. What's extraordinary is that you don't need to be running a trillion-dollar company to participate in the discoveries and businesses emerging from it.
+【链接】https://x.com/elonmusk/status/2131600744344404187
+
+--- 14:00  孙宇晨 @justinsuntron  id=2131630133911921035 ---
+【原文】USDT across TRON, with @zerolore and @tenet_network. 🔻
+【中文】[object Object]
+【引用 @TRON DAO】Connecting stablecoin liquidity across blockchain networks. 🌐 @zerolore, Co-Founder of @tenet_network shares his perspective on the importance of interoperability and expanding access to USDT across the TRON ecosystem. Listen to the highlight from our latest X Space below. 👇
+【链接】https://x.com/justinsuntron/status/2131630133911921035
+
+--- 15:44  埃隆·马斯克 @elonmusk  id=2131656444990640444 ---
+【原文】Tesla Reality View is so beautiful
+【中文】[object Object]
+【引用 @Electric CyberFarmer (soon) 😳】WOW!  V15 has definitely improved the speed limit map data issue AND it will roll past a stop sign and stop at the correct place for visibility now like a human would instead of stopping creeping and stopping again!
+【链接】https://x.com/elonmusk/status/2131656444990640444
+
+--- 15:56  埃隆·马斯克 @elonmusk  id=2131659360837529719 ---
+【原文】Yes
+【中文】[object Object]
+【引用 @DogeDesigner】Just a reminder on the USAID cuts: Only the fraudulent parts were cut. Anything found even slightly useful was transferred to the State Department, not deleted. Don’t trust the narrative the media is pushing.
+【链接】https://x.com/elonmusk/status/2131659360837529719
+
+--- 15:58  埃隆·马斯克 @elonmusk  id=2131660054185103361 ---
+【原文】Kiko is great
+【中文】[object Object]
+【引用 @另一面】马斯克最怕SpaceX有一天也变成波音那样，又慢又没冲劲。 但现在管SpaceX所有发射的副总裁，就是一个当年波音看不上的实习生。 他叫基科·邓契夫，本科和研究生读的都是航空航天，然后拿到了梦寐以求的波音实习。 可在波音没待多久，邓契夫就发现，公司的气氛沉闷又死板，好像不是他想要的。 有一次，他去SpaceX找朋友玩，看见一群穿着大T恤，露着文身的年轻工程师，在拼命攻难关，他觉得自己和他们才是一路人。 回到公司，邓契夫找到了波音一位副总裁，提议公司可以学学SpaceX的工作气氛，如果再不改，顶尖人才就要跑光了。 没想到副总裁非常冷漠的回复他，波音公司不需要搞颠覆的人，比起顶尖人才，他们想要的是能踏踏实实长期干下去的员工。 邓契夫听完很失望，立刻就递了辞呈。 辞职后，他就去了SpaceX应聘，那时候SpaceX招工程师，马斯克每个都要亲自面。 面试约在下午3点，可马斯克临时有事，所以就让他改天再来。 但邓契夫没有走，在马斯克的隔间外面一坐就是5个小时，晚上8点终于见上了马斯克的面。 他跟马斯克讲了自己的经历，也讲了自己在波音怎么被泼冷水。 马斯克招人一向看态度胜过简历，他要的就是这种拼了
+【链接】https://x.com/elonmusk/status/2131660054185103361
+
+--- 18:38  孙宇晨 @justinsuntron  id=2131700189425766689 ---
+【原文】https://B.AI 也上 6.3 了，希望这把能开出来金色传说
+【中文】https://B.AI 也上 6.3 了，希望这把能开出来金色传说
+【引用 @B.AI】📢 GPT-6.3 Astra 现已登陆 http://B.AI 作为 @OpenAI 最新发布的旗舰推理模型，GPT-6.3 Astra 专为软件工程、视觉设计与研究任务打造。模型具备代码迁移、视觉原型生成及音视频理解能力，支持 1,050,000 Token 超长上下文、五档推理强度及最长 24 小时的持续推理窗口，在大型代码库重构、多模态研究综合与复杂任务自动化场景展现卓越性能。 http://B.AI API 与 Chat 双端同步开放，欢迎体验！ 👉 体验入口：https://chat.b.ai/chat 🔗 了解更多：https://docs.b.ai/zh-Hans/llmservice/models/gpt-6-3-astra/
+【链接】https://x.com/justinsuntron/status/2131700189425766689
