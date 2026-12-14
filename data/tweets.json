@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-13T20:07:10.731Z",
+  "updatedAt": "2026-12-14T00:56:20.009Z",
   "meta": {
-    "lastRun": "2026-12-13T20:07:10.731Z",
-    "addedThisRun": 0,
-    "totalTweets": 36,
+    "lastRun": "2026-12-14T00:56:20.009Z",
+    "addedThisRun": 4,
+    "totalTweets": 40,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -23,6 +23,12 @@
       },
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
         "ok": true,
         "status": 0,
         "note": ""
@@ -30,9 +36,57 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 25
+    "runs": 26
   },
   "tweets": [
+    {
+      "id": "2132275296040558768",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132275296040558768",
+      "publishedAt": 1797209020000,
+      "text": "Magnificent Magnitude",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1797209778508
+    },
+    {
+      "id": "2132275169418952805",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132275169418952805",
+      "publishedAt": 1797208990000,
+      "text": "Cyber Miami",
+      "quoteAuthor": "Robotaxi",
+      "quoteText": "Thanks for welcoming us Miami",
+      "mediaCount": 0,
+      "firstSeenAt": 1797209778508
+    },
+    {
+      "id": "2132270276008153198",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132270276008153198",
+      "publishedAt": 1797207824000,
+      "text": "Well said!",
+      "quoteAuthor": "X Freeze",
+      "quoteText": "Funny how \"you can't blame a whole group for what others did\" magically disappears the second white people enter the conversation\n\nIf Muslims elected to office today aren't responsible for 9/11 from 25 years ago, how the hell are white people alive today personally responsible for slavery that ended in America 161 years ago?\n\nEither nobody inherits guilt or the whole rulebook is a scam\n\nIt was never a principle, it was always a weapon",
+      "mediaCount": 0,
+      "firstSeenAt": 1797209778508
+    },
+    {
+      "id": "2132269376476741969",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132269376476741969",
+      "publishedAt": 1797207609000,
+      "text": "💯😂",
+      "quoteAuthor": "Robotbeat🗽 ➐",
+      "quoteText": "The reason physicists are excited about AI is that physics has been in the doldrums for half a century, and string theory was a long, depressing dead end.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797209778508
+    },
     {
       "id": "2131935989064978834",
       "handle": "justinsuntron",
