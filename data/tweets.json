@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-14T00:56:20.009Z",
+  "updatedAt": "2026-12-14T14:43:54.944Z",
   "meta": {
-    "lastRun": "2026-12-14T00:56:20.009Z",
-    "addedThisRun": 4,
-    "totalTweets": 40,
+    "lastRun": "2026-12-14T14:43:54.944Z",
+    "addedThisRun": 6,
+    "totalTweets": 46,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -23,12 +23,6 @@
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
         "ok": true,
         "status": 0,
         "note": ""
@@ -36,9 +30,81 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 26
+    "runs": 27
   },
   "tweets": [
+    {
+      "id": "2132413555005903132",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2132413555005903132",
+      "publishedAt": 1797241984000,
+      "text": "all done in a week",
+      "quoteAuthor": "WBTC",
+      "quoteText": "WBTC Custody Address Migration Completed\n\n@BiTGlobalTrust  has successfully completed the planned BTC reserve address migration, with support from @BitGo .\n\nThis milestone marks a further step in strengthening WBTC’s long-term custody security.\n\nWBTC has maintained its 1:1 BTC backing throughout the migration, with updated custody addresses and reserve balances now publicly verifiable.\n\nhttps://wbtc.network/transparency",
+      "mediaCount": 0,
+      "firstSeenAt": 1797259431906
+    },
+    {
+      "id": "2132410075734261936",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2132410075734261936",
+      "publishedAt": 1797241154000,
+      "text": "AI assists. The committee decides. #JustinSunPrize",
+      "quoteAuthor": "The Justin Sun Prize",
+      "quoteText": "AI can assist with analysis and verification. It does not decide an award.\n\nThe Organizing Committee checks the statement and the proof, and retains authority over award decisions.\n\n#JustinSunPrize FAQ 👇\nhttps://www.hejustinsun.com/prize/faq",
+      "mediaCount": 0,
+      "firstSeenAt": 1797259431906
+    },
+    {
+      "id": "2132360079894528453",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132360079894528453",
+      "publishedAt": 1797229235000,
+      "text": "We are in the Singularity",
+      "quoteAuthor": "Peter H. Diamandis, MD",
+      "quoteText": "The world hasn't fully yet understood the magnitude of things happening in the backend. WOW.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797259433443
+    },
+    {
+      "id": "2132359523713376745",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132359523713376745",
+      "publishedAt": 1797229102000,
+      "text": "Tesla Christmas/Holiday Update",
+      "quoteAuthor": "Sawyer Merritt",
+      "quoteText": "Here's my first 16-minute drive on @Tesla FSD V15.1.1 tonight. I go over some of the new features in the 2026 Holiday Update, including Grok Bot stuff, Santa Mode, new rearview camera feature, popup map, etc.\n\nOverall, V15.1.1 feels polished and confident in my initial drive.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797259433443
+    },
+    {
+      "id": "2132333253755609523",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132333253755609523",
+      "publishedAt": 1797222839000,
+      "text": "Great game",
+      "quoteAuthor": "Path of Exile",
+      "quoteText": "At 6AM our morning (14 December) here in New Zealand, we woke up to an incredible milestone - 958,000 players playing Path of Exile 2 concurrently across all platforms!\n\nThank you all for making this an unforgettable launch weekend!\n\n#PathofExile2 #PoE2 #PoE2FreeToPlay",
+      "mediaCount": 0,
+      "firstSeenAt": 1797259433443
+    },
+    {
+      "id": "2132323382628884840",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132323382628884840",
+      "publishedAt": 1797220485000,
+      "text": "Simulations all the way down until you reach the 1 bit universe",
+      "quoteAuthor": "Trinity Nixx Ashcroft",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1797259433443
+    },
     {
       "id": "2132275296040558768",
       "handle": "elonmusk",
