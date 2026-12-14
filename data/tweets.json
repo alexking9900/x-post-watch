@@ -3,17 +3,17 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-14T14:43:54.944Z",
+  "updatedAt": "2026-12-14T20:03:23.606Z",
   "meta": {
-    "lastRun": "2026-12-14T14:43:54.944Z",
+    "lastRun": "2026-12-14T20:03:23.606Z",
     "addedThisRun": 6,
-    "totalTweets": 46,
+    "totalTweets": 52,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
         "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
+        "status": 502,
+        "note": ""
       },
       {
         "name": "rsshub:rsshub.bestblogs.dev",
@@ -23,6 +23,12 @@
       },
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 502,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
         "ok": true,
         "status": 0,
         "note": ""
@@ -30,9 +36,81 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 27
+    "runs": 28
   },
   "tweets": [
+    {
+      "id": "2132551197882302474",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2132551197882302474",
+      "publishedAt": 1797274801000,
+      "text": "USDT on TRON. 🔻",
+      "quoteAuthor": "TRON DAO",
+      "quoteText": "For many, USDT on TRON began as a way to access digital dollars amid local currency volatility.\n\nToday, its use cases extend to institutional settlement, treasury management, and cross-border payments.\n\nThe utility of stablecoins is expanding, and #TRON is supporting that shift.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797278600029
+    },
+    {
+      "id": "2132544101979664398",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132544101979664398",
+      "publishedAt": 1797273109000,
+      "text": "This still has old Model S/X cars in the mix. Tesla maintenance cost today are already much lower.",
+      "quoteAuthor": "Zarathustra",
+      "quoteText": "For a decade, everyone said Teslas would turn into money pits once they got older. The 10-year data is in, and Tesla finished #1 overall.\n\nBeat Toyota on maintenance. Beat Germany on performance.\n\nPorsche owners spend $5,400 on upkeep by year 5. Tesla owners spend $5,655 by year 10.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797278602105
+    },
+    {
+      "id": "2132521024709161288",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132521024709161288",
+      "publishedAt": 1797267607000,
+      "text": "Interesting",
+      "quoteAuthor": "vittorio",
+      "quoteText": "growing up i was led to believe that a certain degree of dysfunction was a necessary evil one had to accept when living in a large city. you get to have some of the best restaurants in the world, shops, museums, concerts etc all within walking distance of your house but obviously you'll have to step over a couple of junkies on your way to dinner. you can't have it all\n\nwell, it was all a lie. i just spent a week in dubai and apparently you can actually have it all\n\nlike, what do you mean you can have safety, beauty and technological progress all in the same place AND on top of that it's full of some of the most incredible people i've ever met?! what the fuck?\n\nmaybe we should seriously reconsider this whole “democracy” thing\n\ni've seen the alternative and it's so much better",
+      "mediaCount": 0,
+      "firstSeenAt": 1797278602105
+    },
+    {
+      "id": "2132515734203105625",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2132515734203105625",
+      "publishedAt": 1797266345000,
+      "text": "420 million accounts. 😎",
+      "quoteAuthor": "TRONSCAN",
+      "quoteText": "🎉 TRON’s total accounts have surpassed 420 million!\n\nTRON ecosystem continues its rapid growth as we push forward on our mission to decentralize the future.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797278600029
+    },
+    {
+      "id": "2132503881372356832",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132503881372356832",
+      "publishedAt": 1797263519000,
+      "text": "This is why SpaceX had to rescue the astronauts",
+      "quoteAuthor": "VEYRA",
+      "quoteText": "NASA commander Butch Wilmore was flying Boeing's $4.2 billion Starliner by hand outside the space station as five thrusters failed one after another. Before they even docked, he knew they were never coming home on Boeing's ship, and SpaceX ended up bringing them back.\n\nFour of the eight thrusters pushing the spacecraft forward went offline on the way in, and then a fifth one shut down. Wilmore says he could feel it through the controls and hear the remaining thrusters hammering nonstop just to hold the ship steady. \"It's firing so fast, trying to do what it's being asked to do.\"\n\nThree thoughts ran through his head at once. Get to the station. Then: \"If we can't get there, I'm not sure we can make it back to Earth like this.\" And the third one: \"If we can dock, we ain't coming home in the spacecraft.\"\n\n\"I knew that before we ever docked.\"\n\nStarliner launched on June 5, 2024 with Wilmore and Suni Williams for a test flight planned to last about eight days. NASA brought the capsule back empty in September, and the two astronauts finally returned to Earth on a SpaceX Crew Dragon on March 18, 2025, after 286 days in space. Boeing's fixed-price NASA contract for Starliner was worth up to $4.2 billion, and CNBC reported in February 2025 that the program had already lost more than $2 billion.\n\nIf you were commanding that ship, would you ever have climbed back into it?",
+      "mediaCount": 0,
+      "firstSeenAt": 1797278602105
+    },
+    {
+      "id": "2132501349380001919",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132501349380001919",
+      "publishedAt": 1797262916000,
+      "text": "Get @Starlink at your home or business",
+      "quoteAuthor": "Sriram Krishnan",
+      "quoteText": "hard to overstate how much starlink being on flights has changed the experience on flying.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797278602105
+    },
     {
       "id": "2132413555005903132",
       "handle": "justinsuntron",
