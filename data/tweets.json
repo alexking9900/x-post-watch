@@ -3,10 +3,10 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-15T14:40:14.055Z",
+  "updatedAt": "2026-12-15T20:09:28.216Z",
   "meta": {
-    "lastRun": "2026-12-15T14:40:14.055Z",
-    "addedThisRun": 2,
+    "lastRun": "2026-12-15T20:09:28.216Z",
+    "addedThisRun": 0,
     "totalTweets": 57,
     "sources": [
       {
@@ -89,14 +89,86 @@
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": true,
+        "ok": false,
         "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
         "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.rssforever.com",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.liumingye.cn",
+        "ok": false,
+        "status": 403,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.app",
+        "ok": false,
+        "status": 404,
+        "note": ""
+      },
+      {
+        "name": "rsshub-retry:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub-retry:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "nitter:nitter.net",
+        "ok": false,
+        "status": 410,
+        "note": ""
+      },
+      {
+        "name": "nitter:nitter.poast.org",
+        "ok": false,
+        "status": 0,
+        "note": "ENOTFOUND"
+      },
+      {
+        "name": "nitter:xcancel.com",
+        "ok": false,
+        "status": 451,
+        "note": ""
+      },
+      {
+        "name": "nitter:nitter.privacydev.net",
+        "ok": false,
+        "status": 0,
+        "note": "ECONNREFUSED"
+      },
+      {
+        "name": "nitter:nitter.tiekoetter.com",
+        "ok": false,
+        "status": 200,
+        "note": "非 RSS 响应"
       }
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 30
+    "runs": 31
   },
   "tweets": [
     {
