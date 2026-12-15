@@ -3,17 +3,17 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-14T20:03:23.606Z",
+  "updatedAt": "2026-12-15T00:58:58.840Z",
   "meta": {
-    "lastRun": "2026-12-14T20:03:23.606Z",
-    "addedThisRun": 6,
-    "totalTweets": 52,
+    "lastRun": "2026-12-15T00:58:58.840Z",
+    "addedThisRun": 3,
+    "totalTweets": 55,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
         "ok": false,
-        "status": 502,
-        "note": ""
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
       },
       {
         "name": "rsshub:rsshub.bestblogs.dev",
@@ -24,8 +24,8 @@
       {
         "name": "rsshub:hub.slarker.me",
         "ok": false,
-        "status": 502,
-        "note": ""
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
       },
       {
         "name": "rsshub:rsshub.bestblogs.dev",
@@ -36,9 +36,45 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 28
+    "runs": 29
   },
   "tweets": [
+    {
+      "id": "2132615448730509378",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132615448730509378",
+      "publishedAt": 1797290119000,
+      "text": "Almost no one has done the very basic calculations that clearly show a massive power efficiency win for electric vehicles, EVEN IF the whole grid is powered by hydrocarbons!\n\nThis is because large, stationary electricity generators have far higher thermal efficiency than combustion engine cars.",
+      "quoteAuthor": "Jesse Peltan",
+      "quoteText": "1 joule of electricity replaces ~8 joules of gas\n\nYou could power every Cybercab entirely on diesel gens and *still* crater oil demand.\n\nObviously we won't, because solar is so much cheaper than diesel.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797296337340
+    },
+    {
+      "id": "2132607433767895185",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132607433767895185",
+      "publishedAt": 1797288208000,
+      "text": "Many people are still under the false impression that China is increasing power mainly from coal, when it is actually overwhelmingly solar",
+      "quoteAuthor": "Jesse Peltan",
+      "quoteText": "@PhiPho @tphuang New electricity is primarily solar.\n\nCoal is flat (down slightly).",
+      "mediaCount": 0,
+      "firstSeenAt": 1797296337340
+    },
+    {
+      "id": "2132602904376680898",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132602904376680898",
+      "publishedAt": 1797287128000,
+      "text": "Next flight will aim to catch both booster & ship",
+      "quoteAuthor": "SpaceX",
+      "quoteText": "One month since the first Starship catch.\n\nFlight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval → https://spacex.com/launches/starship-flight-16",
+      "mediaCount": 0,
+      "firstSeenAt": 1797296337340
+    },
     {
       "id": "2132551197882302474",
       "handle": "justinsuntron",

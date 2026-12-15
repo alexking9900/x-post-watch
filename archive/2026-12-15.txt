@@ -1,6 +1,6 @@
 ========== 2026-12-15  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 4 条
-生成：2026-12-14T20:03:23.608Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 7 条
+生成：2026-12-15T00:58:58.854Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 00:39  @justinsuntron  id=2132515734203105625 -----------------------
 420 million accounts. 😎
 
@@ -24,3 +24,23 @@ USDT on TRON. 🔻
 
 [引用 @TRON DAO] For many, USDT on TRON began as a way to access digital dollars amid local currency volatility. Today, its use cases extend to institutional settlement, treasury management, and cross-border payments. The utility of stablecoins is expanding, and #TRON is supporting that shift.
 [链接] https://x.com/justinsuntron/status/2132551197882302474
+
+--- 06:25  @elonmusk  id=2132602904376680898 ----------------------------
+Next flight will aim to catch both booster & ship
+
+[引用 @SpaceX] One month since the first Starship catch. Flight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval → https://spacex.com/launches/starship-flight-16
+[链接] https://x.com/elonmusk/status/2132602904376680898
+
+--- 06:43  @elonmusk  id=2132607433767895185 ----------------------------
+Many people are still under the false impression that China is increasing power mainly from coal, when it is actually overwhelmingly solar
+
+[引用 @Jesse Peltan] @PhiPho @tphuang New electricity is primarily solar. Coal is flat (down slightly).
+[链接] https://x.com/elonmusk/status/2132607433767895185
+
+--- 07:15  @elonmusk  id=2132615448730509378 ----------------------------
+Almost no one has done the very basic calculations that clearly show a massive power efficiency win for electric vehicles, EVEN IF the whole grid is powered by hydrocarbons!
+
+This is because large, stationary electricity generators have far higher thermal efficiency than combustion engine cars.
+
+[引用 @Jesse Peltan] 1 joule of electricity replaces ~8 joules of gas You could power every Cybercab entirely on diesel gens and *still* crater oil demand. Obviously we won't, because solar is so much cheaper than diesel.
+[链接] https://x.com/elonmusk/status/2132615448730509378
