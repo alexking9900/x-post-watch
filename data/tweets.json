@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-15T00:58:58.840Z",
+  "updatedAt": "2026-12-15T14:40:14.055Z",
   "meta": {
-    "lastRun": "2026-12-15T00:58:58.840Z",
-    "addedThisRun": 3,
-    "totalTweets": 55,
+    "lastRun": "2026-12-15T14:40:14.055Z",
+    "addedThisRun": 2,
+    "totalTweets": 57,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -17,18 +17,78 @@
       },
       {
         "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": true,
-        "status": 0,
+        "ok": false,
+        "status": 503,
         "note": ""
       },
       {
-        "name": "rsshub:hub.slarker.me",
+        "name": "rsshub:rsshub.ktachibana.party",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.rssforever.com",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.liumingye.cn",
+        "ok": false,
+        "status": 403,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.app",
+        "ok": false,
+        "status": 404,
+        "note": ""
+      },
+      {
+        "name": "rsshub-retry:hub.slarker.me",
         "ok": false,
         "status": 0,
         "note": "The operation was aborted due to timeout"
       },
       {
-        "name": "rsshub:rsshub.bestblogs.dev",
+        "name": "rsshub-retry:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "nitter:nitter.net",
+        "ok": false,
+        "status": 410,
+        "note": ""
+      },
+      {
+        "name": "nitter:nitter.poast.org",
+        "ok": false,
+        "status": 0,
+        "note": "ENOTFOUND"
+      },
+      {
+        "name": "nitter:xcancel.com",
+        "ok": false,
+        "status": 451,
+        "note": ""
+      },
+      {
+        "name": "nitter:nitter.privacydev.net",
+        "ok": false,
+        "status": 0,
+        "note": "ECONNREFUSED"
+      },
+      {
+        "name": "nitter:nitter.tiekoetter.com",
+        "ok": false,
+        "status": 200,
+        "note": "非 RSS 响应"
+      },
+      {
+        "name": "rsshub:hub.slarker.me",
         "ok": true,
         "status": 0,
         "note": ""
@@ -36,9 +96,33 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 29
+    "runs": 30
   },
   "tweets": [
+    {
+      "id": "2132729718835425443",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132729718835425443",
+      "publishedAt": 1797317363000,
+      "text": "Make and manage apps with Grok @Bot",
+      "quoteAuthor": "Grok Bot",
+      "quoteText": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797345612555
+    },
+    {
+      "id": "2132716968897634747",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132716968897634747",
+      "publishedAt": 1797314324000,
+      "text": "True",
+      "quoteAuthor": "anabology",
+      "quoteText": "This is actually a singularity indicator\n\nAs agents do more work, what do most people do while the agents are working?\n\nOpen X",
+      "mediaCount": 0,
+      "firstSeenAt": 1797345612555
+    },
     {
       "id": "2132615448730509378",
       "handle": "elonmusk",
