@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-15T20:09:28.216Z",
+  "updatedAt": "2026-12-16T00:47:58.707Z",
   "meta": {
-    "lastRun": "2026-12-15T20:09:28.216Z",
-    "addedThisRun": 0,
-    "totalTweets": 57,
+    "lastRun": "2026-12-16T00:47:58.707Z",
+    "addedThisRun": 8,
+    "totalTweets": 65,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -23,69 +23,9 @@
       },
       {
         "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:hub.slarker.me",
-        "ok": false,
+        "ok": true,
         "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub-retry:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
         "note": ""
-      },
-      {
-        "name": "nitter:nitter.net",
-        "ok": false,
-        "status": 410,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.poast.org",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "nitter:xcancel.com",
-        "ok": false,
-        "status": 451,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.privacydev.net",
-        "ok": false,
-        "status": 0,
-        "note": "ECONNREFUSED"
-      },
-      {
-        "name": "nitter:nitter.tiekoetter.com",
-        "ok": false,
-        "status": 200,
-        "note": "非 RSS 响应"
       },
       {
         "name": "rsshub:hub.slarker.me",
@@ -101,76 +41,88 @@
       },
       {
         "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:hub.slarker.me",
-        "ok": false,
+        "ok": true,
         "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub-retry:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
         "note": ""
-      },
-      {
-        "name": "nitter:nitter.net",
-        "ok": false,
-        "status": 410,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.poast.org",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "nitter:xcancel.com",
-        "ok": false,
-        "status": 451,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.privacydev.net",
-        "ok": false,
-        "status": 0,
-        "note": "ECONNREFUSED"
-      },
-      {
-        "name": "nitter:nitter.tiekoetter.com",
-        "ok": false,
-        "status": 200,
-        "note": "非 RSS 响应"
       }
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 31
+    "runs": 32
   },
   "tweets": [
+    {
+      "id": "2132980224761688469",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132980224761688469",
+      "publishedAt": 1797377089000,
+      "text": "It will be wild ride!",
+      "quoteAuthor": "Andrew Curran",
+      "quoteText": "The invisible frontier.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797382077206
+    },
+    {
+      "id": "2132976188541022464",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132976188541022464",
+      "publishedAt": 1797376126000,
+      "text": "Electricity generation is a good proxy for industrial might",
+      "quoteAuthor": "X Freeze",
+      "quoteText": "The sheer scale of China’s electricity generation is insane\n\nIn 2025, China alone accounted for more than ONE-THIRD of global electricity generation\n\n• 🇨🇳 China — 33.6% (10,696 TWh)\n• 🇺🇸 United States — 14.2% (4,523 TWh)\n• 🌍 Rest of the world — 52.2%\n\nChina generated nearly 2.4 TIMES as much electricity as the United States and more than the US, India and Russia combined",
+      "mediaCount": 0,
+      "firstSeenAt": 1797382077206
+    },
+    {
+      "id": "2132975366134534633",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132975366134534633",
+      "publishedAt": 1797375930000,
+      "text": "Definitely",
+      "quoteAuthor": "X Freeze",
+      "quoteText": "Elon Musk warned about the coming electricity crunch years ago, long before most people realized just how much energy the race for digital superintelligence would demand\n\n“I can't emphasize enough, we need more electricity. However much it is you think we need, it's more than that”\n\nNow, we're witnessing exactly what he warned about\n\nIn 2025 alone, electricity consumption at AI-focused data centers surged 50%, compared with just 3% growth in global electricity demand\n\nThat's nearly 17 TIMES the global growth rate\n\nAnd look at how long it takes to build the infrastructure needed to support this expansion\n\n• Data center construction — 1–3 years\n• Grid connection process — 2–5 years\n• Electricity grid expansion — 5–15 years\n\nWe're building enormous compute clusters faster than we're expanding the electrical infrastructure needed to power them\nThe race for digital superintelligence is rapidly becoming an ENERGY RACE\n\nHaving the world's most advanced chips means nothing without enough electricity to run them\n\nScaling energy production is becoming much more critical than scaling compute itself\n\n https://x.com/XFreeze/status/2067636957883330942/video/1",
+      "mediaCount": 0,
+      "firstSeenAt": 1797382077206
+    },
+    {
+      "id": "2132974018571681861",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132974018571681861",
+      "publishedAt": 1797375609000,
+      "text": "Grok @Bot upgrades",
+      "quoteAuthor": "Grok Bot",
+      "quoteText": "Your Grok Bot usage now goes much further.\n\nUsing code mode, we transform routines into repeatable scripts. Routines now run twice as fast and uses 30% fewer tokens on complex tasks.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797382077206
+    },
+    {
+      "id": "2132834311032496535",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2132834311032496535",
+      "publishedAt": 1797342300000,
+      "text": "Status and Lean proof, listed separately. #JustinSunPrize",
+      "quoteAuthor": "The Justin Sun Prize",
+      "quoteText": "Every problem in the bank lists current status and Lean proof as separate fields.\n\nCurrent status records whether a complete mathematical solution is listed. A Lean formalization is recorded on its own.\n\n#JustinSunPrize problem bank 👇\nhttps://github.com/TheJustinSunPrize/awards/blob/main/problems/README.md",
+      "mediaCount": 0,
+      "firstSeenAt": 1797382044455
+    },
+    {
+      "id": "2132747492038939093",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2132747492038939093",
+      "publishedAt": 1797321601000,
+      "text": "TRC-3009 on TRON. 🔻",
+      "quoteAuthor": "TRON DAO",
+      "quoteText": "https://x.com/i/article/2131462211075772416",
+      "mediaCount": 0,
+      "firstSeenAt": 1797382044455
+    },
     {
       "id": "2132729718835425443",
       "handle": "elonmusk",
@@ -182,6 +134,30 @@
       "quoteText": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in.",
       "mediaCount": 0,
       "firstSeenAt": 1797345612555
+    },
+    {
+      "id": "2132724684345205133",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2132724684345205133",
+      "publishedAt": 1797316163000,
+      "text": "📢 DeepSeek-V4.1-Flash-1214 Is Now Live on https://B.AI",
+      "quoteAuthor": "B.AI",
+      "quoteText": "📢 DeepSeek-V4.1-Flash-1214 Is Now Live on http://B.AI\n\nThe model slashes end-to-end latency via parallel tool calling and upgrades Computer Use Agent capabilities to perceive screens and run multi-step computer tasks with the right frameworks and permissions.\n\nWith stronger autonomous planning and project-building capabilities, it turns simple ideas and minimal references into complex projects—ideal for long-horizon workflows, 3D modeling, and dynamic video scene reconstruction.\n\nNow available on both http://B.AI API and Chat!\n\n👉 Try now: http://chat.b.ai/chat\n🔗 Learn more:  https://docs.b.ai/llmservice/models/deepseek-v4-1-flash/",
+      "mediaCount": 0,
+      "firstSeenAt": 1797382044455
+    },
+    {
+      "id": "2132724220883021841",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2132724220883021841",
+      "publishedAt": 1797316053000,
+      "text": "DeepSeek 也来了",
+      "quoteAuthor": "B.AI",
+      "quoteText": "📢 DeepSeek-V4.1-Flash-1214 现已登陆 http://B.AI\n\n该模型通过并行工具调用减少等待开销，大幅缩短端到端耗时；同时强化 Computer Use Agent 能力，配合相应框架与权限，可自主感知屏幕并执行多步骤电脑操作。\n\n凭借更强的自主规划与项目构建实力，模型可从简单构想与少量素材出发，广泛应用于长链路自动化工作流、3D 建模及视频动态场景重建等复杂开发场景。\n\nhttp://B.AI API 与 Chat 同步开放，欢迎体验！\n\n👉 体验入口：http://chat.b.ai/chat\n🔗 了解更多：https://docs.b.ai/zh-Hans/llmservice/models/deepseek-v4-1-flash/",
+      "mediaCount": 0,
+      "firstSeenAt": 1797382044455
     },
     {
       "id": "2132716968897634747",
