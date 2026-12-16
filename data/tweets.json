@@ -3,26 +3,14 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-16T13:42:21.547Z",
+  "updatedAt": "2026-12-16T19:27:22.931Z",
   "meta": {
-    "lastRun": "2026-12-16T13:42:21.547Z",
-    "addedThisRun": 7,
-    "totalTweets": 72,
+    "lastRun": "2026-12-16T19:27:22.931Z",
+    "addedThisRun": 5,
+    "totalTweets": 77,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -36,9 +24,69 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 33
+    "runs": 34
   },
   "tweets": [
+    {
+      "id": "2133269709105860750",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133269709105860750",
+      "publishedAt": 1797446107000,
+      "text": "The world in 2027 will be even wilder",
+      "quoteAuthor": "X Freeze",
+      "quoteText": "On January 1, Elon Musk said, “2026 will be a banger”\n\nAnd what an absolutely incredible year it has been for Elon's companies 🚀\n\n• SpaceX successfully caught Starship after its return from orbit for the FIRST TIME in history\n\n• Starship V3 made its debut with 39 Raptor 3 engines and subsequently delivered 52 next-generation Starlink V3 satellites into orbit\n\n• Tesla launched Cybercab into commercial Robotaxi service, carrying passengers without a steering wheel or pedals\n\n• Tesla Robotaxi surpassed 15 MILLION estimated autonomous miles, with driverless service expanding to eight US cities\n\n• Starlink reached 13.6 million consumer subscribers and surpassed 11,000 satellites in orbit\n\n• Starlink Mobile surpassed 22 MILLION monthly users\n\n• Neuralink surpassed 30 implanted participants, enabling people with paralysis to control computers and even robotic arms using their thoughts\n\n• Tesla deployed 36 GWh of energy storage in the first nine months alone\n\n• The Boring Company demonstrated a single engineer simultaneously operating two tunnel-boring machines in Las Vegas and San Antonio\n\n• Tesla and SpaceX unveiled Terafab, a massive semiconductor manufacturing initiative with an initial investment of $16.8 BILLION and the long-term goal of producing 1 TW of compute annually\n\n• SpaceX went public in the largest IPO in history, raising approximately $85.7 BILLION\n\nAnd the most unexpected development of 2026 has been the sheer scale and speed at which SpaceX's supercomputing business has taken off\n\nWhen Elon posted this on January 1, SpaceX and xAI were still separate companies\n\nBy the third quarter of 2026\n\n• Nameplate compute capacity had nearly TRIPLED year-over-year, from 600 MW to 1.7 GW\n\n• Quarterly SI solutions and infrastructure revenue had grown nearly 20 TIMES year-over-year, from $359 million to $7.02 BILLION\n\n• SpaceXSI generated $7.56 BILLION in quarterly revenue, more than SpaceX's Space and Connectivity businesses COMBINED\n\n• SpaceXSI is expanding Colossus 2 to approximately 1.2 MILLION NVIDIA Blackwell GPUs by the end of 2026, all at a single supercomputing campus\n\nMeanwhile, Grok Bot and Grok Build have brought powerful SI capabilities accessible to millions of people, and growth has been taking off at an insane rate\n\nAnd these are just a handful of the things Elon and his teams have accomplished this year\n\nIn the same year, we watched a spaceship return from orbit and get caught by a launch tower, cars drive passengers around without steering wheels, and people with paralysis control robotic arms using their thoughts\n\n2026 really was a banger, and the year isn't even over yet\n\nImagine what 2027 has in store for us",
+      "mediaCount": 0,
+      "firstSeenAt": 1797449241431
+    },
+    {
+      "id": "2133264056345878737",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133264056345878737",
+      "publishedAt": 1797444759000,
+      "text": "Neuralink",
+      "quoteAuthor": "Neuralink",
+      "quoteText": "A piece from @LIFE and @corememory that covers our third participant, his wife, and their three children as they navigate life with ALS with the help of a Neuralink.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797449241431
+    },
+    {
+      "id": "2133261160518738018",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133261160518738018",
+      "publishedAt": 1797444069000,
+      "text": "The SNL sketch that never happened 😂\nhttps://m.youtube.com/watch?v=Qg0t7QdyRzA&ra=m",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1797449241431
+    },
+    {
+      "id": "2133257002264740287",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133257002264740287",
+      "publishedAt": 1797443077000,
+      "text": "Grok @Bot upgrades",
+      "quoteAuthor": "matt palmer",
+      "quoteText": "What's new in Grok @Bot\n\n00:00 Bot on my wrist ⌚\n00:33 Point & chat\n01:23 Reservations\n02:07 Fin-ance\n02:28 Pages 2.0\n03:06 Shopping cart\n03:47 Reply guy\n04:19 X livestreams\n04:40 Tesla voice\n05:38 Inbox cleanup\n06:12 Canada and UK calls!\n07:04 Flights\n07:25 Team Bot stuff",
+      "mediaCount": 0,
+      "firstSeenAt": 1797449241431
+    },
+    {
+      "id": "2133233439901921765",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133233439901921765",
+      "publishedAt": 1797437460000,
+      "text": "New accounts on TRON. 🔻",
+      "quoteAuthor": "Lookonchain",
+      "quoteText": "The number of new accounts on #TRON surged 29.92% to 265,941 yesterday.\n\nhttps://tronscan.org/data/charts/accounts/new-accounts",
+      "mediaCount": 0,
+      "firstSeenAt": 1797449239840
+    },
     {
       "id": "2133183859768570300",
       "handle": "justinsuntron",
