@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-16T00:47:58.707Z",
+  "updatedAt": "2026-12-16T13:42:21.547Z",
   "meta": {
-    "lastRun": "2026-12-16T00:47:58.707Z",
-    "addedThisRun": 8,
-    "totalTweets": 65,
+    "lastRun": "2026-12-16T13:42:21.547Z",
+    "addedThisRun": 7,
+    "totalTweets": 72,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -29,18 +29,6 @@
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -48,9 +36,93 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 32
+    "runs": 33
   },
   "tweets": [
+    {
+      "id": "2133183859768570300",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133183859768570300",
+      "publishedAt": 1797425639000,
+      "text": "Open-weight models, peer to peer.",
+      "quoteAuthor": "BitTorrent",
+      "quoteText": "Why does distributing open-weight AI models naturally fit BitTorrent?\n\nWhenever a new wave of massive files hits the internet, peer-to-peer stops being optional.\n\nEveryone's saying \"keep seeding open models\"  right now. Under the hood, BitTorrent v2 is the protocol keeping every download fast and verified.\n\nLearn more: https://github.com/bittorrent/bittorrent.org/blob/master/beps/bep_0052.rst",
+      "mediaCount": 0,
+      "firstSeenAt": 1797428538358
+    },
+    {
+      "id": "2133140803442843692",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133140803442843692",
+      "publishedAt": 1797415374000,
+      "text": "🤦‍♂️",
+      "quoteAuthor": "Nicholas J. Nicastro",
+      "quoteText": "I have smart, reasonable friends who think Elon Musk is a Nazi.\n\nThey'll trash him to my face, then refuse to discuss it.\n\nI wish they were as curious as they are certain.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797428540046
+    },
+    {
+      "id": "2133139671651864708",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133139671651864708",
+      "publishedAt": 1797415104000,
+      "text": "An injustice",
+      "quoteAuthor": "Tommy Robinson 🇬🇧",
+      "quoteText": "My children received rape threats. My family received death threats.\n\nI wanted to question the journalists I hold responsible.\n\nNow I'm the one facing prison.\n\nWhat kind of justice is this?",
+      "mediaCount": 0,
+      "firstSeenAt": 1797428540046
+    },
+    {
+      "id": "2133131124851524000",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133131124851524000",
+      "publishedAt": 1797413066000,
+      "text": "Yeah",
+      "quoteAuthor": "Jesse Peltan",
+      "quoteText": "I'm sorry, but you guys don't understand how crazy this is.\n\nChina is the biggest car market *BY FAR.*\nChina generates 1/3 of all electricity on Earth.\n\nThis is a supertanker pivoting on a dime.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797428540046
+    },
+    {
+      "id": "2133130684579643842",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133130684579643842",
+      "publishedAt": 1797412961000,
+      "text": "波场稳定币仍然呈现出高速增长态势",
+      "quoteAuthor": "May",
+      "quoteText": "32 万亿美元 波场的结算规模正在加速增长\n\n刚翻了下波场的历史转账数据\n发现每增加 10 万亿美元的速度越来越快了\n\n据 TRONSCAN 历史转账数据 ：\n\n▪️ 0 → 10 万亿美元：约 67 个月\n▪️ 10 → 20 万亿美元：约 19 个月\n▪️ 20 → 30 万亿美元：约 14 个月\n\n同样是 10 万亿美元的增量\n所需时间缩短了近 80%\n\n目前波场全网累计转账金额已突破 32 万亿美元\n\n按近期日均约 265 亿美元的转账速度推算\n岂不是再过 10 个月就能突破 40 万亿美元了 ？👀\n\n@justinsuntron @trondaoCN #TRONEcoStar",
+      "mediaCount": 0,
+      "firstSeenAt": 1797428538358
+    },
+    {
+      "id": "2133128397807387117",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133128397807387117",
+      "publishedAt": 1797412416000,
+      "text": "BitTorrent powered with https://B.AI",
+      "quoteAuthor": "BitTorrent",
+      "quoteText": "Open-weight AI models were built to be shared, and BitTorrent v2 has been the protocol moving them all along.\n\nWe've been building something with @BAI_AGI to make finding and seeding them effortless. Details soon.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797428538358
+    },
+    {
+      "id": "2133121009536667677",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133121009536667677",
+      "publishedAt": 1797410654000,
+      "text": "可以买礼品卡送朋友了",
+      "quoteAuthor": "B.AI",
+      "quoteText": "🎁 http://B.AI 礼品卡现已上线\n\n一个账号畅享全球前沿大模型与智能算力。现在，你可以通过 http://B.AI 礼品卡，把高效、无边界的 AI 生产力分享给更多人。无论是个人心意赠礼、企业员工福利，还是商务礼遇，都能让 AI 的价值轻松传递。\n\n✨ 核心亮点：\n🎟️ 提供多档面额，单次可购买 20 张\n🔓 输入兑换码即可获取对应积分，直接解锁全部前沿模型\n♾️ 兑换不限时，积分到账后永久有效\n\n让前沿智能，成为一份兼顾心意与效率的满分礼物。\n\n立即购买：https://chat.b.ai/purchase",
+      "mediaCount": 0,
+      "firstSeenAt": 1797428538358
+    },
     {
       "id": "2132980224761688469",
       "handle": "elonmusk",
