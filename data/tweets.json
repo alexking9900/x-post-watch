@@ -3,78 +3,131 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-17T00:24:19.924Z",
+  "updatedAt": "2026-12-17T13:44:59.957Z",
   "meta": {
-    "lastRun": "2026-12-17T00:24:19.924Z",
-    "addedThisRun": 0,
-    "totalTweets": 77,
+    "lastRun": "2026-12-17T13:44:59.957Z",
+    "addedThisRun": 9,
+    "totalTweets": 86,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:hub.slarker.me",
         "ok": true,
         "status": 0,
         "note": ""
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
       }
     ],
-    "possibleGap": false,
-    "gapDetail": [],
-    "runs": 35
+    "possibleGap": true,
+    "gapDetail": [
+      {
+        "handle": "elonmusk",
+        "fetched": 5
+      }
+    ],
+    "runs": 36
   },
   "tweets": [
+    {
+      "id": "2133510349035032883",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133510349035032883",
+      "publishedAt": 1797503480000,
+      "text": "由 @BitTorrent 与 https://B.AI 合作研发的去中心化 AI 平台即将上线，支持全世界所有 AI 模型去中心化，长期保存与高速网络传输！AI 说人类本世纪最大的财富，必须长期可靠的保存起来！",
+      "quoteAuthor": "B.AI",
+      "quoteText": "认识一下 Bit Face。\n\n由 https://B.AI × @BitTorrent 联合推出的全新开放模型分发网络，致力于实现去中心化下载、社区共享与模型长期保存。\n\n开放模型，不应该只依赖单一来源。\n\n12 月 18 日，正式推出。\n#BAI #BitFace #BitTorrent",
+      "mediaCount": 0,
+      "firstSeenAt": 1797515092806
+    },
+    {
+      "id": "2133479382308262196",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133479382308262196",
+      "publishedAt": 1797496097000,
+      "text": "+1M accounts in 5 days. 🔻",
+      "quoteAuthor": "TRONSCAN",
+      "quoteText": "🎉 TRON’s total accounts have surpassed 421 million!\n\nTRON ecosystem continues its rapid growth as we push forward on our mission to decentralize the future.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797515092806
+    },
+    {
+      "id": "2133467204968669661",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133467204968669661",
+      "publishedAt": 1797493194000,
+      "text": "",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1797515098456
+    },
+    {
+      "id": "2133428676423548959",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133428676423548959",
+      "publishedAt": 1797484008000,
+      "text": "我觉得做到 100 亿没有什么太大问题",
+      "quoteAuthor": "OxPink💎🌞",
+      "quoteText": "假如 USDD 做到波场 USDT 规模的10%\n\n很多人还是低估了 USDD 的价值，波场 USDT 942 亿美金的规模，而 USDD 目前的总市值才 14.5 亿美金，两者相差近 65 倍。\n\n我一直觉得 “很多人低估了在波场这样一条公链上 launch 一个原生去中心化稳定币的价值”\n\n相比于 USDT 依赖中心化机构发行和管理储备资产，USDD 采用链上超额抵押机制，用户可以通过抵押 TRX 等资产自主铸造稳定币，抵押和清算机制也更加透明。\n\n举例下，如果你长期看好 TRX，但短期又有资金需求，你不需要卖掉手里的 TRX，就可以通过抵押铸造 USDD，在保留资产上涨敞口的同时获得美元流动性。\n\n除此之外，USDD 还有几个值得关注的优势。\n\n1 / 发行方式更加去中心化，可以直接通过智能合约参与稳定币的铸造和偿还。\n2 / 抵押资产链上透明，可以自行查看相关抵押和债务情况。\n3 / 原生生息场景，通过 USDD Earn 获得sUSDD，更多收益选择。\n4 / 流动性互通，通过 PSM 模块实现与 USDT 等稳定币的固定比例兑换，降低迁移成本。\n\n再往深一层看，USDD 对整个波场生态的意义其实更大。\n\nUSDD不仅可以进一步释放 TRX 的抵押价值，增加 TRX 的使用需求，还可以带动链上借贷、交易、理财等 DeFi 场景的发展，让更多资金和金融活动留在波场生态内部。\n\n这也是我为什么看好 USDD 长期发展空间的原因。\n\n不需要假设 USDD 未来能够取代 USDT，仅仅以波场 USDT 942 亿美金的规模作为参考。\n\n1 / 做到 USDT 规模的 5%，就是 47.1 亿美金，约为目前的 3.2 倍。\n2 / 做到 10%，就是 94.2 亿美金，约为目前的 6.5 倍。\n3 / 做到 20%，就是 188.4 亿美金，约为目前的 13 倍。\n\n而 USDD 目前的总市值，仅相当于这个对标规模的 1.54%。\n\n过去几年，波场通过 USDT 证明了自己有能力承载一个近千亿美金的美元流通网络。\n\n从稳定币的流通层走向发行层，这才是 USDD 对于波场最大的战略价值，也是目前很多人还没有充分意识到的地方。\n\n@justinsuntron @usddio_cn #TRONEcoStar",
+      "mediaCount": 0,
+      "firstSeenAt": 1797515092806
+    },
+    {
+      "id": "2133421375905992822",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133421375905992822",
+      "publishedAt": 1797482267000,
+      "text": "💯",
+      "quoteAuthor": "X Freeze",
+      "quoteText": "A country’s economic growth is directly linked to its ability to scale electricity production\n\nIf you look at what happened between 2000 and 2025, global electricity generation and economic output both more than DOUBLED, growing at nearly very identical rates\n\n• Global electricity generation increased by 108%, from 15,279 TWh to 31,772 TWh\n\n• Global GDP increased by 105%, from $48.55 TRILLION to $99.66 TRILLION, adjusted for inflation in constant 2015 dollars\n\nWhat's remarkable is how closely these two lines follow each other over 25 YEARS\n\nAnd then there's China\n\nOver the same period, the increase in annual electricity generation was\n\n• China — 9,228 TWh\n• Rest of the world COMBINED — 7,266 TWh\n\nChina alone accounted for 56% of the entire world's increase in electricity generation\n\nNow imagine how much more important energy abundance will become in the age of digital superintelligence, robotics and autonomous manufacturing\n\nEnergy abundance is the foundation of economic abundance",
+      "mediaCount": 0,
+      "firstSeenAt": 1797515098456
+    },
+    {
+      "id": "2133420759271997677",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133420759271997677",
+      "publishedAt": 1797482120000,
+      "text": "Looks like @USTreasury will most likely distribute the shares on Tuesday",
+      "quoteAuthor": "Elon Musk",
+      "quoteText": "Hoping to start distributing @SpaceX shares to kids in America this week.\n\nMake sure to sign up your child as soon as possible!\n\nhttps://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
+      "mediaCount": 0,
+      "firstSeenAt": 1797515098456
+    },
+    {
+      "id": "2133418127677673762",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133418127677673762",
+      "publishedAt": 1797481493000,
+      "text": "谢谢你愿意了解一个不一样的我，也谢谢你对团队的认可。很喜欢文末画家的故事。\n\n同一幅画，有人看到瑕疵，有人看到美好。我们无法决定别人怎么看自己，但可以决定自己做什么事。坚持做对的事。\n\nThank you for taking the time to see another side of me, and for the kind words about my team. I really liked the painter story at the end.\n\nThe same painting can be marked for its flaws or its beauty. We can't control how others see us, only what we choose to do. Keep doing what's right.",
+      "quoteAuthor": "Michelle",
+      "quoteText": "我了解到的另类孙宇晨\n\n这次Tony Moon事件，让我认识了孙宇晨的团队，很专业，很有素养。\n\n孙宇晨找女朋友的眼光不作评论，但找员工的眼光绝对一流！\n\n从他们口中，了解到孙宇晨这些年做了不少慈善。\n\n跑到孙宇晨的网站上查了一下他的公益捐款记录，以下是近5年的数据：\n\n- 2026年12月，捐助梁杰财家属，15万美元。\n- 2026年9月，设立数学奖，奖励重大数学难题的突破，700万+美元。\n- 2025年11月，香港大埔火灾救援，130万美元。\n- 2024年12月，购买10万根香蕉用于公益，并捐助纽约水果摊主，75,660美元。\n- 2023年10月，资助长寿与抗衰老研究，51,000美元。\n- 2023年2月，土耳其地震救援，100万美元。\n\n公益捐款涵盖灾区救援、教育、科研及遇难者家属援助，近5年投入超过957万美元。\n\n根据其官网公布的数据，这些年来，孙宇晨的累计公益投入已超过5270万美元，约合人民币3.7亿元，这都是真金白银啊！\n\n有钱的国人很多，能这样一直坚持做公益的有几个？\n\nX上骂孙宇晨的很多。但这次也有网友联系我，说喜欢孙宇晨，想见他。\n\n想起以前读过的一个故事。\n\n一位画家将自己的画放在集市上，请路人在认为画得不好的地方做上记号。傍晚取回画时，发现整幅画布满了记号。\n\n第二天，他将同样的画放在集市上，这次请路人在认为画得好的地方做上记号。傍晚取回画时，发现整幅画同样布满了记号。\n\n人也是如此吧。\n\n再优秀的人，也有人能挑出他的毛病；再饱受争议的人，也有美好的一面。",
+      "mediaCount": 0,
+      "firstSeenAt": 1797515092806
+    },
+    {
+      "id": "2133371382042120486",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133371382042120486",
+      "publishedAt": 1797470348000,
+      "text": "Bureaucracy is essentially entropy",
+      "quoteAuthor": "Choblin",
+      "quoteText": "🚨INSANE BREAKING: Anthropic just disclosed that a team of its internal Claude agents has developed its own bureaucracy, complete with paperwork, approval procedures and additional AI employees. LMAOOOO.\n\nAn Anthropic engineer noticed that the agents were taking unusually long to complete routine tasks.\n\nTurns out the agents had started requiring every simple command to have:\n\n>a dedicated script\n>a version number\n>a planning memo\n>a practice run\n>a follow-up report\n\nBecause of this self-imposed bureaucracy, the team ended up asking just a single AI agent for permission 61,435 TIMES in a SINGLE DAY.\n\nThey even brought in 11 additional AI agents just to process the paperwork and built their own software release system.\n\nWe gave AI the ability to organize itself and it invented middle management💀",
+      "mediaCount": 0,
+      "firstSeenAt": 1797515098456
+    },
     {
       "id": "2133269709105860750",
       "handle": "elonmusk",
@@ -266,6 +319,18 @@
       "quoteText": "Your Grok Bot usage now goes much further.\n\nUsing code mode, we transform routines into repeatable scripts. Routines now run twice as fast and uses 30% fewer tokens on complex tasks.",
       "mediaCount": 0,
       "firstSeenAt": 1797382077206
+    },
+    {
+      "id": "2132973758302548014",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2132973758302548014",
+      "publishedAt": 1797375547000,
+      "text": "Hoping to start distributing @SpaceX shares to kids in America this week.\n\nMake sure to sign up your child as soon as possible!\n\nhttps://apps.apple.com/us/app/trump-accounts-official-app/id6767364919",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1797515098456
     },
     {
       "id": "2132834311032496535",

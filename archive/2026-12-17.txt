@@ -1,6 +1,6 @@
 ========== 2026-12-17  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 5 条
-生成：2026-12-16T19:27:22.933Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 13 条
+生成：2026-12-17T13:44:59.960Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 00:11  @justinsuntron  id=2133233439901921765 -----------------------
 New accounts on TRON. 🔻
 
@@ -29,3 +29,56 @@ The world in 2027 will be even wilder
 
 [引用 @X Freeze] On January 1, Elon Musk said, “2026 will be a banger” And what an absolutely incredible year it has been for Elon's companies 🚀 • SpaceX successfully caught Starship after its return from orbit for the FIRST TIME in history • Starship V3 made its debut with 39 Raptor 3 engines and subsequently delivered 52 next-generation Starlink V3 satellites into orbit • Tesla launched Cybercab into commercial Robotaxi service, carrying passengers without a steering wheel or pedals • Tesla Robotaxi surpassed
 [链接] https://x.com/elonmusk/status/2133269709105860750
+
+--- 09:19  @elonmusk  id=2133371382042120486 ----------------------------
+Bureaucracy is essentially entropy
+
+[引用 @Choblin] 🚨INSANE BREAKING: Anthropic just disclosed that a team of its internal Claude agents has developed its own bureaucracy, complete with paperwork, approval procedures and additional AI employees. LMAOOOO. An Anthropic engineer noticed that the agents were taking unusually long to complete routine tasks. Turns out the agents had started requiring every simple command to have: >a dedicated script >a version number >a planning memo >a practice run >a follow-up report Because of this self-imposed bur
+[链接] https://x.com/elonmusk/status/2133371382042120486
+
+--- 12:24  @justinsuntron  id=2133418127677673762 -----------------------
+谢谢你愿意了解一个不一样的我，也谢谢你对团队的认可。很喜欢文末画家的故事。
+
+同一幅画，有人看到瑕疵，有人看到美好。我们无法决定别人怎么看自己，但可以决定自己做什么事。坚持做对的事。
+
+Thank you for taking the time to see another side of me, and for the kind words about my team. I really liked the painter story at the end.
+
+The same painting can be marked for its flaws or its beauty. We can't control how others see us, only what we choose to do. Keep doing what's right.
+
+[引用 @Michelle] 我了解到的另类孙宇晨 这次Tony Moon事件，让我认识了孙宇晨的团队，很专业，很有素养。 孙宇晨找女朋友的眼光不作评论，但找员工的眼光绝对一流！ 从他们口中，了解到孙宇晨这些年做了不少慈善。 跑到孙宇晨的网站上查了一下他的公益捐款记录，以下是近5年的数据： - 2026年12月，捐助梁杰财家属，15万美元。 - 2026年9月，设立数学奖，奖励重大数学难题的突破，700万+美元。 - 2025年11月，香港大埔火灾救援，130万美元。 - 2024年12月，购买10万根香蕉用于公益，并捐助纽约水果摊主，75,660美元。 - 2023年10月，资助长寿与抗衰老研究，51,000美元。 - 2023年2月，土耳其地震救援，100万美元。 公益捐款涵盖灾区救援、教育、科研及遇难者家属援助，近5年投入超过957万美元。 根据其官网公布的数据，这些年来，孙宇晨的累计公益投入已超过5270万美元，约合人民币3.7亿元，这都是真金白银啊！ 有钱的国人很多，能这样一直坚持做公益的有几个？ X上骂孙宇晨的很多。但这次也有网友联系我，说喜欢孙宇晨，想见他。 想起以前读过的一个故事。 一位画家将自己的
+[链接] https://x.com/justinsuntron/status/2133418127677673762
+
+--- 12:35  @elonmusk  id=2133420759271997677 ----------------------------
+Looks like @USTreasury will most likely distribute the shares on Tuesday
+
+[引用 @Elon Musk] Hoping to start distributing @SpaceX shares to kids in America this week. Make sure to sign up your child as soon as possible! https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919
+[链接] https://x.com/elonmusk/status/2133420759271997677
+
+--- 12:37  @elonmusk  id=2133421375905992822 ----------------------------
+💯
+
+[引用 @X Freeze] A country’s economic growth is directly linked to its ability to scale electricity production If you look at what happened between 2000 and 2025, global electricity generation and economic output both more than DOUBLED, growing at nearly very identical rates • Global electricity generation increased by 108%, from 15,279 TWh to 31,772 TWh • Global GDP increased by 105%, from $48.55 TRILLION to $99.66 TRILLION, adjusted for inflation in constant 2015 dollars What's remarkable is how closely these 
+[链接] https://x.com/elonmusk/status/2133421375905992822
+
+--- 13:06  @justinsuntron  id=2133428676423548959 -----------------------
+我觉得做到 100 亿没有什么太大问题
+
+[引用 @OxPink💎🌞] 假如 USDD 做到波场 USDT 规模的10% 很多人还是低估了 USDD 的价值，波场 USDT 942 亿美金的规模，而 USDD 目前的总市值才 14.5 亿美金，两者相差近 65 倍。 我一直觉得 “很多人低估了在波场这样一条公链上 launch 一个原生去中心化稳定币的价值” 相比于 USDT 依赖中心化机构发行和管理储备资产，USDD 采用链上超额抵押机制，用户可以通过抵押 TRX 等资产自主铸造稳定币，抵押和清算机制也更加透明。 举例下，如果你长期看好 TRX，但短期又有资金需求，你不需要卖掉手里的 TRX，就可以通过抵押铸造 USDD，在保留资产上涨敞口的同时获得美元流动性。 除此之外，USDD 还有几个值得关注的优势。 1 / 发行方式更加去中心化，可以直接通过智能合约参与稳定币的铸造和偿还。 2 / 抵押资产链上透明，可以自行查看相关抵押和债务情况。 3 / 原生生息场景，通过 USDD Earn 获得sUSDD，更多收益选择。 4 / 流动性互通，通过 PSM 模块实现与 USDT 等稳定币的固定比例兑换，降低迁移成本。 再往深一层看，USDD 对整个波场生态的
+[链接] https://x.com/justinsuntron/status/2133428676423548959
+
+--- 15:39  @elonmusk  id=2133467204968669661 ----------------------------
+（无正文，可能是纯图片/视频帖）
+[媒体] 1 个
+[链接] https://x.com/elonmusk/status/2133467204968669661
+
+--- 16:28  @justinsuntron  id=2133479382308262196 -----------------------
++1M accounts in 5 days. 🔻
+
+[引用 @TRONSCAN] 🎉 TRON’s total accounts have surpassed 421 million! TRON ecosystem continues its rapid growth as we push forward on our mission to decentralize the future.
+[链接] https://x.com/justinsuntron/status/2133479382308262196
+
+--- 18:31  @justinsuntron  id=2133510349035032883 -----------------------
+由 @BitTorrent 与 https://B.AI 合作研发的去中心化 AI 平台即将上线，支持全世界所有 AI 模型去中心化，长期保存与高速网络传输！AI 说人类本世纪最大的财富，必须长期可靠的保存起来！
+
+[引用 @B.AI] 认识一下 Bit Face。 由 https://B.AI × @BitTorrent 联合推出的全新开放模型分发网络，致力于实现去中心化下载、社区共享与模型长期保存。 开放模型，不应该只依赖单一来源。 12 月 18 日，正式推出。 #BAI #BitFace #BitTorrent
+[链接] https://x.com/justinsuntron/status/2133510349035032883
