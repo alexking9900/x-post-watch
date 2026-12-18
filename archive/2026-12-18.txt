@@ -1,6 +1,6 @@
 ========== 2026-12-18  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 10 条
-生成：2026-12-18T13:40:27.195Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 12 条
+生成：2026-12-18T19:31:47.642Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 04:00  @elonmusk  id=2133653537037099196 ----------------------------
 SpaceX shares will be distributed a few days before Christmas
 
@@ -62,3 +62,15 @@ Erdős #1196, settled. #JustinSunPrize
 
 [引用 @The Justin Sun Prize] Erdős Problem #1196 (JSP-001001): how large can the sum of 1/(a log a) be over a primitive set of large integers? The bound is 1 + O(1/log x), settling this 1966 conjecture. Mathematical solution on the award register: Yanyang Li and Quanyu Tang 👇 https://github.com/TheJustinSunPrize/awards/blob/main/awards/README.md
 [链接] https://x.com/justinsuntron/status/2133887510702928029
+
+--- 23:51  @justinsuntron  id=2133953393001705572 -----------------------
+Bitface is now live!
+
+[引用 @BitTorrent] Every AI model torrent and magnet link on the web runs on the BitTorrent v2 protocol. Now there is an official place to find them. Meet Bit Face: A new hub for discovering and seeding open-weight AI models, built with @BAI_AGI and powered by BitTorrent. Start seeding: http://bitface.co
+[链接] https://x.com/justinsuntron/status/2133953393001705572
+
+--- 23:55  @justinsuntron  id=2133954198303896013 -----------------------
+人类 AI 的希望！
+
+[引用 @rtsky777] 现在回过头看孙哥当年收购BitTorrent这笔买卖，是真的有眼光。 我很好奇，孙哥当年收购BitTorrent的时候，有没有想过，有一天会用它来分发AI大模型？😂 今天http://B.AI与BitTorrent联合开发的开放模型索引平台 Bit Face 正式上线了。 看完这个产品的介绍，让我想起了十几年前的互联网。 那个时候我们用BT下载东西，最痛苦的事情莫过于，一个文件下载到了99%，突然就没有速度了。 然后跑到论坛里面发个帖子。 “哪位大哥还有资源，麻烦补个种，好人一生平安。” 说不定过了几个小时，就有一个素未谋面的网友回复你。 “我硬盘里面还有，晚上下班回去给你挂上。” 现在想想还挺有意思的。 那个时候我们甚至都不知道什么叫Web3，什么叫去中心化，就已经在给别人当节点了。 如今AI大模型动辄几十个G、几百个G，模型的存储、分发以及长期保存，恰恰是BitTorrent最擅长解决的问题。 尤其是那些已经迭代了好几个版本的老模型。 对于普通用户而言，肯定是哪个模型最新、性能最好就用哪个。 但对于一些已经基于特定版本完成开发、微调和部署的企业及个人开发者而言，老版本可能比新版本
+[链接] https://x.com/justinsuntron/status/2133954198303896013

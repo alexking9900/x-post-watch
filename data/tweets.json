@@ -3,20 +3,44 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-18T13:40:27.194Z",
+  "updatedAt": "2026-12-18T19:31:47.640Z",
   "meta": {
-    "lastRun": "2026-12-18T13:40:27.194Z",
+    "lastRun": "2026-12-18T19:31:47.640Z",
     "addedThisRun": 8,
-    "totalTweets": 96,
+    "totalTweets": 104,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 502,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
       },
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 502,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -24,9 +48,105 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 39
+    "runs": 40
   },
   "tweets": [
+    {
+      "id": "2133993902692548961",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133993902692548961",
+      "publishedAt": 1797618768000,
+      "text": "In case you’re wondering why Starship is made of stainless steel, which most people normally think of as too heavy for flying objects",
+      "quoteAuthor": "Doge Tipping",
+      "quoteText": "If you want a detailed explanation of why Elon Musk switched Starship from carbon fiber to stainless steel.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797622306139
+    },
+    {
+      "id": "2133992136685343116",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133992136685343116",
+      "publishedAt": 1797618347000,
+      "text": "Big News. TRON Payment Alliance is here! 🔻",
+      "quoteAuthor": "TRON DAO",
+      "quoteText": "[BREAKING]\n\nTRON and @AxiymFinance are launching the TRON Payment Alliance (TPA), enabling banks, financial institutions, and payment providers to access 24/7 stablecoin settlement on TRON through their existing financial infrastructure.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797622303539
+    },
+    {
+      "id": "2133983176456605819",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133983176456605819",
+      "publishedAt": 1797616211000,
+      "text": "The future of AI is in your hands!",
+      "quoteAuthor": "Pirate Face 🏴‍☠️",
+      "quoteText": "Huge for P2P open-weight AI to see His Excellency @justinsuntron and @BitTorrent launching Bit Face.\n\nThe most underrated aspect of BitTorrent is ONE global swarm of seeders, not fragmented silos and walled gardens. True PVE.\n\nThe community achieves that by packing models the same way, resulting in the same infohashes.\n\nPacking Standard v1.1 (200k+ model torrents live today) is open at:\nhttps://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md\n\nIf Bit Face packs v1.1, all networks share seeders and \"liquidity\" from day 1.\n\nLet's build the biggest open-model swarm on earth.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797622303539
+    },
+    {
+      "id": "2133976424419852688",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133976424419852688",
+      "publishedAt": 1797614601000,
+      "text": "China is the biggest and toughest market in the world",
+      "quoteAuthor": "James Stephenson",
+      "quoteText": "Tesla Model Y is the 🥇 selling new car model in China, by both revenue and gross margin... and the Tesla Model 3 is 🥈!\n$TSLA @elonmusk",
+      "mediaCount": 0,
+      "firstSeenAt": 1797622306139
+    },
+    {
+      "id": "2133976209784766717",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133976209784766717",
+      "publishedAt": 1797614550000,
+      "text": "This is the right way to view it",
+      "quoteAuthor": "DogeDesigner",
+      "quoteText": "SpaceX’s Louisiana spaceport would bring Vermilion Parish $25 million a year from land that previously generated just $83,000.\n\nThe $100 billion project also includes:\n\n• 51,000 projected jobs\n• $100 million for coastal protection\n• $75 million for local infrastructure\n• Over 1,200 acres of improved marshland and wetlands\n\nLouisiana Gov. Jeff Landry:\n\n“I feel extremely confident that they’re going to do exactly what they say they’re going to do.”\n\n“These are the things that I have heard my entire lifetime of what Louisiana could become. And it’s happening right here.”\n\nSpaceX President Gwynne Shotwell:\n\n“We will create over 1,200 acres of improved marshland and wetland, freshwater so that the wildlife can thrive.”\n\nShotwell also says the project could help lower residents’ electricity bills by supplying surplus power to the grid.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797622306139
+    },
+    {
+      "id": "2133975583457747018",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133975583457747018",
+      "publishedAt": 1797614401000,
+      "text": "True",
+      "quoteAuthor": "tobi lutke",
+      "quoteText": "The next two weeks will produce some of the best and most creative software and libraries ever created.\n\nIt’s going to be non stop on X.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797622306139
+    },
+    {
+      "id": "2133954198303896013",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133954198303896013",
+      "publishedAt": 1797609302000,
+      "text": "人类 AI 的希望！",
+      "quoteAuthor": "rtsky777",
+      "quoteText": "现在回过头看孙哥当年收购BitTorrent这笔买卖，是真的有眼光。\n\n我很好奇，孙哥当年收购BitTorrent的时候，有没有想过，有一天会用它来分发AI大模型？😂\n\n今天http://B.AI与BitTorrent联合开发的开放模型索引平台 Bit Face 正式上线了。\n\n看完这个产品的介绍，让我想起了十几年前的互联网。\n\n那个时候我们用BT下载东西，最痛苦的事情莫过于，一个文件下载到了99%，突然就没有速度了。\n\n然后跑到论坛里面发个帖子。\n\n“哪位大哥还有资源，麻烦补个种，好人一生平安。”\n\n说不定过了几个小时，就有一个素未谋面的网友回复你。\n\n“我硬盘里面还有，晚上下班回去给你挂上。”\n\n现在想想还挺有意思的。\n\n那个时候我们甚至都不知道什么叫Web3，什么叫去中心化，就已经在给别人当节点了。\n\n如今AI大模型动辄几十个G、几百个G，模型的存储、分发以及长期保存，恰恰是BitTorrent最擅长解决的问题。\n\n尤其是那些已经迭代了好几个版本的老模型。\n\n对于普通用户而言，肯定是哪个模型最新、性能最好就用哪个。\n\n但对于一些已经基于特定版本完成开发、微调和部署的企业及个人开发者而言，老版本可能比新版本更重要。\n\n通过Bit Face，只要社区里面依然有人保留着完整的模型文件并持续做种，其他人就有机会继续获取这个版本，减少对单一托管平台的依赖。\n\n而且我还发现了一个非常实用的功能。\n\n哪怕你之前从其他平台下载过模型，只要版本和文件完全匹配，通过客户端重新校验达到100%，在许可证允许的情况下，就能直接参与做种。\n\n连重新下载一遍都省了。\n\n这里我想给孙哥提个小建议。\n\n能不能在Bit Face首页增加一个「急需补种」的栏目？\n\n一个热门模型有一万个人在做种，多我一个少我一个，影响可能真不大。\n\n但一个冷门模型，如果恰好我的硬盘里面还有一份完整的副本，而全世界又有人正在寻找它，我还真愿意把电脑多开几个晚上。\n\n以前大家总调侃孙哥是币圈的营销天才。\n\n但能把十几年前大家熟悉的下载工具，跟当下最热门的人工智能结合起来，而且两者之间还有如此实际的需求，我觉得这次确实值得给孙哥点个赞。\n\n突然有点期待，以后在AI开发者社区里面，也能看到那句久违的话。\n\n“楼主，已经下载完成，继续做种中。”\n\n@justinsuntron @BAI_AGI @BitTorrent #TRONEcoStar  #BitFace",
+      "mediaCount": 0,
+      "firstSeenAt": 1797622303539
+    },
+    {
+      "id": "2133953393001705572",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133953393001705572",
+      "publishedAt": 1797609110000,
+      "text": "Bitface is now live!",
+      "quoteAuthor": "BitTorrent",
+      "quoteText": "Every AI model torrent and magnet link on the web runs on the BitTorrent v2 protocol. Now there is an official place to find them.\n\nMeet Bit Face: A new hub for discovering and seeding open-weight AI models, built with @BAI_AGI and powered by BitTorrent.\n\nStart seeding: http://bitface.co",
+      "mediaCount": 0,
+      "firstSeenAt": 1797622303539
+    },
     {
       "id": "2133887510702928029",
       "handle": "justinsuntron",
