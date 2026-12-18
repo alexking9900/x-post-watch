@@ -3,44 +3,20 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-18T00:21:15.521Z",
+  "updatedAt": "2026-12-18T13:40:27.194Z",
   "meta": {
-    "lastRun": "2026-12-18T00:21:15.522Z",
-    "addedThisRun": 2,
-    "totalTweets": 88,
+    "lastRun": "2026-12-18T13:40:27.194Z",
+    "addedThisRun": 8,
+    "totalTweets": 96,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -48,9 +24,105 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 38
+    "runs": 39
   },
   "tweets": [
+    {
+      "id": "2133887510702928029",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133887510702928029",
+      "publishedAt": 1797593402000,
+      "text": "Erdős #1196, settled. #JustinSunPrize",
+      "quoteAuthor": "The Justin Sun Prize",
+      "quoteText": "Erdős Problem #1196 (JSP-001001): how large can the sum of 1/(a log a) be over a primitive set of large integers?\n\nThe bound is 1 + O(1/log x), settling this 1966 conjecture.\n\nMathematical solution on the award register: Yanyang Li and Quanyu Tang 👇\nhttps://github.com/TheJustinSunPrize/awards/blob/main/awards/README.md",
+      "mediaCount": 0,
+      "firstSeenAt": 1797601224103
+    },
+    {
+      "id": "2133863612620083401",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133863612620083401",
+      "publishedAt": 1797587705000,
+      "text": ".@deepseek_ai is No.1",
+      "quoteAuthor": "B.AI",
+      "quoteText": "📊 http://B.AI 国产模型品牌 Token 周榜｜12.11–12.17\n\n👑 头部双雄齐涨，规模动能齐升\n@deepseek_ai 周 Token 用量环比大增 53.41%， 持续断层领跑; @Zai_org 则在保持 2 周连增的同时再录得 38.57% 的环比增长，动能持续释放。\n\n🚀 排位竞争升温，生态获客向好\n@TencentHunyuan 本周排名上升 1 位跻身前三, @Alibaba_Qwen 紧随其后连升 2 名跃居第四; @ByteDanceSeed_ 旗下视频模型拉新强劲，新增用户环比大增 200.00%，带动周 Token 用量增长 136.25%。\n\n🎁 DeepSeek-V4.1-Flash-1214 已在 http://B.AI 开启专属 5 折，一站式锁定更多优惠：https://chat.b.ai/leaderboard#discount-title",
+      "mediaCount": 0,
+      "firstSeenAt": 1797601224103
+    },
+    {
+      "id": "2133820904513909095",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133820904513909095",
+      "publishedAt": 1797577522000,
+      "text": "People are blowing the algorithmic conflict between AI and crypto completely out of proportion and reading it entirely backward.\nThis conflict is fundamental. It is not a flaw in crypto, but a foundational upgrade that the entire human financial infrastructure will inevitably have to go through. The upgrade will come with growing pains, yet crypto is always the first stop. It will face the challenge earlier, embrace AI earlier, and complete this evolution far ahead of traditional banks and financial institutions.\nOnce that hurdle is cleared, the financial foundation AI trusts most in this world will be crypto, not traditional banks.\nAI plus blockchain is the future of humanity. Make no mistake about it.",
+      "quoteAuthor": "Kevin Follonier - MR SHIFT 🦁",
+      "quoteText": "E199: THE JUSTIN SUN INTERVIEW\n\nThe $6.2M Banana that he ate, a 4.6M lunch with Buffet, a $50M Relationship Question for Claude, how TRON became the most used Network for stablecoins, why Justin is suing WLFI, the 5,000 BTC that Justin gave away and so much more... this is your chance to get into the mind of the one and only @justinsuntron, Founder of @trondao, master businessman and genius marketer, who doesnt hold back on WSH!\n\nTimestamps:\n0:00 Intro\n2:09 Why Justin Ate a $6.2M Banana\n5:07 Does a $6.2M Banana Need an ROI?\n8:20 Troll, Collector or Builder?\n8:46 Where Justin's Fire Comes From\n12:13 Justin Gave Away 5,000 Bitcoin\n14:34 Why Justin Never Left Crypto\n15:08 Partnerships: @variational_io  @Bitwise\n16:01 Why Justin Paid $4.6M to Lunch With Buffett\n19:21 What Justin Would Tell Buffett Today\n23:05 $100M to Spend? Another Banana\n24:10 How Justin Spots the Next Big Thing\n27:10 Is Tron Just Justin's Brand?\n30:03 Can Tether Freeze Your Money on Tron?\n34:44 What Breaks If Tron Disappears?\n36:45 Partnership: @KASTxyz\n37:36 How Tron Won the World's USDT\n42:48 $10B by 36, 100% in Crypto\n46:18 Justin's Next Bets: AI and Tokenized Stocks\n48:42 What Justin Got Wrong on World Liberty\n51:35 Doing Business With Powerful People\n53:14 Is Suing Just Part of Business?\n57:32 Partnerships: @JupiterExchange @Ethena\n58:16 Why AI Sends Bitcoin to $1M\n1:01:30 AI Hackers vs DeFi: How Justin Stays Safe\n1:06:31 Should Justin Pay $50M for a Baby?\n1:13:17 Why Justin Would Go to Mars",
+      "mediaCount": 0,
+      "firstSeenAt": 1797601224103
+    },
+    {
+      "id": "2133805106453770650",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133805106453770650",
+      "publishedAt": 1797573756000,
+      "text": "Cybercab is something special",
+      "quoteAuthor": "No Safe Words",
+      "quoteText": "Lead Cybercab engineer @EricETesla discusses the history of the product development prior to the Miami launch.\n\nEric; you’ve got a winner.\n2027 going to be insane.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797601225695
+    },
+    {
+      "id": "2133804453341868472",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133804453341868472",
+      "publishedAt": 1797573600000,
+      "text": "Winter wonderland mode in the Christmas release",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1797601225695
+    },
+    {
+      "id": "2133800214360367246",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2133800214360367246",
+      "publishedAt": 1797572589000,
+      "text": "持有 USD1 很简单，就是不安全。这个稳定币背后的开发者，随时都能推送恶意软件，冻结甚至没收你的资产，而且他们以前就这么干过。不管是经济上的损失，还是经济以外的损害，都非常严重。请尽快把手里的 USD1 换成其他稳定币。",
+      "quoteAuthor": "BSCN",
+      "quoteText": "🚨LATEST: Supply of @worldlibertyfi's $USD1 has collapsed -51% in two months. Over $2 BILLION wiped from its market cap.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797601224103
+    },
+    {
+      "id": "2133792828463489118",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133792828463489118",
+      "publishedAt": 1797570828000,
+      "text": "Tesla Reality View turns any scene into a winter wonderland",
+      "quoteAuthor": "Tesla",
+      "quoteText": "Flake it till you make it ❄️",
+      "mediaCount": 0,
+      "firstSeenAt": 1797601225695
+    },
+    {
+      "id": "2133784622580527429",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133784622580527429",
+      "publishedAt": 1797568872000,
+      "text": "Try it out! @Bot",
+      "quoteAuthor": "Texas Twins Dad",
+      "quoteText": "Not sure where to start with Grok Bot?\n\nGive it access to your email and text messages, then ask what it can do to make your workflow more productive. It'll quickly learn about you and proactively guide you through it.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797601225695
+    },
     {
       "id": "2133699885652447513",
       "handle": "elonmusk",
