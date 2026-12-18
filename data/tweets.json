@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-17T19:31:16.141Z",
+  "updatedAt": "2026-12-18T00:21:15.521Z",
   "meta": {
-    "lastRun": "2026-12-17T19:31:16.141Z",
-    "addedThisRun": 0,
-    "totalTweets": 86,
+    "lastRun": "2026-12-18T00:21:15.522Z",
+    "addedThisRun": 2,
+    "totalTweets": 88,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -23,69 +23,9 @@
       },
       {
         "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:hub.slarker.me",
-        "ok": false,
+        "ok": true,
         "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub-retry:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
         "note": ""
-      },
-      {
-        "name": "nitter:nitter.net",
-        "ok": false,
-        "status": 410,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.poast.org",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "nitter:xcancel.com",
-        "ok": false,
-        "status": 451,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.privacydev.net",
-        "ok": false,
-        "status": 0,
-        "note": "ECONNREFUSED"
-      },
-      {
-        "name": "nitter:nitter.tiekoetter.com",
-        "ok": false,
-        "status": 200,
-        "note": "非 RSS 响应"
       },
       {
         "name": "rsshub:hub.slarker.me",
@@ -101,76 +41,40 @@
       },
       {
         "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:hub.slarker.me",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.net",
-        "ok": false,
-        "status": 410,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.poast.org",
-        "ok": false,
+        "ok": true,
         "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "nitter:xcancel.com",
-        "ok": false,
-        "status": 451,
         "note": ""
-      },
-      {
-        "name": "nitter:nitter.privacydev.net",
-        "ok": false,
-        "status": 0,
-        "note": "ECONNREFUSED"
-      },
-      {
-        "name": "nitter:nitter.tiekoetter.com",
-        "ok": false,
-        "status": 200,
-        "note": "非 RSS 响应"
       }
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 37
+    "runs": 38
   },
   "tweets": [
+    {
+      "id": "2133699885652447513",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133699885652447513",
+      "publishedAt": 1797548669000,
+      "text": "Congratulations, Tesla Megapack team!",
+      "quoteAuthor": "Tesla Megapack",
+      "quoteText": "We produced our 30,000th Megapack 2 XL out of Megafactory California last week. In 4 years, that's over 117 GWh of energy storage",
+      "mediaCount": 0,
+      "firstSeenAt": 1797553274020
+    },
+    {
+      "id": "2133653537037099196",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2133653537037099196",
+      "publishedAt": 1797537619000,
+      "text": "SpaceX shares will be distributed a few days before Christmas",
+      "quoteAuthor": "Joe Gebbia",
+      "quoteText": "Parents can claim their kid's account now, to receive one of @elonmusk's shares in SpaceX as soon as next week.\n\nDownload the app, or visit the website. Reply to this thread with any issues.\n\niOS: https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919\n\nAndroid: https://play.google.com/store/apps/details\n\nWeb: http://TrumpAccount.com",
+      "mediaCount": 0,
+      "firstSeenAt": 1797553274020
+    },
     {
       "id": "2133510349035032883",
       "handle": "justinsuntron",
