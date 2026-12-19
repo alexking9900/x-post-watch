@@ -1,0 +1,7 @@
+========== 2019-05-27  X 帖子归档（中国时间 Asia/Shanghai）==========
+账号：@justinsuntron、@elonmusk　共 1 条
+生成：2026-12-19T13:28:48.100Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+--- 17:59  @justinsuntron  id=1132949563268947969 -----------------------
+Welcome to the next generation of decentralized storage systems! #BTFS will be the largest decentralized P2P storage network with close to 100 million @BitTorrent user nodes, over 1000 #TRON full nodes, 27 SR nodes, and global #TronGrid nodes. 3 days left! Are you excited?
+[媒体] 1 个
+[链接] https://x.com/justinsuntron/status/1132949563268947969
