@@ -3,10 +3,10 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-19T19:27:04.740Z",
+  "updatedAt": "2026-12-20T00:12:52.937Z",
   "meta": {
-    "lastRun": "2026-12-19T19:27:04.741Z",
-    "addedThisRun": 1,
+    "lastRun": "2026-12-20T00:12:52.937Z",
+    "addedThisRun": 0,
     "totalTweets": 294,
     "sources": [
       {
@@ -23,72 +23,24 @@
       },
       {
         "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
-        "status": 503,
+        "ok": true,
+        "status": 0,
         "note": ""
       },
       {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:hub.slarker.me",
+        "name": "rsshub:hub.slarker.me",
         "ok": false,
         "status": 0,
         "note": "The operation was aborted due to timeout"
       },
       {
-        "name": "rsshub-retry:rsshub.bestblogs.dev",
+        "name": "rsshub:rsshub.bestblogs.dev",
         "ok": false,
         "status": 503,
         "note": ""
       },
       {
-        "name": "nitter:nitter.net",
-        "ok": false,
-        "status": 410,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.poast.org",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "nitter:xcancel.com",
-        "ok": false,
-        "status": 451,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.privacydev.net",
-        "ok": false,
-        "status": 0,
-        "note": "ECONNREFUSED"
-      },
-      {
-        "name": "nitter:nitter.tiekoetter.com",
-        "ok": false,
-        "status": 200,
-        "note": "非 RSS 响应"
-      },
-      {
-        "name": "rsshub:hub.slarker.me",
+        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -96,7 +48,7 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 43
+    "runs": 44
   },
   "tweets": [
     {
