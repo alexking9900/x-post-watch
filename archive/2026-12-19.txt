@@ -1,6 +1,6 @@
 ========== 2026-12-19  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 6 条
-生成：2026-12-18T19:31:47.643Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 8 条
+生成：2026-12-21T00:35:06.890Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 01:20  @elonmusk  id=2133975583457747018 ----------------------------
 True
 
@@ -36,3 +36,15 @@ In case you’re wondering why Starship is made of stainless steel, which most p
 
 [引用 @Doge Tipping] If you want a detailed explanation of why Elon Musk switched Starship from carbon fiber to stainless steel.
 [链接] https://x.com/elonmusk/status/2133993902692548961
+
+--- 16:01  @justinsuntron  id=2134197318606020924 -----------------------
+BTT 迎来 AI 新时代！
+
+[引用 @OxPink💎🌞] DePIN 板块普遍回调，BTT 却逆势上涨19.48% DePIN 板块主流项目过去30天的表现，TAO 跌了18.22%，ICP 跌了36.71%，RENDER 跌了27.50%，FIL 跌了28.89%，AKT 跌了27.85%，GRASS 跌了26.51%。 BTT 却上涨了19.48%，走出了独立行情。 1/ 很多人对 BitTorrent 的印象可能还停留在 BT 下载、P2P 文件传输 实际上2018年进入波场生态之后，一直在探索区块链与 P2P 网络的结合。 DePIN 这个赛道的核心，是把现实世界分散的资源组织起来，让普通用户也能贡献带宽、存储、算力等资源，并通过网络获得激励。 而 BitTorrent 原本就具备 P2P 文件分发的技术基础。 2/ Bit Face 上线，BitTorrent 开始切入 AI 模型分发 12月18日，Bit Face 正式上线，它是一个面向开放 AI 模型的索引与分发平台。 现在 AI 模型越来越多，很多开源模型文件体积非常大，用户在下载、分享和保存模型时，经常会遇到服务器带宽、下载速度等问题。 Bit Face 则尝试利用 Bit
+[链接] https://x.com/justinsuntron/status/2134197318606020924
+
+--- 17:54  @justinsuntron  id=2134225787876499954 -----------------------
+.@BAI_AGI
+
+[引用 @Anthropic] We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it is. It’s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private. https://anthropic.com/research/progress-on-flashprove
+[链接] https://x.com/justinsuntron/status/2134225787876499954

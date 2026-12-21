@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-20T19:29:12.325Z",
+  "updatedAt": "2026-12-21T00:35:06.887Z",
   "meta": {
-    "lastRun": "2026-12-20T19:29:12.325Z",
-    "addedThisRun": 0,
-    "totalTweets": 294,
+    "lastRun": "2026-12-21T00:35:06.887Z",
+    "addedThisRun": 8,
+    "totalTweets": 302,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -48,9 +48,81 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 46
+    "runs": 47
   },
   "tweets": [
+    {
+      "id": "2134756778826990060",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2134756778826990060",
+      "publishedAt": 1797800652000,
+      "text": "Postponing Starship launch to tomorrow.\n\nSeveral issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1797813305386
+    },
+    {
+      "id": "2134746030876889172",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2134746030876889172",
+      "publishedAt": 1797798090000,
+      "text": "Thanks!",
+      "quoteAuthor": "SamWise",
+      "quoteText": "I burned 1.4 billion tokens on Grok Bot last week and still turned training data sharing on yesterday. Not because I love handing over data, because I drive Tesla FSD and I already know how this loop works.\n\nAnyone who actually lives in these bots all day knows the real bottleneck isn't getting a clever first answer. It's the long back-and-forth.\n\nA bot misses what you're really after and keeps throwing out \"how about this?\" versions. So you give it more context to steer it, and instead of blending that into the whole picture, it latches onto only the last thing you said and forgets the five other points you just talked through.\n\nThat's basically the AI version of an FSD disengagement. You don't need a million examples of a bot nailing a clean one-shot prompt any more than Tesla needs another million miles of straight empty highway. You need the exact moments it drifted, lost the plot, and made a human spend ten extra messages pulling it back on track.\n\nA huge chunk of my 1.4 billion tokens last week went straight into that kind of friction. If sharing those messy threads lets the team actually see where context slips and fix it, I'm happy to send the tape. Same reason I hit the voice button in my truck when FSD does something weird: I want the next version to actually hold the whole road.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797813305386
+    },
+    {
+      "id": "2134718289553346720",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2134718289553346720",
+      "publishedAt": 1797791476000,
+      "text": "Allowing us to improve Grok Bot would be super appreciated!\n\nOn Wednesday this week, I will do an hour of Q&A with the SpaceX team about what we can do to make Bot more useful.",
+      "quoteAuthor": "X Freeze",
+      "quoteText": "Here's why I think turning on “Improve Grok Bot and more” is so important\n\nAbout a month ago, I experienced a strange issue with Grok Bot that affected a very small percentage of users, and I happened to be one of them\n\nI couldn't book hotels or complete several other tasks that I had become completely dependent on Grok Bot for\n\nI reached out to two engineers working on Grok Bot, and both responded almost immediately\n\nI shared the chat ID of the conversation where I was experiencing the issue, which allowed them to investigate exactly what was going wrong\n\nIn less than 48 hours, they had fixed the issue and personally messaged me asking me to give it another try\n\nI literally booked a hotel and canceled it just to make sure everything was working again\n\nYou have no idea how relieved I was. That's when I realized just how much I had come to rely on Grok Bot in my everyday life\n\nThis is exactly what Elon was talking about\n\nSometimes, a single real-world failure is far more valuable than a million successful interactions\n\nSharing these edge cases helps the engineering team identify problems they might otherwise never encounter and improve Grok Bot for everyone\n\nThe Grok Bot engineering team did an incredible job, and I couldn't be more appreciative of how quickly they responded and followed up personally\n\nThey're truly amazing and extremely fast",
+      "mediaCount": 0,
+      "firstSeenAt": 1797813305386
+    },
+    {
+      "id": "2134707795870327004",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2134707795870327004",
+      "publishedAt": 1797788974000,
+      "text": "True",
+      "quoteAuthor": "Shaun Maguire",
+      "quoteText": "As Bill Riley said in this (@Boca_Bill_R)\n\n\"This is the end of the beginning\"\n\nIt is impossible to overstate how significant of a role Starship will play in humanity's future\n\nThis won't be fully obvious over the next year or two, while the program is still ramping and working out kinks\n\nBut in ten years its impact will be staggering and undeniable\n\nInspiring work from the @SpaceX team",
+      "mediaCount": 0,
+      "firstSeenAt": 1797813305386
+    },
+    {
+      "id": "2134625137974706463",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2134625137974706463",
+      "publishedAt": 1797769266000,
+      "text": "我听说有人在散布谣言，说我起诉 World Liberty Financial 的官司已经结束了。这是假新闻。事实如下。\n\n我对 World Liberty 的诉讼正在加州州法院继续推进。\n\n12 月 9 日，我在旧金山的加州高等法院起诉了 World Liberty。案名为 Sun v. World Liberty Financial LLC，案号 CGC-26-643519。\n\n我将主动撤回在联邦法院对 World Liberty 的起诉。Donato 法官已经认定，World Liberty 及其律师没有披露公司的外国公民身份，属于鲁莽行为，并命令他们支付我为反对其强制仲裁动议而花的部分费用。联邦案双方将提交一份联合协议，叫作“约定”（stipulation），请 Donato 法官责令 World Liberty 支付这些费用，并驳回联邦案。\n\n追究 World Liberty 责任的斗争仍在继续。\n\n事情的来龙去脉\n\n我是 World Liberty 最早、也是最大的投资人之一。2024 年 11 月，我根据与 World Liberty 签订的《代币购买协议》，同意买入 3000 万美元的 WLFI 代币，后来把总投资增加到 4500 万美元。\n\n今年 4 月，我起诉了 World Liberty，主张该公司以欺诈手段诱使我投资，随后又非法冻结了我的代币。根据我的《代币购买协议》，我有权在加州的联邦法院或州法院提起诉讼。我选择了联邦法院，案子分给了北加州联邦地区法院的 Donato 法官。\n\n像我这样的案子，只有在双方来自不同地方时，联邦法院才能审理。像我这样的外国原告，可以在联邦法院起诉美国被告，但一般不能在那里起诉外国被告。在这个问题上，像 World Liberty 这样的公司，其公民身份要看它的每一位所有者，只要有一个所有者是外国人，公司就算外国的。换句话说，只要 World Liberty 及其所有者全都是美国人，我的案子就可以在联邦法院审理。联邦法院的规则要求 World Liberty 在案件开始时提交一份披露，列明它的每一位所有者以及各自是哪里的公民。World Liberty 的披露只列了一个实体，就是 World Liberty 自己，并且只写了佛罗里达州这一个公民身份。它的律师还出具证明，称不知道还有其他需要披露的人。\n\nWorld Liberty 提出动议，请 Donato 法官强制把我的诉求交付仲裁，想把我的案子从公开法庭拉进秘密的仲裁程序。我反对这项动议，我的律师为此花了几个月时间、几十万美元。8 月的一次听证会上，Donato 法官表示，他不认为我的诉求应该交付仲裁。随后他裁定，我的部分诉求留在公开法庭审理，部分交付仲裁，并命令双方协商，拿出一份方案，确定哪些诉求留在法庭、哪些去仲裁。\n\n不到一周后，World Liberty 突然“更正”了它的披露：原来它的所有权链条上只列了一个成员，现在列了 22 个，公民身份变成了佛罗里达州、特拉华州、波多黎各和阿联酋。World Liberty 随即改口，声称联邦法院对我的案子没有管辖权，因为它有阿联酋公民身份，案子两边就都有外国当事人了。这其中的讽刺显而易见：World Liberty 卖代币的时候，以美国身份为荣；等到需要逃出美国联邦法庭的时候，才发现了自己的阿联酋血统。\n\n12 月，我在加州州法院重新起诉了 World Liberty。同时，我请求 Donato 法官追究 World Liberty 及其律师的责任，因为我认为他们提交了误导性的披露；我还要求，World Liberty 耍手段造成的代价，应由他们承担，而不是由我承担。上周在 Donato 法官面前的听证会上，法官命令 World Liberty 一方赔偿我的团队“因你们而本不该花的钱”，因为 World Liberty 和他们的律师“两次违反地方规则”，并且“搞出了一大摊乱子”。法官同时指出，他对 World Liberty 突然更正披露的时机感到怀疑。他说：“时机很可疑，正如原告方的各位同事所指出的。我刚告诉你们我对强制仲裁有严重疑虑，六天之后，你们就突然发来一封邮件……说‘哦，看来我们这里没有管辖权。’”\n\n正因如此，我的案子现在在加州州法院继续进行，World Liberty 必须在那里为自己的行为作出交代。",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1797813260036
+    },
+    {
+      "id": "2134624646037225690",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2134624646037225690",
+      "publishedAt": 1797769149000,
+      "text": "I am hearing that rumors are being spread that my lawsuit against World Liberty Financial is over. That's fake news.\n\nHere are the facts.\n\nMy case against World Liberty is moving forward in California state court.\n\nOn December 9, I filed my lawsuit against World Liberty in California Superior Court in San Francisco. The case is captioned Sun v. World Liberty Financial LLC, Case No. CGC-26-643519.\n\nI will be voluntarily dismissing my federal court lawsuit against World Liberty. Judge Donato has determined that World Liberty and its lawyers were reckless in failing to disclose the company's UAE foreign citizenship, and he ordered them to pay certain costs I incurred opposing their motion to compel arbitration. Both sides in the federal case will file a joint agreement, called a stipulation, asking Judge Donato to require World Liberty to pay those costs and to dismiss the federal case.\n\nThe fight to hold World Liberty accountable continues.\n\nHow we got here\n\nI was one of World Liberty's earliest and largest investors. In November 2024, I agreed to buy $30 million in WLFI tokens under a Token Purchase Agreement with World Liberty, and I later increased my total investment to $45 million.\n\nIn April, I sued World Liberty, claiming that the company induced my investment through fraud and then unlawfully froze my tokens. My Token Purchase Agreement gives me the right to bring my claims in either California federal or state court. I chose federal court, and the case was assigned to Federal Judge Donato in the Northern District of California.\n\nFederal courts can hear a case like mine only when the two sides come from different places. Foreign plaintiffs like me can sue an American defendant in federal court, but foreign plaintiffs generally cannot sue a foreign defendant there. For these purposes, a company like World Liberty takes on the citizenship of each of its owners, so a single foreign owner makes the company foreign.\n\nIn other words, so long as World Liberty and all of its owners were American, my case could be heard in federal court. The federal court's rules required World Liberty to file a disclosure at the start of the case identifying every one of its owners and where each is a citizen. World Liberty's disclosure identified only one entity, World Liberty itself, and listed Florida as its sole citizenship. Its lawyers certified that they were unaware of anyone else who needed to be disclosed.\n\nWorld Liberty filed a motion asking Judge Donato to compel arbitration of my claims, seeking to pull my case out of open court and into secret arbitration proceedings. I opposed that motion, and my lawyers spent months and hundreds of thousands of dollars fighting it. At a hearing in August, Judge Donato signaled that he was not persuaded that my claims belonged in arbitration. Instead, Judge Donato ruled that certain of my claims should stay in open court and certain claims should be sent to arbitration, and ordered the parties to meet and confer to come up with a proposed agreement on which claims stay in open court and which go to arbitration.\n\nLess than a week later, World Liberty suddenly \"corrected\" its disclosure. Where it had previously listed only one member in its ownership chain, it now listed 22, and claimed citizenship in Florida, Delaware, Puerto Rico, and the UAE. World Liberty then changed its position to claim that the federal court has no jurisdiction over my case, since its UAE citizenship means there are foreign parties on both sides of the case. The irony is hard to miss. World Liberty was proudly American when it was selling tokens. It discovered its UAE roots only when it needed a way out of an American federal courtroom.\n\nIn December, I re-filed my lawsuit against World Liberty in California state court. In parallel, I asked Judge Donato to hold World Liberty and its lawyers accountable for what I believe was a misleading disclosure, and to make sure that the cost of World Liberty's gamesmanship fell on them, not on me. At a hearing before Judge Donato last week, he ordered World Liberty's side to compensate my team for \"money they shouldn't have spent due to you,\" because World Liberty and their lawyers \"violated the local rule twice\" and \"created a big mess.\" In doing so, Judge Donato noted that he was suspicious of the timing of World Liberty's sudden corrective disclosure, stating: \"The timing is suspicious, as your colleagues on the plaintiff side have suggested. So all of a sudden six days after I tell you that I have serious doubts about compelling arbitration, all of a sudden you sail in an email . . . saying, 'Oh, looks like we don't have jurisdiction here.'\"\n\nThat is why my case now continues in California state court, where World Liberty will have to answer for its conduct.",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1797813260036
+    },
     {
       "id": "2134322845324808310",
       "handle": "elonmusk",
@@ -62,6 +134,30 @@
       "quoteText": "Full and rapid reusability of rockets is one of the most daunting engineering challenges humanity has ever undertaken, where getting it right will open our pathway to the stars.\n\nWatch \"Don't Panic\" and go alongside the team who is making it possible.",
       "mediaCount": 0,
       "firstSeenAt": 1797708423239
+    },
+    {
+      "id": "2134225787876499954",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2134225787876499954",
+      "publishedAt": 1797674054000,
+      "text": ".@BAI_AGI",
+      "quoteAuthor": "Anthropic",
+      "quoteText": "We’ve updated FlashProve, our prototype for provable inference—a tool to help verify that a model provider is running the model it says it is. It’s up to 30x more efficient, can prove that safeguards were applied, and can keep model architecture private.\nhttps://anthropic.com/research/progress-on-flashprove",
+      "mediaCount": 0,
+      "firstSeenAt": 1797813260036
+    },
+    {
+      "id": "2134197318606020924",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2134197318606020924",
+      "publishedAt": 1797667266000,
+      "text": "BTT 迎来 AI 新时代！",
+      "quoteAuthor": "OxPink💎🌞",
+      "quoteText": "DePIN 板块普遍回调，BTT 却逆势上涨19.48%\n\nDePIN 板块主流项目过去30天的表现，TAO 跌了18.22%，ICP 跌了36.71%，RENDER 跌了27.50%，FIL 跌了28.89%，AKT 跌了27.85%，GRASS 跌了26.51%。\n\nBTT 却上涨了19.48%，走出了独立行情。\n\n1/ 很多人对 BitTorrent 的印象可能还停留在 BT 下载、P2P 文件传输\n\n实际上2018年进入波场生态之后，一直在探索区块链与 P2P 网络的结合。\n\nDePIN 这个赛道的核心，是把现实世界分散的资源组织起来，让普通用户也能贡献带宽、存储、算力等资源，并通过网络获得激励。\n\n而 BitTorrent 原本就具备 P2P 文件分发的技术基础。\n\n2/ Bit Face 上线，BitTorrent 开始切入 AI 模型分发\n\n12月18日，Bit Face 正式上线，它是一个面向开放 AI 模型的索引与分发平台。\n\n现在 AI 模型越来越多，很多开源模型文件体积非常大，用户在下载、分享和保存模型时，经常会遇到服务器带宽、下载速度等问题。\n\nBit Face 则尝试利用 BitTorrent 原本的 P2P 网络，让用户能够发现、下载和分享开放模型。用户可以通过 Torrent 或磁力链接获取模型文件，也可以参与做种，帮助其他用户完成下载。\n\n过去 BitTorrent 主要解决的是大文件传输问题，现在 AI 模型越来越成为重要的数字资源，P2P 分发也有了新的应用场景。\n\n3/ 不只是 Bit Face，BTT 还有 AI 算力和 BTTC 布局\n\nBTTInferGrid 主要面向去中心化 AI 推理，通过整合分散的 GPU 资源，为 AI 开发者提供算力支持。\n\nBTTC 则负责跨链、智能合约和链上结算等基础设施。\n\nBitTorrent 负责 P2P 内容分发，Bit Face 探索 AI 模型分发，BTTInferGrid 面向去中心化算力，BTTC 提供链上基础设施。\n\n4/ 回购销毁叠加生态扩张，BTT 的代币价值逻辑也在变化\n\n今年 BitTorrent 启动了长期回购销毁计划，提出将去中心化业务收入的100%用于回购 BTT，10月份完成的首轮销毁，约有21.62万亿枚 BTT 被转入黑洞地址。\n\n从 BT 下载，到 AI 模型分发，再到去中心化算力，BitTorrent 正在尝试把过去积累的 P2P 优势带进 AI 时代。\n\n@justinsuntron @BitTorrent #TRONEcoStar",
+      "mediaCount": 0,
+      "firstSeenAt": 1797813260036
     },
     {
       "id": "2133993902692548961",
