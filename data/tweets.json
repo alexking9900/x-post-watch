@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-21T13:48:10.437Z",
+  "updatedAt": "2026-12-21T19:33:09.159Z",
   "meta": {
-    "lastRun": "2026-12-21T13:48:10.437Z",
-    "addedThisRun": 7,
-    "totalTweets": 309,
+    "lastRun": "2026-12-21T19:33:09.159Z",
+    "addedThisRun": 4,
+    "totalTweets": 313,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -29,6 +29,18 @@
       },
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -36,9 +48,57 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 48
+    "runs": 49
   },
   "tweets": [
+    {
+      "id": "2135050659636400221",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135050659636400221",
+      "publishedAt": 1797870719000,
+      "text": "Every month, as more children are signed up with accounts, they will each receive two SpaceX shares",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1797881587658
+    },
+    {
+      "id": "2135049933073821958",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135049933073821958",
+      "publishedAt": 1797870546000,
+      "text": "",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1797881587658
+    },
+    {
+      "id": "2135049463123288355",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135049463123288355",
+      "publishedAt": 1797870433000,
+      "text": "Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1797881587658
+    },
+    {
+      "id": "2135049293719314807",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135049293719314807",
+      "publishedAt": 1797870393000,
+      "text": "",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1797881587658
+    },
     {
       "id": "2134963061333307841",
       "handle": "justinsuntron",
