@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-21T19:33:09.159Z",
+  "updatedAt": "2026-12-22T00:24:45.531Z",
   "meta": {
-    "lastRun": "2026-12-21T19:33:09.159Z",
+    "lastRun": "2026-12-22T00:24:45.531Z",
     "addedThisRun": 4,
-    "totalTweets": 313,
+    "totalTweets": 317,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -29,18 +29,6 @@
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -48,9 +36,57 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 49
+    "runs": 50
   },
   "tweets": [
+    {
+      "id": "2135148326664495266",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135148326664495266",
+      "publishedAt": 1797894004000,
+      "text": "🇺🇸🇺🇸",
+      "quoteAuthor": "NASA Administrator Jared Isaacman",
+      "quoteText": "My daughter is inspired.. I think. Congrats @elonmusk and the @SpaceX team on the undeniable progress!",
+      "mediaCount": 0,
+      "firstSeenAt": 1797899084030
+    },
+    {
+      "id": "2135148038163190229",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135148038163190229",
+      "publishedAt": 1797893936000,
+      "text": "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1797899084030
+    },
+    {
+      "id": "2135133225840472487",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135133225840472487",
+      "publishedAt": 1797890404000,
+      "text": "Each Starlink V3 satellite has >10X the bandwidth of V2",
+      "quoteAuthor": "SpaceX",
+      "quoteText": "Deployment of 24 @Starlink V3 satellites underway",
+      "mediaCount": 0,
+      "firstSeenAt": 1797899084030
+    },
+    {
+      "id": "2135128828116611551",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135128828116611551",
+      "publishedAt": 1797889356000,
+      "text": "Starship now in orbit",
+      "quoteAuthor": "SpaceX",
+      "quoteText": "Starship performs its orbital insertion burn and is now orbiting Earth",
+      "mediaCount": 0,
+      "firstSeenAt": 1797899084030
+    },
     {
       "id": "2135050659636400221",
       "handle": "elonmusk",
