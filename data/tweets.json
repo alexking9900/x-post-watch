@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-22T00:24:45.531Z",
+  "updatedAt": "2026-12-22T13:48:24.765Z",
   "meta": {
-    "lastRun": "2026-12-22T00:24:45.531Z",
-    "addedThisRun": 4,
-    "totalTweets": 317,
+    "lastRun": "2026-12-22T13:48:24.765Z",
+    "addedThisRun": 8,
+    "totalTweets": 325,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -29,6 +29,18 @@
       },
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -36,9 +48,105 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 50
+    "runs": 51
   },
   "tweets": [
+    {
+      "id": "2135344615821877755",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2135344615821877755",
+      "publishedAt": 1797940803000,
+      "text": ".@tenet_network and @0xPolygon on TRON. 🔻",
+      "quoteAuthor": "TRON DAO",
+      "quoteText": "Interoperability is shaping the future of stablecoin payments.\n\nOur latest article explores how TRON’s integrations with TENET and Polygon’s Open Money Stack are expanding stablecoin liquidity access and enabling new institutional payment opportunities. https://x.com/i/article/2135095403955806208",
+      "mediaCount": 0,
+      "firstSeenAt": 1797947270476
+    },
+    {
+      "id": "2135340889191182764",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2135340889191182764",
+      "publishedAt": 1797939915000,
+      "text": "https://B.AI 开始做活动了",
+      "quoteAuthor": "B.AI",
+      "quoteText": "📢 http://B.AI GLM-5.4 折扣再加码：现享 6.5 折，立省 35%\n\nhttp://B.AI 再次降低 GLM-5.4 调用成本！折扣从原来的 8.5 折升级至 6.5 折，API 与 Chat 均可享受，让长文本处理与 Coding 工作流以更低成本高效运行。\n\nGLM-5.4 核心亮点：\n▪️ 首款采用 Loop Transformer 架构的模型\n▪️ 原生视觉理解，兼具通用 Coding 能力\n▪️ 1M 超长上下文，综合智能水平对标 2–3T 级模型\n\n👉 立即体验： https://chat.b.ai/chat",
+      "mediaCount": 0,
+      "firstSeenAt": 1797947270476
+    },
+    {
+      "id": "2135254003495678264",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2135254003495678264",
+      "publishedAt": 1797919200000,
+      "text": "Award claims need identity verification. #JustinSunPrize",
+      "quoteAuthor": "The Justin Sun Prize",
+      "quoteText": "Public handles, model names, or wallet addresses alone are not enough to claim a Justin Sun Prize award.\n\nEvery claimant must open an award-claim issue personally on GitHub and complete identity verification by email.\n\n#JustinSunPrize FAQ 👇\nhttps://www.hejustinsun.com/prize/faq",
+      "mediaCount": 0,
+      "firstSeenAt": 1797947270476
+    },
+    {
+      "id": "2135252921277177887",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135252921277177887",
+      "publishedAt": 1797918942000,
+      "text": "Made on Earth by humans",
+      "quoteAuthor": "Andrew McCarthy",
+      "quoteText": "This was the riskiest shot of the day for me- 400mm focal length from right next to the launch pad didn't have much room for error.\n\nWow. Probably my clearest shot of the engines to date.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797947303263
+    },
+    {
+      "id": "2135251831257223350",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135251831257223350",
+      "publishedAt": 1797918682000,
+      "text": "Yeah",
+      "quoteAuthor": "Beff",
+      "quoteText": "The last engineering marvel produced strictly by humans.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797947303263
+    },
+    {
+      "id": "2135247530057220493",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135247530057220493",
+      "publishedAt": 1797917656000,
+      "text": "Cool",
+      "quoteAuthor": "Tesla Owners Silicon Valley",
+      "quoteText": "Every day I’m becoming more efficient and productive because of Grok @bot",
+      "mediaCount": 0,
+      "firstSeenAt": 1797947303263
+    },
+    {
+      "id": "2135214468145799199",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2135214468145799199",
+      "publishedAt": 1797909774000,
+      "text": "16.6B transactions on TRON. 🔻",
+      "quoteAuthor": "TRONSCAN",
+      "quoteText": "TRON total transactions have surpassed 16.6 billion, with 421M+ accounts and counting.\n\nTRON continues to drive global blockchain adoption through growing network activity and expanding ecosystem utility. 🚀",
+      "mediaCount": 0,
+      "firstSeenAt": 1797947270476
+    },
+    {
+      "id": "2135210947665125883",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135210947665125883",
+      "publishedAt": 1797908934000,
+      "text": "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028",
+      "quoteAuthor": "Starlink",
+      "quoteText": "Today’s Starlink payload will add up to 24 Terabits of capacity to the constellation",
+      "mediaCount": 0,
+      "firstSeenAt": 1797947303263
+    },
     {
       "id": "2135148326664495266",
       "handle": "elonmusk",
