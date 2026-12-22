@@ -3,44 +3,20 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-22T13:48:24.765Z",
+  "updatedAt": "2026-12-22T19:37:00.601Z",
   "meta": {
-    "lastRun": "2026-12-22T13:48:24.765Z",
-    "addedThisRun": 8,
-    "totalTweets": 325,
+    "lastRun": "2026-12-22T19:37:00.601Z",
+    "addedThisRun": 5,
+    "totalTweets": 330,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -48,9 +24,69 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 51
+    "runs": 52
   },
   "tweets": [
+    {
+      "id": "2135458009702666748",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135458009702666748",
+      "publishedAt": 1797967839000,
+      "text": "Starship entering the atmosphere",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1797968219101
+    },
+    {
+      "id": "2135452303075512483",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135452303075512483",
+      "publishedAt": 1797966478000,
+      "text": "True",
+      "quoteAuthor": "Nate Esparza",
+      "quoteText": "Starlink Mini with a built-in battery is wild, you can literally post on 𝕏 from anywhere on earth now 🚀",
+      "mediaCount": 0,
+      "firstSeenAt": 1797968219101
+    },
+    {
+      "id": "2135451845967634938",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135451845967634938",
+      "publishedAt": 1797966369000,
+      "text": "Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval.\n\nIt is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.",
+      "quoteAuthor": "Elon Musk",
+      "quoteText": "Neuralink is many leagues ahead of any other brain interface technology.\n\nIt is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797968219101
+    },
+    {
+      "id": "2135450804199043284",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135450804199043284",
+      "publishedAt": 1797966121000,
+      "text": "Neuralink is many leagues ahead of any other brain interface technology.\n\nIt is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.",
+      "quoteAuthor": "Sourcery with Molly O'Shea",
+      "quoteText": "Neuralink’s brain implant is the size of a quarter, wireless, & hidden under your hair\n\n@ashleevance says the device itself is massively underrated:\n\n“The comparable thing is this thing called a Utah Array, where the actual chip is small, & it gets hammered into your brain with a pneumatic little tiny hammer.”\n\n“The device that sits on it is almost the size of my fist. & usually you have 2, so the only time you get to use that device is in a hospital, & it takes 12 people.”\n\n“Whereas Neuralink, it’s the size of a quarter. It’s a little chip. It’s wireless, & the battery lasts for many, many hours.”\n\n“If you see Noland (@ModdedQuad), he has hair grown over it, but you would never know he has a brain implant. You would have to really feel to find it.”\n\n@elonmusk",
+      "mediaCount": 0,
+      "firstSeenAt": 1797968219101
+    },
+    {
+      "id": "2135386124264865800",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2135386124264865800",
+      "publishedAt": 1797950700000,
+      "text": "1,072 problems. #JustinSunPrize",
+      "quoteAuthor": "The Justin Sun Prize",
+      "quoteText": "Repository snapshot (22 Dec 2026):\n• 1,072 problems in the Justin Sun Prize problem bank\n• 13 confirmed awards across 11 problems (7 Lean formalization, 6 mathematical solution)\n• 50 problems in the MathDB pilot\n\nPublic records: https://github.com/TheJustinSunPrize/awards #JustinSunPrize",
+      "mediaCount": 0,
+      "firstSeenAt": 1797968217548
+    },
     {
       "id": "2135344615821877755",
       "handle": "justinsuntron",
