@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-22T19:37:00.601Z",
+  "updatedAt": "2026-12-23T00:21:52.227Z",
   "meta": {
-    "lastRun": "2026-12-22T19:37:00.601Z",
+    "lastRun": "2026-12-23T00:21:52.227Z",
     "addedThisRun": 5,
-    "totalTweets": 330,
+    "totalTweets": 335,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -17,16 +17,93 @@
       },
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
       }
     ],
-    "possibleGap": false,
-    "gapDetail": [],
-    "runs": 52
+    "possibleGap": true,
+    "gapDetail": [
+      {
+        "handle": "elonmusk",
+        "fetched": 5
+      }
+    ],
+    "runs": 53
   },
   "tweets": [
+    {
+      "id": "2135517130615595143",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135517130615595143",
+      "publishedAt": 1797981934000,
+      "text": "🇺🇸🇺🇸",
+      "quoteAuthor": "NASA Spox",
+      "quoteText": "NASA congratulates the @SpaceX team on today’s successful Starship catch.\n\nThe development of fully and rapidly reusable launch systems has the potential to transform the scale, cadence, and economics of space exploration, and today’s accomplishment marks meaningful progress toward that future.\n\nAs one of the agency’s partners in the Artemis program, NASA looks forward to continued collaboration with SpaceX in developing its human landing system.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797985310726
+    },
+    {
+      "id": "2135516928831574522",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135516928831574522",
+      "publishedAt": 1797981886000,
+      "text": "Gift Grok @Bot to your friends & family. They will love it!",
+      "quoteAuthor": "Grok Bot",
+      "quoteText": "We've doubled weekly limits for all Grok Bot users through January 4.\n\nEnjoy!",
+      "mediaCount": 0,
+      "firstSeenAt": 1797985310726
+    },
+    {
+      "id": "2135514014935302604",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135514014935302604",
+      "publishedAt": 1797981191000,
+      "text": "✨To the Stars ✨",
+      "quoteAuthor": "SpaceX",
+      "quoteText": "Humanity now has a fully reusable rocket.\n\nStarship Flight 16 marked the first time that an orbital rocket has been recovered in its entirety, the fundamental breakthrough needed to make life multiplanetary → https://spacex.com/launches/starship-flight-16",
+      "mediaCount": 0,
+      "firstSeenAt": 1797985310726
+    },
+    {
+      "id": "2135486753809310146",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135486753809310146",
+      "publishedAt": 1797974692000,
+      "text": "Yes",
+      "quoteAuthor": "Eric Berger",
+      "quoteText": "It is difficult to overstate the implications of SpaceX safely returning both the first and second stages of the massive Starship rocket. The space world won't change overnight. And SpaceX will prioritize its own business in the near term. But the second space age has dawned.",
+      "mediaCount": 0,
+      "firstSeenAt": 1797985310726
+    },
+    {
+      "id": "2135465970013499459",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135465970013499459",
+      "publishedAt": 1797969736000,
+      "text": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets.\n\nCongratulations to the incredible SpaceX team! Best rocket engineers ever.\n\n✨ Ad Astra ✨",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1797985310726
+    },
     {
       "id": "2135458009702666748",
       "handle": "elonmusk",
