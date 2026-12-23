@@ -1,5 +1,5 @@
 ========== 2026-12-23  X 帖子归档（中文翻译版）==========
-账号：孙宇晨 @justinsuntron、埃隆·马斯克 @elonmusk　共 4 条
+账号：孙宇晨 @justinsuntron、埃隆·马斯克 @elonmusk　共 9 条
 说明：英文原文取自 GitHub 中继（Actions 在境外采集）；中文由本机本地模型翻译，机器译文仅供快速阅读
 
 --- 03:02  埃隆·马斯克 @elonmusk  id=2135450804199043284 ---
@@ -29,3 +29,38 @@ It is capable of restoring sight to people who are completely blind and has alre
 【中文】[object Object]
 【媒体】1 个
 【链接】https://x.com/elonmusk/status/2135458009702666748
+
+--- 04:02  埃隆·马斯克 @elonmusk  id=2135465970013499459 ---
+【原文】Today marks the first time in history that an orbital rocket has been recovered in its entirety!!
+
+Both ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets.
+
+Congratulations to the incredible SpaceX team! Best rocket engineers ever.
+
+✨ Ad Astra ✨
+【中文】[object Object]
+【链接】https://x.com/elonmusk/status/2135465970013499459
+
+--- 05:24  埃隆·马斯克 @elonmusk  id=2135486753809310146 ---
+【原文】Yes
+【中文】[object Object]
+【引用 @Eric Berger】It is difficult to overstate the implications of SpaceX safely returning both the first and second stages of the massive Starship rocket. The space world won't change overnight. And SpaceX will prioritize its own business in the near term. But the second space age has dawned.
+【链接】https://x.com/elonmusk/status/2135486753809310146
+
+--- 07:13  埃隆·马斯克 @elonmusk  id=2135514014935302604 ---
+【原文】✨To the Stars ✨
+【中文】[object Object]
+【引用 @SpaceX】Humanity now has a fully reusable rocket. Starship Flight 16 marked the first time that an orbital rocket has been recovered in its entirety, the fundamental breakthrough needed to make life multiplanetary → https://spacex.com/launches/starship-flight-16
+【链接】https://x.com/elonmusk/status/2135514014935302604
+
+--- 07:24  埃隆·马斯克 @elonmusk  id=2135516928831574522 ---
+【原文】Gift Grok @Bot to your friends & family. They will love it!
+【中文】[object Object]
+【引用 @Grok Bot】We've doubled weekly limits for all Grok Bot users through January 4. Enjoy!
+【链接】https://x.com/elonmusk/status/2135516928831574522
+
+--- 07:25  埃隆·马斯克 @elonmusk  id=2135517130615595143 ---
+【原文】🇺🇸🇺🇸
+【中文】[object Object]
+【引用 @NASA Spox】NASA congratulates the @SpaceX team on today’s successful Starship catch. The development of fully and rapidly reusable launch systems has the potential to transform the scale, cadence, and economics of space exploration, and today’s accomplishment marks meaningful progress toward that future. As one of the agency’s partners in the Artemis program, NASA looks forward to continued collaboration with SpaceX in developing its human landing system.
+【链接】https://x.com/elonmusk/status/2135517130615595143
