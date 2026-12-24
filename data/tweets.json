@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-24T00:24:57.972Z",
+  "updatedAt": "2026-12-24T13:45:56.372Z",
   "meta": {
-    "lastRun": "2026-12-24T00:24:57.972Z",
-    "addedThisRun": 0,
-    "totalTweets": 349,
+    "lastRun": "2026-12-24T13:45:56.372Z",
+    "addedThisRun": 7,
+    "totalTweets": 356,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -48,9 +48,93 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 56
+    "runs": 57
   },
   "tweets": [
+    {
+      "id": "2136076935298224508",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2136076935298224508",
+      "publishedAt": 1798115402000,
+      "text": "BitTorrent Neo on Windows.",
+      "quoteAuthor": "BitTorrent",
+      "quoteText": "📢 BitTorrent Neo is now on Windows.\n\nOur modern, easy-to-use torrent client is free for Windows 10 & 11—building on 25 years of P2P file sharing.\n\nFrom everyday files to open-weight AI models via Bit Face, it's built to handle what's next.\nDownload. Manage. Done.\n\nDownload free: https://www.bittorrent.com/products/win/neo/",
+      "mediaCount": 0,
+      "firstSeenAt": 1798119921797
+    },
+    {
+      "id": "2136052457310691806",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2136052457310691806",
+      "publishedAt": 1798109566000,
+      "text": "给腾讯大模型一次机会！",
+      "quoteAuthor": "B.AI",
+      "quoteText": "📢 Hy4.1 flash 现已登陆 http://B.AI，调用享专属 9.5 折优惠\n\n作为 @TencentHunyuan 迄今最具性价比的轻量模型，Hy4.1 flash 采用 220B 总参（含 64B Engram）/ 12B 每 Token 激活架构，支持 1M 上下文与原生图文输入。重点强化 PPT/文档/表格处理、单 Prompt 前端生成（SVG/2D 动画/Code2Img）及 Computer Use（OSWorld 2.1 达 74.9%），助力日常办公与自动化任务高效执行。\n\n🎁 http://B.AI API 与 Chat 双端同步开放，调用均享官方标准价格 9.5 折专属优惠！\n\n👉 体验入口：https://chat.b.ai/chat\n🔗 了解更多：https://docs.b.ai/zh-Hans/llmservice/models/hy4.1-flash/",
+      "mediaCount": 0,
+      "firstSeenAt": 1798119921797
+    },
+    {
+      "id": "2136041864457540042",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2136041864457540042",
+      "publishedAt": 1798107040000,
+      "text": "火币也即将上线波场链上RWA！🫡",
+      "quoteAuthor": "火币HTX",
+      "quoteText": "从加密到华尔街，我们一起迈向更广阔的金融世界。\n\nTRON × HTX\n敬请期待。",
+      "mediaCount": 0,
+      "firstSeenAt": 1798119921797
+    },
+    {
+      "id": "2136038759250739228",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2136038759250739228",
+      "publishedAt": 1798106300000,
+      "text": "+1M accounts in a week.",
+      "quoteAuthor": "TRONSCAN",
+      "quoteText": "🎉 TRON’s total accounts have surpassed 422 million!\n\nTRON ecosystem continues its rapid growth as we push forward on our mission to decentralize the future.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798119921797
+    },
+    {
+      "id": "2136006621939810703",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136006621939810703",
+      "publishedAt": 1798098638000,
+      "text": "Give Grok @Bot your hardest jobs",
+      "quoteAuthor": "Justine Moore",
+      "quoteText": "UPS delivered my package to another town and refused to open a claim.\n\nI asked Grok @bot to handle - it called UPS, got to a human, and discovered we needed to pursue w/ the retailer.\n\nIt then called the retailer and got a supervisor to file & escalate the claim 🤯",
+      "mediaCount": 0,
+      "firstSeenAt": 1798119954871
+    },
+    {
+      "id": "2136002606157955165",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136002606157955165",
+      "publishedAt": 1798097680000,
+      "text": "I’d be disappointed if solar didn’t begin volume production within 12 months",
+      "quoteAuthor": "Sawyer Merritt",
+      "quoteText": "Construction progressing nicely at the site for Tesla's upcoming $10 billion solar factory in Texas, which will produce 100GW/year.\n\nCombined, the buildings will be 15 million sqft. Construction is expected to finish in 2028, with commercial operations starting in early 2029.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798119954871
+    },
+    {
+      "id": "2135933759795122352",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2135933759795122352",
+      "publishedAt": 1798081266000,
+      "text": "Grok @Bot rocks",
+      "quoteAuthor": "Raoul Pal",
+      "quoteText": "I think 2027 will be the year this all really takes off.\n\nSelf-driving taxis are already rolling out everywhere, and personal agents are going to be next. Ive been using my Grok bot for pretty much everything... it even did my Christmas shopping this year. Orders, shipping, wrapping, the lot.\n\nI think by the end of next year that will be completely normal.\n\nIve said it for a long time... the demand for intelligence is infinite. Nobody is going to vote to be dumber than the next person, so people will take as much AI as they can possibly get.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798119954871
+    },
     {
       "id": "2135807600482742397",
       "handle": "elonmusk",
