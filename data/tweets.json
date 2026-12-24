@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-24T13:45:56.372Z",
+  "updatedAt": "2026-12-24T19:32:21.667Z",
   "meta": {
-    "lastRun": "2026-12-24T13:45:56.372Z",
-    "addedThisRun": 7,
-    "totalTweets": 356,
+    "lastRun": "2026-12-24T19:32:21.667Z",
+    "addedThisRun": 3,
+    "totalTweets": 359,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -48,9 +48,45 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 57
+    "runs": 58
   },
   "tweets": [
+    {
+      "id": "2136151470315872283",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136151470315872283",
+      "publishedAt": 1798133172000,
+      "text": "Tesla FSD is mindblowing",
+      "quoteAuthor": "Kevin Clark",
+      "quoteText": "We got a Model Y a week ago (upgrading from a gas car) and I’m still blown away with it. One of the most futuristic experiences you can get on a daily basis. I don’t know how long ago it happened but for most practical uses, FSD is totally there. So far we’ve been 98% FSD.\n\nIt feels very safe and frankly most of the time drives better than me. Reality view is incredible, and while not perfect, is the ideal backup camera (I don’t park myself often but gives me great peace of mind).\n\nThe software ecosystem is all so well integrated. I can’t imagine myself ever wanting to drive another car that doesn’t have that kind of software integration. I’ve not missed CarPlay for a second (although, please let me make apps for my Tesla, I would love that!)",
+      "mediaCount": 0,
+      "firstSeenAt": 1798140740166
+    },
+    {
+      "id": "2136138076024140104",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136138076024140104",
+      "publishedAt": 1798129979000,
+      "text": "200 Miles per gallon equivalent might be possible for Cybercab",
+      "quoteAuthor": "X Freeze",
+      "quoteText": "Tesla Cybercab is officially the most energy-efficient EV in America 🇺🇸\n\nWith an incredible EPA combined rating of 176 MPGe, Cybercab travels over 20% farther than the Lucid Air Pure using the same amount of electricity\n\nEPA combined efficiency ratings\n\n• Tesla Cybercab → 176 MPGe\n• Lucid Air Pure → 146 MPGe\n• Tesla Model 3 / Y RWD → 137 MPGe\n• Toyota bZ → 131 MPGe\n• Subaru Uncharted → 129 MPGe\n\nCybercab consumes just 19 kWh of electricity per 100 miles, with an EPA-rated range of 279 miles\n\nWhat's even more impressive is that Tesla achieved this while powering an onboard computer responsible for driving the entire vehicle autonomously\n\nEvery watt saved translates into lower operating costs per mile, especially when multiplied across millions of autonomous rides\n\nThe engineering behind Cybercab is seriously underrated",
+      "mediaCount": 0,
+      "firstSeenAt": 1798140740166
+    },
+    {
+      "id": "2136137127520043098",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136137127520043098",
+      "publishedAt": 1798129753000,
+      "text": "Twice as many people die every year in Japan as are born.\n\nJapan is dying, as are many other countries.",
+      "quoteAuthor": "X Freeze",
+      "quoteText": "Japan’s death rate is now more than TWICE its birth rate 🇯🇵\n\nElon Musk has been warning about Japan’s population crisis for years\n\nBack in May 2022, Elon warned:\n\n“Unless something changes to cause the birth rate to exceed the death rate, Japan will eventually cease to exist”\n\nFour years later, Japan’s latest official figures reveal the scale of the crisis\n\nBirths from January to October:\n\n• 2016 → 848,233\n• 2021 → 703,698\n• 2025 → 588,274\n• 2026 → 583,728\n\nThat’s 264,505 fewer births in just a decade, a decline of 31.2%\n\nIn the first 10 months of 2026 alone:\n\n• Births — 583,728\n• Deaths — 1,276,640\n• Natural population decline — 692,912\n\nJapan recorded 219 deaths for every 100 births, with its natural population decline nearly tripling in a decade",
+      "mediaCount": 0,
+      "firstSeenAt": 1798140740166
+    },
     {
       "id": "2136076935298224508",
       "handle": "justinsuntron",
