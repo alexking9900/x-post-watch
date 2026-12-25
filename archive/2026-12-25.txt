@@ -1,6 +1,6 @@
 ========== 2026-12-25  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 13 条
-生成：2026-12-25T13:41:22.162Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 15 条
+生成：2026-12-25T19:32:06.864Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 00:29  @elonmusk  id=2136137127520043098 ----------------------------
 Twice as many people die every year in Japan as are born.
 
@@ -79,3 +79,16 @@ Digital super intelligence will exceed almost all (maybe all) humans at everythi
 
 [引用 @DecentralizedUSD中文] 🏆 USDD 位居 CDP 赛道排行榜第二！ 根据 @DefiLlama 数据，USDD协议锁仓规模仅次于 Sky Lending，并覆盖 TRON、Ethereum 和 BNB Chain 三大区块链网络，在CDP赛道排名第二。 以超额抵押机制为基础，USDD 持续拓展稳定币发行、链上储蓄与多链流通场景。 数据来源：https://defillama.com/protocols/cdp #USDD #CDP #DeFi #Stablecoin
 [链接] https://x.com/justinsuntron/status/2136390289598374174
+
+--- 23:39  @elonmusk  id=2136486906045030598 ----------------------------
+（无正文，可能是纯图片/视频帖）
+[媒体] 1 个
+[链接] https://x.com/elonmusk/status/2136486906045030598
+
+--- 23:43  @elonmusk  id=2136487893002559619 ----------------------------
+Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school.
+
+He continued his studies and I dropped out to start an Internet company (like so many others have done).
+
+[引用 @Ray] In this interview, Robin Ren, Elon Musk’s college friend and former Tesla executive, explains why Elon founded his internet startup, Zip2, in 1995 before turning his attention to rockets with the founding of SpaceX in 2002. “His logic was very clear. From the very beginning, he already knew exactly what he ultimately wanted. He ultimately wanted to build rockets and go to Mars. But he said, ‘I have no money, and no one is going to invest in this thing for me.’ So he said he needed to figure out 
+[链接] https://x.com/elonmusk/status/2136487893002559619

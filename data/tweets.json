@@ -3,26 +3,14 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-25T13:41:22.160Z",
+  "updatedAt": "2026-12-25T19:32:06.861Z",
   "meta": {
-    "lastRun": "2026-12-25T13:41:22.160Z",
-    "addedThisRun": 5,
-    "totalTweets": 369,
+    "lastRun": "2026-12-25T19:32:06.861Z",
+    "addedThisRun": 4,
+    "totalTweets": 373,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -36,9 +24,57 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 60
+    "runs": 61
   },
   "tweets": [
+    {
+      "id": "2136519047244341643",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136519047244341643",
+      "publishedAt": 1798220810000,
+      "text": "🥰",
+      "quoteAuthor": "Massimo",
+      "quoteText": "Christmas at the Matsue Vogel Park, Shimane, Japan\n\n[📹 matsuevogelpark]",
+      "mediaCount": 0,
+      "firstSeenAt": 1798227125359
+    },
+    {
+      "id": "2136514383354511629",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136514383354511629",
+      "publishedAt": 1798219698000,
+      "text": "Exponential growth is the most powerful force in the Universe",
+      "quoteAuthor": "World of Statistics",
+      "quoteText": "In 2025, SpaceX conducted more orbital launch attempts than the rest of the world combined.\n\n🚀 SpaceX: 170\n🌍 Rest of the world: 159\n\nIn 2010, SpaceX launched just twice.\n\nSource: Jonathan McDowell, GCAT.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798227125359
+    },
+    {
+      "id": "2136487893002559619",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136487893002559619",
+      "publishedAt": 1798213382000,
+      "text": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school.\n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done).",
+      "quoteAuthor": "Ray",
+      "quoteText": "In this interview, Robin Ren, Elon Musk’s college friend and former Tesla executive, explains why Elon founded his internet startup, Zip2, in 1995 before turning his attention to rockets with the founding of SpaceX in 2002.\n\n“His logic was very clear. From the very beginning, he already knew exactly what he ultimately wanted. He ultimately wanted to build rockets and go to Mars. But he said, ‘I have no money, and no one is going to invest in this thing for me.’ So he said he needed to figure out how to make his first fortune.\n\nIn 1995 he told me, ‘Robin, I can’t wait any longer, because there’s this new thing called the internet. Right now in California, the internet is going to be a hot spot — it’s going to become a new gold rush. So I’m going to run over there, make some money on the internet, and after I’ve made money, I’ll come back and build rockets.’”",
+      "mediaCount": 0,
+      "firstSeenAt": 1798227125359
+    },
+    {
+      "id": "2136486906045030598",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136486906045030598",
+      "publishedAt": 1798213147000,
+      "text": "",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1798227125359
+    },
     {
       "id": "2136390289598374174",
       "handle": "justinsuntron",
