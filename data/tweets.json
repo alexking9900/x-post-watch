@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-24T19:32:21.667Z",
+  "updatedAt": "2026-12-25T00:26:46.961Z",
   "meta": {
-    "lastRun": "2026-12-24T19:32:21.667Z",
-    "addedThisRun": 3,
-    "totalTweets": 359,
+    "lastRun": "2026-12-25T00:26:46.961Z",
+    "addedThisRun": 5,
+    "totalTweets": 364,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -23,24 +23,36 @@
       },
       {
         "name": "rsshub:rsshub.ktachibana.party",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.rssforever.com",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.liumingye.cn",
+        "ok": false,
+        "status": 403,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.app",
+        "ok": false,
+        "status": 404,
+        "note": ""
+      },
+      {
+        "name": "rsshub-retry:hub.slarker.me",
         "ok": true,
         "status": 0,
         "note": ""
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -48,9 +60,69 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 58
+    "runs": 59
   },
   "tweets": [
+    {
+      "id": "2136251151515300060",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136251151515300060",
+      "publishedAt": 1798156938000,
+      "text": "Defeated 1st boss in PoE2 by punching him in the butt 🤣",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1798158405461
+    },
+    {
+      "id": "2136222634945790377",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136222634945790377",
+      "publishedAt": 1798150139000,
+      "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1798158405461
+    },
+    {
+      "id": "2136221848396542174",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2136221848396542174",
+      "publishedAt": 1798149952000,
+      "text": "$TRON 来了！",
+      "quoteAuthor": "Tonys🔸Tucker",
+      "quoteText": "“波场速度”就是快，一天上两所！\n\n上市公司TRON INC代币化股票 $TRON 又上线火币了！\n\n目前在P网跟火币都能购买 $TRON\n\n现在币是上了，活动是不是也该跟进一下？\n\n@justinsuntron #TRONEcoStar",
+      "mediaCount": 0,
+      "firstSeenAt": 1798158403930
+    },
+    {
+      "id": "2136216629285683400",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136216629285683400",
+      "publishedAt": 1798148708000,
+      "text": "Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026\n\nhttps://x.com/i/grok/share/bGVnYWN5_8cdc5b2a-00a0-4c1d-bcd1-2ca18b555e6e",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1798158405461
+    },
+    {
+      "id": "2136210994770927956",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136210994770927956",
+      "publishedAt": 1798147364000,
+      "text": "Welcome to the future!",
+      "quoteAuthor": "Jordan Crowder",
+      "quoteText": "Why I bought a Tesla…",
+      "mediaCount": 0,
+      "firstSeenAt": 1798158405461
+    },
     {
       "id": "2136151470315872283",
       "handle": "elonmusk",

@@ -1,6 +1,6 @@
 ========== 2026-12-25  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 3 条
-生成：2026-12-24T19:32:21.670Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 8 条
+生成：2026-12-25T00:26:46.964Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 00:29  @elonmusk  id=2136137127520043098 ----------------------------
 Twice as many people die every year in Japan as are born.
 
@@ -20,3 +20,32 @@ Tesla FSD is mindblowing
 
 [引用 @Kevin Clark] We got a Model Y a week ago (upgrading from a gas car) and I’m still blown away with it. One of the most futuristic experiences you can get on a daily basis. I don’t know how long ago it happened but for most practical uses, FSD is totally there. So far we’ve been 98% FSD. It feels very safe and frankly most of the time drives better than me. Reality view is incredible, and while not perfect, is the ideal backup camera (I don’t park myself often but gives me great peace of mind). The software ec
 [链接] https://x.com/elonmusk/status/2136151470315872283
+
+--- 05:22  @elonmusk  id=2136210994770927956 ----------------------------
+Welcome to the future!
+
+[引用 @Jordan Crowder] Why I bought a Tesla…
+[链接] https://x.com/elonmusk/status/2136210994770927956
+
+--- 05:45  @elonmusk  id=2136216629285683400 ----------------------------
+Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026
+
+https://x.com/i/grok/share/bGVnYWN5_8cdc5b2a-00a0-4c1d-bcd1-2ca18b555e6e
+[链接] https://x.com/elonmusk/status/2136216629285683400
+
+--- 06:05  @justinsuntron  id=2136221848396542174 -----------------------
+$TRON 来了！
+
+[引用 @Tonys🔸Tucker] “波场速度”就是快，一天上两所！ 上市公司TRON INC代币化股票 $TRON 又上线火币了！ 目前在P网跟火币都能购买 $TRON 现在币是上了，活动是不是也该跟进一下？ @justinsuntron #TRONEcoStar
+[链接] https://x.com/justinsuntron/status/2136221848396542174
+
+--- 06:08  @elonmusk  id=2136222634945790377 ----------------------------
+We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.
+
+The 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.
+[链接] https://x.com/elonmusk/status/2136222634945790377
+
+--- 08:02  @elonmusk  id=2136251151515300060 ----------------------------
+Defeated 1st boss in PoE2 by punching him in the butt 🤣
+[媒体] 1 个
+[链接] https://x.com/elonmusk/status/2136251151515300060
