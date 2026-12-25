@@ -1,6 +1,6 @@
 ========== 2026-12-25  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 8 条
-生成：2026-12-25T00:26:46.964Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 13 条
+生成：2026-12-25T13:41:22.162Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 00:29  @elonmusk  id=2136137127520043098 ----------------------------
 Twice as many people die every year in Japan as are born.
 
@@ -49,3 +49,33 @@ The 3.6T looped model has started training and has a lot more unique training da
 Defeated 1st boss in PoE2 by punching him in the butt 🤣
 [媒体] 1 个
 [链接] https://x.com/elonmusk/status/2136251151515300060
+
+--- 08:24  @elonmusk  id=2136256778761535687 ----------------------------
+For most people, telling them your car can drive itself better than humans is like saying you have a cat that can sing & dance: has to be experienced to be believed
+
+[引用 @Dillon Loomis] It's crazy to me people in the tech world are still just learning about Tesla and FSD Don't ever forget we still live in a tiny bubble. Still a massive mainstream wave yet to wake up to what Tesla is offering and the magic of FSD
+[链接] https://x.com/elonmusk/status/2136256778761535687
+
+--- 08:40  @elonmusk  id=2136260792341102917 ----------------------------
+You can enable your Tesla to make joyous sounds & greetings
+
+[引用 @Gunther Eagleman™] BOOM! Teslas are out here wishing people MERRY CHRISTMAS, and the folks walking by can't believe their ears! Your car talks. One Tesla calls out "Merry Christmas," and the person filming asks, "See, does the other one do it too?" Yep. The next one answers, "Merry Christmas and a happy new year." It's Tesla's new Santa Mode, which greets people who walk up to a parked car with holiday sounds. Only Elon would make the parking lot get into the Christmas spirit. Merry Christmas!
+[链接] https://x.com/elonmusk/status/2136260792341102917
+
+--- 08:55  @elonmusk  id=2136264520033054794 ----------------------------
+Exactly
+
+[引用 @Fam] 🚨 BREAKING: The US Air Force told Congress that SpaceX followed its Ukraine Starlink contract. The letter came from Air Force Secretary Troy Meink himself, per CNN. This comes on the same day SpaceX issued its own public statement pushing back on claims surrounding Starlink service in Ukraine. Meanwhile, SpaceX is ramping Starlink terminal production past 2 million units per month, more than double its June rate, per Elon Musk. At the same time, Starship just deployed 24 Starlink V3 satellites 
+[链接] https://x.com/elonmusk/status/2136264520033054794
+
+--- 13:17  @elonmusk  id=2136330436267622853 ----------------------------
+Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027
+
+[引用 @Qin!] Holy sh*t. MIT physicist Max Tegmark says people inside the AI companies already told him the year humans lose control: "A lot of people in the companies that I talk with are telling me they think it's 2027" His reason is simple. AI is now better than us at math and coding, the exact skills you need to build better AI: "That's all you really need, a machine that's much better than us at improving itself" In 5 minutes he lists what already happened. AI looks like it proved the most famous math pr
+[链接] https://x.com/elonmusk/status/2136330436267622853
+
+--- 17:15  @justinsuntron  id=2136390289598374174 -----------------------
+稳步前进
+
+[引用 @DecentralizedUSD中文] 🏆 USDD 位居 CDP 赛道排行榜第二！ 根据 @DefiLlama 数据，USDD协议锁仓规模仅次于 Sky Lending，并覆盖 TRON、Ethereum 和 BNB Chain 三大区块链网络，在CDP赛道排名第二。 以超额抵押机制为基础，USDD 持续拓展稳定币发行、链上储蓄与多链流通场景。 数据来源：https://defillama.com/protocols/cdp #USDD #CDP #DeFi #Stablecoin
+[链接] https://x.com/justinsuntron/status/2136390289598374174

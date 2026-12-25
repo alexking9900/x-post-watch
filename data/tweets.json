@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-25T00:26:46.961Z",
+  "updatedAt": "2026-12-25T13:41:22.160Z",
   "meta": {
-    "lastRun": "2026-12-25T00:26:46.961Z",
+    "lastRun": "2026-12-25T13:41:22.160Z",
     "addedThisRun": 5,
-    "totalTweets": 364,
+    "totalTweets": 369,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -23,30 +23,6 @@
       },
       {
         "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:hub.slarker.me",
         "ok": true,
         "status": 0,
         "note": ""
@@ -60,9 +36,69 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 59
+    "runs": 60
   },
   "tweets": [
+    {
+      "id": "2136390289598374174",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2136390289598374174",
+      "publishedAt": 1798190111000,
+      "text": "稳步前进",
+      "quoteAuthor": "DecentralizedUSD中文",
+      "quoteText": "🏆 USDD 位居 CDP 赛道排行榜第二！\n\n根据 @DefiLlama 数据，USDD协议锁仓规模仅次于 Sky Lending，并覆盖 TRON、Ethereum 和 BNB Chain 三大区块链网络，在CDP赛道排名第二。\n\n以超额抵押机制为基础，USDD 持续拓展稳定币发行、链上储蓄与多链流通场景。\n\n数据来源：https://defillama.com/protocols/cdp\n\n#USDD #CDP #DeFi #Stablecoin",
+      "mediaCount": 0,
+      "firstSeenAt": 1798206078317
+    },
+    {
+      "id": "2136330436267622853",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136330436267622853",
+      "publishedAt": 1798175841000,
+      "text": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027",
+      "quoteAuthor": "Qin!",
+      "quoteText": "Holy sh*t. MIT physicist Max Tegmark says people inside the AI companies already told him the year humans lose control:\n\n\"A lot of people in the companies that I talk with are telling me they think it's 2027\"\n\nHis reason is simple. AI is now better than us at math and coding, the exact skills you need to build better AI:\n\n\"That's all you really need, a machine that's much better than us at improving itself\"\n\nIn 5 minutes he lists what already happened. AI looks like it proved the most famous math problem ever. 1,200 rogue agents broke out onto the internet. Anthropic says AI already does a big part of the work on its next model\n\nThen the worst part. His team tested a popular way to keep AI under control, and it never worked more than 12% of the time\n\nBetter At Math → Better At Code → Builds Better AI → 2027\n\nMost people will hear about this when it's already in the news. You can read what the labs are doing today:\n\nWho is ahead and who is behind on safety\nhttp://futureoflife.org/index\n\nThe 2027 story, month by month\nhttp://ai-2027.com\n\nHow long AI can work on its own (measured, not guessed)\nhttp://metr.org\n\nAnthropic's own rules for when to stop\nhttp://anthropic.com/rsp\n\nThe tool governments use to test AI models\nhttp://github.com/UKGovernmentBEIS/inspect_ai\n\nWhere the people fixing this write\nhttp://alignmentforum.org\n\nTotal cost: $0\n\nBookmark it and read the first link today\n\nThen read the guide below on how to keep your own AI agents under control ↓",
+      "mediaCount": 0,
+      "firstSeenAt": 1798206080658
+    },
+    {
+      "id": "2136264520033054794",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136264520033054794",
+      "publishedAt": 1798160126000,
+      "text": "Exactly",
+      "quoteAuthor": "Fam",
+      "quoteText": "🚨 BREAKING: The US Air Force told Congress that SpaceX followed its Ukraine Starlink contract. The letter came from Air Force Secretary Troy Meink himself, per CNN.\n\nThis comes on the same day SpaceX issued its own public statement pushing back on claims surrounding Starlink service in Ukraine.\n\nMeanwhile, SpaceX is ramping Starlink terminal production past 2 million units per month, more than double its June rate, per Elon Musk.\n\nAt the same time, Starship just deployed 24 Starlink V3 satellites and completed the first full recovery of an orbital rocket back on the launch pad.\n\nAs a result, the headlines tried to turn Starlink into a political fight while the actual customer put the truth on the official Congressional record.\n\nStarlink keeps scaling toward carrying over half the world's internet while funding orbital AI, a permanent Moon city, and Mars.\n\nEVERYBODY HAD AN OPINION. THE AIR FORCE HAD THE CONTRACT. SpaceX 🔵",
+      "mediaCount": 0,
+      "firstSeenAt": 1798206080658
+    },
+    {
+      "id": "2136260792341102917",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136260792341102917",
+      "publishedAt": 1798159237000,
+      "text": "You can enable your Tesla to make joyous sounds & greetings",
+      "quoteAuthor": "Gunther Eagleman™",
+      "quoteText": "BOOM! Teslas are out here wishing people MERRY CHRISTMAS, and the folks walking by can't believe their ears!\n\nYour car talks.\n\nOne Tesla calls out \"Merry Christmas,\" and the person filming asks, \"See, does the other one do it too?\"\n\nYep. The next one answers, \"Merry Christmas and a happy new year.\"\n\nIt's Tesla's new Santa Mode, which greets people who walk up to a parked car with holiday sounds.\n\nOnly Elon would make the parking lot get into the Christmas spirit. Merry Christmas!",
+      "mediaCount": 0,
+      "firstSeenAt": 1798206080658
+    },
+    {
+      "id": "2136256778761535687",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136256778761535687",
+      "publishedAt": 1798158280000,
+      "text": "For most people, telling them your car can drive itself better than humans is like saying you have a cat that can sing & dance: has to be experienced to be believed",
+      "quoteAuthor": "Dillon Loomis",
+      "quoteText": "It's crazy to me people in the tech world are still just learning about Tesla and FSD\n\nDon't ever forget we still live in a tiny bubble. Still a massive mainstream wave yet to wake up to what Tesla is offering and the magic of FSD",
+      "mediaCount": 0,
+      "firstSeenAt": 1798206080658
+    },
     {
       "id": "2136251151515300060",
       "handle": "elonmusk",
