@@ -1,6 +1,6 @@
 ========== 2026-12-26  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 2 条
-生成：2026-12-25T19:32:06.864Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 4 条
+生成：2026-12-26T00:23:12.832Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 01:28  @elonmusk  id=2136514383354511629 ----------------------------
 Exponential growth is the most powerful force in the Universe
 
@@ -12,3 +12,14 @@ Exponential growth is the most powerful force in the Universe
 
 [引用 @Massimo] Christmas at the Matsue Vogel Park, Shimane, Japan [📹 matsuevogelpark]
 [链接] https://x.com/elonmusk/status/2136519047244341643
+
+--- 05:23  @elonmusk  id=2136573696277975253 ----------------------------
+True :)
+
+[引用 @Christoffer Bjelke] The reason he is posting this is to attract talent There is probably nowhere else you can work on this type of setup
+[链接] https://x.com/elonmusk/status/2136573696277975253
+
+--- 07:51  @elonmusk  id=2136610716605878511 ----------------------------
+SpaceX team has significantly improved power usage of training compute for each successive training run
+[媒体] 1 个
+[链接] https://x.com/elonmusk/status/2136610716605878511

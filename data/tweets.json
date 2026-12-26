@@ -3,14 +3,26 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-25T19:32:06.861Z",
+  "updatedAt": "2026-12-26T00:23:12.830Z",
   "meta": {
-    "lastRun": "2026-12-25T19:32:06.861Z",
-    "addedThisRun": 4,
-    "totalTweets": 373,
+    "lastRun": "2026-12-26T00:23:12.830Z",
+    "addedThisRun": 2,
+    "totalTweets": 375,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -24,9 +36,33 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 61
+    "runs": 62
   },
   "tweets": [
+    {
+      "id": "2136610716605878511",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136610716605878511",
+      "publishedAt": 1798242665000,
+      "text": "SpaceX team has significantly improved power usage of training compute for each successive training run",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1798244591329
+    },
+    {
+      "id": "2136573696277975253",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136573696277975253",
+      "publishedAt": 1798233839000,
+      "text": "True :)",
+      "quoteAuthor": "Christoffer Bjelke",
+      "quoteText": "The reason he is posting this is to attract talent\n\nThere is probably nowhere else you can work on this type of setup",
+      "mediaCount": 0,
+      "firstSeenAt": 1798244591329
+    },
     {
       "id": "2136519047244341643",
       "handle": "elonmusk",
