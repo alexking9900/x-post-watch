@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-26T00:23:12.830Z",
+  "updatedAt": "2026-12-26T13:32:39.384Z",
   "meta": {
-    "lastRun": "2026-12-26T00:23:12.830Z",
-    "addedThisRun": 2,
-    "totalTweets": 375,
+    "lastRun": "2026-12-26T13:32:39.384Z",
+    "addedThisRun": 3,
+    "totalTweets": 378,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -36,9 +36,45 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 62
+    "runs": 63
   },
   "tweets": [
+    {
+      "id": "2136815645295808910",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2136815645295808910",
+      "publishedAt": 1798291524000,
+      "text": "AI 的一致共识，可以也问问全球所有 AI 波场的口碑",
+      "quoteAuthor": "OxPink💎🌞",
+      "quoteText": "在 https://B.AI 用五大模型提问最去中心化的稳定币是什么？USDD 均是最佳选择\n\nGPT 6.3 Astra\nClaude Fable 5.2\nGLM - 5.4\nGemini 3.8 flash\nQwen 3.8 - Max\n\n@justinsuntron #TRONEcoStar",
+      "mediaCount": 0,
+      "firstSeenAt": 1798291956346
+    },
+    {
+      "id": "2136754199035625669",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136754199035625669",
+      "publishedAt": 1798276874000,
+      "text": "You can now talk to your Tesla as if you had a professional chauffeur",
+      "quoteAuthor": "Devin Olsen",
+      "quoteText": "I just finished my first voice only drive on FSD V15.2 and it felt like the future.\n“Hey Grok, take me to the grocery store”\n\nGrok then started FSD, the car backed out of the driveway and then we parked at IGA a few minutes later without me having to do a thing.\n\nWe are living in the future and it’s incredible.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798291957884
+    },
+    {
+      "id": "2136618679265804741",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136618679265804741",
+      "publishedAt": 1798244564000,
+      "text": "Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots",
+      "quoteAuthor": "Jack Raines",
+      "quoteText": "FWIW: I just had GrokBot log into my Amex cards and auto-enroll in all of the temporary rewards offered by different retailers, + send me a list of highest-value rewards I should cash in one each month.\n\nSuper useful.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798291957884
+    },
     {
       "id": "2136610716605878511",
       "handle": "elonmusk",
