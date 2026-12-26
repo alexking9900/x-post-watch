@@ -1,0 +1,22 @@
+========== 2026-12-27  X 帖子归档（中国时间 Asia/Shanghai）==========
+账号：@justinsuntron、@elonmusk　共 3 条
+生成：2026-12-26T19:25:53.739Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+--- 01:06  @elonmusk  id=2136871325927125203 ----------------------------
+Use your Grok @Bot like a team of employees with specific roles
+
+[引用 @matt palmer] We see 3 levels of Grok Bot adoption: 1. Assistant 2. Employee 3. Team of employees New users gravitate towards level 1, but our biggest power users are sitting on level 3 Here’s how I see engineers using @bot at level 3
+[链接] https://x.com/elonmusk/status/2136871325927125203
+
+--- 01:10  @elonmusk  id=2136872354425024760 ----------------------------
+Try the latest Tesla self-driving software!
+
+[引用 @Nic Cruz Patane] Tesla FSD V15.2 is an absolute game changer. You can now control Self-Driving with just your voice through Grok. You can tell it to speed up, slow down, take a turn, adjust your destination settings, and more. This is the start of something magical.
+[链接] https://x.com/elonmusk/status/2136872354425024760
+
+--- 01:56  @elonmusk  id=2136883838664200474 ----------------------------
+Join the SpaceX super intelligence team and help build towards a K3 civilization!
+
+We still believe in hiring junior engineers who have demonstrated exceptional ability.
+
+[引用 @Umesh Khanna 🇨🇦🇺🇸] Grateful to be working with @larsencc 🚀 Come build with exceptional engineers on the most consequential work of our generation here at @SpaceXSI
+[链接] https://x.com/elonmusk/status/2136883838664200474

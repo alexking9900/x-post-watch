@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-26T13:32:39.384Z",
+  "updatedAt": "2026-12-26T19:25:53.736Z",
   "meta": {
-    "lastRun": "2026-12-26T13:32:39.384Z",
+    "lastRun": "2026-12-26T19:25:53.736Z",
     "addedThisRun": 3,
-    "totalTweets": 378,
+    "totalTweets": 381,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -36,9 +36,45 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 63
+    "runs": 64
   },
   "tweets": [
+    {
+      "id": "2136883838664200474",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136883838664200474",
+      "publishedAt": 1798307783000,
+      "text": "Join the SpaceX super intelligence team and help build towards a K3 civilization!\n\nWe still believe in hiring junior engineers who have demonstrated exceptional ability.",
+      "quoteAuthor": "Umesh Khanna 🇨🇦🇺🇸",
+      "quoteText": "Grateful to be working with @larsencc 🚀\n\nCome build with exceptional engineers on the most consequential work of our generation here at @SpaceXSI",
+      "mediaCount": 0,
+      "firstSeenAt": 1798313152235
+    },
+    {
+      "id": "2136872354425024760",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136872354425024760",
+      "publishedAt": 1798305045000,
+      "text": "Try the latest Tesla self-driving software!",
+      "quoteAuthor": "Nic Cruz Patane",
+      "quoteText": "Tesla FSD V15.2 is an absolute game changer.\n\nYou can now control Self-Driving with just your voice through Grok. You can tell it to speed up, slow down, take a turn, adjust your destination settings, and more.\n\nThis is the start of something magical.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798313152235
+    },
+    {
+      "id": "2136871325927125203",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136871325927125203",
+      "publishedAt": 1798304799000,
+      "text": "Use your Grok @Bot like a team of employees with specific roles",
+      "quoteAuthor": "matt palmer",
+      "quoteText": "We see 3 levels of Grok Bot adoption:\n\n1. Assistant\n2. Employee\n3. Team of employees\n\nNew users gravitate towards level 1, but our biggest power users are sitting on level 3\n\nHere’s how I see engineers using @bot at level 3",
+      "mediaCount": 0,
+      "firstSeenAt": 1798313152235
+    },
     {
       "id": "2136815645295808910",
       "handle": "justinsuntron",
