@@ -3,26 +3,14 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-26T19:25:53.736Z",
+  "updatedAt": "2026-12-27T00:18:40.289Z",
   "meta": {
-    "lastRun": "2026-12-26T19:25:53.736Z",
-    "addedThisRun": 3,
-    "totalTweets": 381,
+    "lastRun": "2026-12-27T00:18:40.289Z",
+    "addedThisRun": 2,
+    "totalTweets": 383,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -36,9 +24,33 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 64
+    "runs": 65
   },
   "tweets": [
+    {
+      "id": "2136952730593948051",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136952730593948051",
+      "publishedAt": 1798324208000,
+      "text": "Give Grok @Bot your hardest tasks",
+      "quoteAuthor": "Gad Saad",
+      "quoteText": "I was trying to find a way that @bot could help with my online content flow.  I just tried a few things, and it is absolutely amazing.  A MASSIVE thank you @elonmusk and the relevant team.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798330718788
+    },
+    {
+      "id": "2136951657540014199",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2136951657540014199",
+      "publishedAt": 1798323952000,
+      "text": "You can do this in your Tesla",
+      "quoteAuthor": "Devin Olsen",
+      "quoteText": "Hey Grok, drive me home, turn on some chill music, and put the screen to quiet mode.\n\nFSD V15.2 is going to blow your mind.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798330718788
+    },
     {
       "id": "2136883838664200474",
       "handle": "elonmusk",
