@@ -3,30 +3,131 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-27T00:18:40.289Z",
+  "updatedAt": "2026-12-27T13:36:35.139Z",
   "meta": {
-    "lastRun": "2026-12-27T00:18:40.289Z",
-    "addedThisRun": 2,
-    "totalTweets": 383,
+    "lastRun": "2026-12-27T13:36:35.139Z",
+    "addedThisRun": 6,
+    "totalTweets": 389,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
       },
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
       }
     ],
-    "possibleGap": false,
-    "gapDetail": [],
-    "runs": 65
+    "possibleGap": true,
+    "gapDetail": [
+      {
+        "handle": "elonmusk",
+        "fetched": 5
+      }
+    ],
+    "runs": 66
   },
   "tweets": [
+    {
+      "id": "2137083754195644885",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137083754195644885",
+      "publishedAt": 1798355446000,
+      "text": "So it will go with all digital super intelligence and humanoid robots",
+      "quoteAuthor": "Mike P",
+      "quoteText": "2023-2026 FSD:\n\nV11: sucks.\n\nV12: uhh ok they might have something here.\n\nV13: holy shit they might do this.\n\nV14: holy fuck they actually did it.\n\nV15: you will have to pry my magic robot car from my cold dead hands and even then I might come back to life just to fend you off.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798378593638
+    },
+    {
+      "id": "2137074097058353515",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2137074097058353515",
+      "publishedAt": 1798353144000,
+      "text": "One exact proof version. #JustinSunPrize",
+      "quoteAuthor": "The Justin Sun Prize",
+      "quoteText": "A Lean submission to the Justin Sun Prize names one exact proof version: the original repository, its branch and the full 40-character commit SHA.\n\nThat commit is the version under review.\n\n#JustinSunPrize submission guide 👇\nhttps://github.com/TheJustinSunPrize/awards/blob/main/docs/award-process.md",
+      "mediaCount": 0,
+      "firstSeenAt": 1798378560912
+    },
+    {
+      "id": "2137053194534478130",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137053194534478130",
+      "publishedAt": 1798348160000,
+      "text": "Yes",
+      "quoteAuthor": "X Freeze",
+      "quoteText": "Starship is humanity’s modern-day Noah’s Ark and our greatest hope for a multiplanetary future\n\nIt’s also the coolest thing ever built",
+      "mediaCount": 0,
+      "firstSeenAt": 1798378593638
+    },
+    {
+      "id": "2137041213614137374",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137041213614137374",
+      "publishedAt": 1798345304000,
+      "text": "27 more Starlink satellites added to the constellation",
+      "quoteAuthor": "SpaceX",
+      "quoteText": "Falcon 9 launches 27 @Starlink satellites from California",
+      "mediaCount": 0,
+      "firstSeenAt": 1798378593638
+    },
+    {
+      "id": "2137039826394497513",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137039826394497513",
+      "publishedAt": 1798344973000,
+      "text": "Yeah!",
+      "quoteAuthor": "Umesh Khanna 🇨🇦🇺🇸",
+      "quoteText": "Come join the fun, we’re hiring on the model engineering team!\n\nUmesh@x.ai",
+      "mediaCount": 0,
+      "firstSeenAt": 1798378593638
+    },
+    {
+      "id": "2137009519335182585",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137009519335182585",
+      "publishedAt": 1798337747000,
+      "text": "As soon as possible, SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial transfer happened last week",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1798378593638
+    },
     {
       "id": "2136952730593948051",
       "handle": "elonmusk",
