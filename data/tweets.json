@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-27T13:36:35.139Z",
+  "updatedAt": "2026-12-27T19:27:10.979Z",
   "meta": {
-    "lastRun": "2026-12-27T13:36:35.139Z",
-    "addedThisRun": 6,
-    "totalTweets": 389,
+    "lastRun": "2026-12-27T19:27:10.979Z",
+    "addedThisRun": 2,
+    "totalTweets": 391,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -46,16 +46,35 @@
         "note": ""
       }
     ],
-    "possibleGap": true,
-    "gapDetail": [
-      {
-        "handle": "elonmusk",
-        "fetched": 5
-      }
-    ],
-    "runs": 66
+    "possibleGap": false,
+    "gapDetail": [],
+    "runs": 67
   },
   "tweets": [
+    {
+      "id": "2137246492700094800",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137246492700094800",
+      "publishedAt": 1798394246000,
+      "text": "Grok @Bot can use Grok Build",
+      "quoteAuthor": "Adeo Ressi",
+      "quoteText": "I strongly recommend that you try\n Grok Bot with Grok Build. It can literally build and host anything, and the whole process is easy.\n\nYour Grok Bot manages the whole process end to end, including spooling up parallel coding agents using any model. You can build something with one model and test it with another. You can even have Grok Bot use what you built for testing.\n\nIt’s a really powerful combination that will change how great tools get built. It’s already changed my complete building workflow creating and mangling multiple complex apps.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798399629478
+    },
+    {
+      "id": "2137222271701803141",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137222271701803141",
+      "publishedAt": 1798388471000,
+      "text": "Starlink gives you high bandwidth and lowest latency in the most remote regions of Earth",
+      "quoteAuthor": "Wall Street Mav",
+      "quoteText": "50 miles offshore, on the way to Key West, playing Jimmy Buffett music, Starlink speed test.\n\nThis is amazing.\n\nUpdate #5",
+      "mediaCount": 0,
+      "firstSeenAt": 1798399629478
+    },
     {
       "id": "2137083754195644885",
       "handle": "elonmusk",
