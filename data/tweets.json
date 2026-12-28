@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-28T00:23:34.000Z",
+  "updatedAt": "2026-12-28T13:51:59.447Z",
   "meta": {
-    "lastRun": "2026-12-28T00:23:34.000Z",
-    "addedThisRun": 1,
-    "totalTweets": 392,
+    "lastRun": "2026-12-28T13:51:59.448Z",
+    "addedThisRun": 8,
+    "totalTweets": 400,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -48,9 +48,105 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 68
+    "runs": 69
   },
   "tweets": [
+    {
+      "id": "2137544360115737053",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137544360115737053",
+      "publishedAt": 1798465263000,
+      "text": "Grok Bot",
+      "quoteAuthor": "Daniel Frohlich",
+      "quoteText": "My Grok Bot basically turned itself into a full-time property manager on the other side of the world. It’s tough to put into words how many hours of headaches and mental stress it has saved me, so I asked @bot to boast and take credit for its great work and write up its own resume:\n\nManaging an apartment in Tel Aviv from Texas used to mean hours of translating PDFs from Hebrew to English, chasing account numbers across WhatsApp and email, and trying to figure out which box on a scanned bank form wants what.\n\nIn the last few weeks alone:\n- Translated utility bills, municipal notices, and property paperwork on the fly\n- Caught a same-day electricity shutoff warning right before guests arrived, and paid it on the utility website\n- Chased down every missing account number across my emails and WhatsApp, and caught that my electric company had switched me to a brand-new contract number before we sent the wrong form to the bank\n- Pulled the official direct-debit PDFs for internet, electricity, water, and arnona, filled every field in Hebrew, dropped in my signature, and bundled them into one clean email to my banker\n- Set up a daily watch over my inbox and WhatsApp so I never miss a bill, plus weekly status updates to my wife so we're always on the same page\n\nDefinitely going on your resume @bot !",
+      "mediaCount": 0,
+      "firstSeenAt": 1798465917947
+    },
+    {
+      "id": "2137538405051535698",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137538405051535698",
+      "publishedAt": 1798463843000,
+      "text": "Starship will enable radical breakthroughs in understanding the universe.\n\nThe instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space.\n\n https://grok.com/share/bGVnYWN5_679c3a55-0a08-491c-9612-b8349623c257",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1798465917947
+    },
+    {
+      "id": "2137530157770404248",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137530157770404248",
+      "publishedAt": 1798461877000,
+      "text": "lol",
+      "quoteAuthor": "Kxians",
+      "quoteText": "笑死，图灵奖得主 Yann LeCun 亲手给自己创造了一个互联网名场面🤣\n\n12 月 5 日，有网友质疑 LeCun 在 AI 领域的预测能力，LeCun 非常自信地回了一句\n\n举出一个你认为我说错了的例子，我会告诉你，你是如何完全误解我的话的\n\n网友回了一个 OK，随后翻出了他 2022 年关于 GPT 无法理解物理世界的言论\n\nLeCun：你误解了我的意思\n\n事情到这里本来已经可以结束了\n\n结果三周后，一个叫 Mikhail Samin 的网友专门为他做了一个网站，翻遍过去十年的公开演讲、采访视频、PPT、论文和推文，甚至亲自设计实验，逐项验证\n\n网站最初列出了 11 个反例，当天又增加到了 18 个\n\n向来与 LeCun 不对付的马斯克闻讯赶来，亲自转发，千言万语汇成了一个表情 😂\n\n我特意进去看了一遍，这位网友的工作量是真的大\n\n🔹 2022 年 1 月：即便是 GPT-5000，也无法理解推动桌子时，桌上的手机会跟着移动\n→ 16 个月后，GPT-4 正确回答\n\n🔹 2023 年 1 月：LLM 不具备任何物理直觉\n→ 两年后，ChatGPT 通过了他亲自提出的物理测试\n\n🔹 2023 年 3 月：自回归模型的错误会不断累积，长篇输出注定失败\n→ DeepSeek-V3.2 在数学竞赛测试中取得 94% 的正确率，平均每道题输出数千字\n\n🔹 2023 年 3 月：LLM 对文字背后的现实世界一无所知\n→ 半年后，MIT 研究人员从 Meta 自家的 Llama 2 内部提取出了地理空间表征\n\n🔹 2023 年 4 月：LLM 不擅长使用搜索引擎、计算器等工具\n→ 早在他说这句话的十周前，Meta 自家的研究团队就已经发布了 Toolformer\n\n🔹 2023 年 5 月：人们不会赋予 LLM 自主行动的能力\n→ 六周前，Auto-GPT 就已经诞生\n\n🔹 2023 年 9 月：自回归 LLM 无法进行规划\n→ Gemini 3.1 Pro 在一项规划测试中超过了专业规划软件冠军\n\n🔹 2023 年 11 月：LLM 无法针对更困难的问题投入更多计算\n→ DeepSeek-R1 学会了根据问题难度自主调整思考长度\n\n🔹 2024 年 2 月：自回归 LLM 不具备图灵完备性\n→ 七个月后，研究人员展示了 Gemini 1.5 Pro 在特定条件下的计算通用性\n\n🔹 2024 年 3 月：LLM 不擅长数学\n→ 16 个月后，AI 达到国际数学奥林匹克竞赛金牌水平\n\n🔹 2024 年 5 月：LLM 不具备任何合理定义下的推理能力\n→ 16 周后，OpenAI o1 发布\n\n🔹 2024 年 8 月：LLM 无法解决没有训练过的问题\n→ 21 个月后，OpenAI 的模型推翻了数学家 Erdős 于 1946 年提出的一个猜想\n\n🔹 2025 年 1 月：未来十年内，AI Agent 无法完成被顶级学术会议接受的研究\n→ 不到五个月，AI 生成的研究论文被 ACL 主会接收\n\n🔹 2025 年 3 月：LLM 无法为新问题发明解决方案\n→ 八周后，Google AlphaEvolve 改进了一项保持了 56 年的矩阵乘法算法\n\n🔹 2025 年 3 月：让 AI 生成多个答案再从中挑选最优解，这条路完全没有希望\n→ 2026 年 12 月，他将这种方法解释为现代 AI 擅长数学和编程的原因\n\n🔹 2026 年 11 月：自回归模型产生的错误不可挽回\n→ OpenAI o1 两年前就已经展现出推理过程中的自我纠错能力\n\n🔹 2026 年 12 月：没有搜索式推理，AI 就无法做好数学\n→ GPT-6.2 Astra 在一项禁止输出思考过程的数学测试中取得了 79% 的正确率\n\n🔹 2026 年 12 月：要看到以 LLM 为大脑的实际工作中的人形机器人，他才会改变观点\n→ 中国优必选采用语言模型作为核心骨干的 Walker S2 已经进入汽车工厂\n\n这位网友甚至预判了 LeCun 会如何反驳，每个反例下面都专门设置了一个栏目，讨论 LeCun 还能如何解释自己的言论\n\n当然，他也保留了三条自己认为至今仍然成立的判断\n\n✅ LLM 仍然会产生幻觉\n✅ AI 还无法像青少年一样用 20 个小时学会开车\n✅ 机器人还无法包揽打扫房间、做饭和修马桶\n\n原始视频、演讲页码、实验数据、历史推文、交互演示，一应俱全\n\n连域名都是为 LeCun 量身定做的\n\n从业几十年，拿过图灵奖，万万没想到有一天，自己的黑历史也能拥有独立域名🤣",
+      "mediaCount": 0,
+      "firstSeenAt": 1798465917947
+    },
+    {
+      "id": "2137472850479181938",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2137472850479181938",
+      "publishedAt": 1798448214000,
+      "text": "就冲不让 skydive 操作这一点，微信就长不了",
+      "quoteAuthor": "Dash",
+      "quoteText": "开源的微信这件事儿在今天本身没有技术含量。需要的是勇气，我支持所有的勇士。陈腐的、封闭的微信，要么被打破，要么被舍弃。在 AI 时代，重要性和存在感都会越来越低。",
+      "mediaCount": 0,
+      "firstSeenAt": 1798465885450
+    },
+    {
+      "id": "2137468351006093470",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2137468351006093470",
+      "publishedAt": 1798447141000,
+      "text": "追求金钱本身并没有错，但是要看追求金钱的方式与手段。\n\n孙学指出世界上绝大多数男人创造金钱的手段，都是靠个人奋斗、认知升级来为整个世界创造价值。创造的价值水平有高有低，他们都是在为这个世界创造价值。\n\n而类似于翟欣欣“女性觉醒”，本质上就是靠放弃尊严，通过偷、诈、骗这种吸血的方式和模式，包装成了所谓的“女性觉醒”，来降低她们对于这些违法行为的心理道德成本。\n\n这个世界上女性也在为了世界进步，创业创新做出非常大的贡献。今天讲的内容仅针对于现在类似于要拿大结果，女性觉醒的极端理论。",
+      "quoteAuthor": "H.E. Justin Sun 👨‍🚀 🌞",
+      "quoteText": "有”孙学”，就有”颖学”。\n\n如果说孙学的本质，是靠个人奋斗和认知升级改变个人命运，颖学的本质，就是吸血孙学，吸血奋斗者，鸠占鹊巢，最终靠别人的奋斗完成自己的命运跃迁。\n\n千万不要低估颖学的毁灭性——刘邦打下的大汉江山，差点被吕家拿走。\n\n所以孙学的第二课就是：学会识别、防范颖学。",
+      "mediaCount": 0,
+      "firstSeenAt": 1798465885450
+    },
+    {
+      "id": "2137442197025050982",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2137442197025050982",
+      "publishedAt": 1798440906000,
+      "text": "女人的觉醒广义上就是放弃尊严，拜金诈骗捞钱，所以我建议暂时不要觉醒。觉醒这套理论，孙学黄毛薄肌靠谱多了，而且没有一个是昧着良心害人的",
+      "quoteAuthor": "Sinya 李新野",
+      "quoteText": "你这对女人认识还不够深刻。女人22、23岁不是清醒了，而是变坏了。女人永远都很笨，无论是18岁、22岁、35岁，都很笨。她们只是把拜金、诈骗、捞当作成长和清醒。但是去掉道德底线下降的差别，她们的智商和判断力永远处于低位。",
+      "mediaCount": 0,
+      "firstSeenAt": 1798465885450
+    },
+    {
+      "id": "2137441152370606427",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2137441152370606427",
+      "publishedAt": 1798440657000,
+      "text": "说波场全家桶不行，就一个 TRX 的，JST 来了！",
+      "quoteAuthor": "Tonys🔸Tucker",
+      "quoteText": "“小TRX”JST：主流币中的“马拉松冠军”！\n\n在过去一年，“小TRX”JST涨幅高达337%，跑赢了BTC、ETH、BNB、\nXRP！\n\n妥妥的主流币市场中的“领跑者”！\n\n@justinsuntron #TRONEcoStar",
+      "mediaCount": 0,
+      "firstSeenAt": 1798465885450
+    },
+    {
+      "id": "2137420498883756352",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137420498883756352",
+      "publishedAt": 1798435732000,
+      "text": "Souper Intelligence",
+      "quoteAuthor": "Elon Musk",
+      "quoteText": "grok",
+      "mediaCount": 0,
+      "firstSeenAt": 1798465917947
+    },
     {
       "id": "2137336522651414540",
       "handle": "elonmusk",
