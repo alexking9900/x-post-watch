@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-28T13:51:59.447Z",
+  "updatedAt": "2026-12-28T19:35:24.890Z",
   "meta": {
-    "lastRun": "2026-12-28T13:51:59.448Z",
-    "addedThisRun": 8,
-    "totalTweets": 400,
+    "lastRun": "2026-12-28T19:35:24.890Z",
+    "addedThisRun": 1,
+    "totalTweets": 401,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -29,18 +29,6 @@
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -48,9 +36,21 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 69
+    "runs": 70
   },
   "tweets": [
+    {
+      "id": "2137586762100748749",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137586762100748749",
+      "publishedAt": 1798475373000,
+      "text": "There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year",
+      "quoteAuthor": "Jeb",
+      "quoteText": "70 years of the space race in one clip:\n\n1969: US peaks at 62% with Apollo\n1980: USSR peaks at 77.5%\n2010: SpaceX launches Falcon 9 (",
+      "mediaCount": 0,
+      "firstSeenAt": 1798486523389
+    },
     {
       "id": "2137544360115737053",
       "handle": "elonmusk",
