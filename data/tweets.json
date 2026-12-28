@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-27T19:27:10.979Z",
+  "updatedAt": "2026-12-28T00:23:34.000Z",
   "meta": {
-    "lastRun": "2026-12-27T19:27:10.979Z",
-    "addedThisRun": 2,
-    "totalTweets": 391,
+    "lastRun": "2026-12-28T00:23:34.000Z",
+    "addedThisRun": 1,
+    "totalTweets": 392,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -48,9 +48,21 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 67
+    "runs": 68
   },
   "tweets": [
+    {
+      "id": "2137336522651414540",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137336522651414540",
+      "publishedAt": 1798415711000,
+      "text": "Interesting",
+      "quoteAuthor": "Apple Lamps",
+      "quoteText": "Now consider who is leading the charge against Elon Musk and SpaceX in Arizona.\n\nAttorney General Kris Mayes.\n\nThe same Kris Mayes whose office entered into a confidential legal arrangement with an organization co-founded and chaired by Obama's former ethics czar, Norm Eisen.\n\nEisen's organization provided her office with a 47-page confidential memorandum detailing how to prosecute Trump's Republican electors.\n\nThat memorandum was subsequently attached to MULTIPLE SEARCH WARRANTS and relied upon by the court.\n\nWe only know this because her prosecutors accidentally disclosed a document they explicitly admitted they never intended to release.\n\nOn October 30, 2026, Eisen's Democracy Defenders Fund published an extensive attack on Elon Musk, including allegations surrounding his AI data centers.\n\nTWENTY DAYS LATER, Mayes formally intervened to delay SpaceX's $50 BILLION Arizona investment.\n\nShe has since threatened legal action against the company and publicly accused it of planning to use refurbished jet engines despite admitting she had no proof.\n\nSo I have a very simple question.\n\nIs Norm Eisen or any of his privately funded organizations assisting Kris Mayes in her pursuit of Elon Musk, just as his organization assisted her in the criminal prosecution of Trump's supporters?\n\nAnd if they are, will the American people have to wait for another accidental disclosure to find out?\n\nRELEASE THE COMMUNICATIONS.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798417412498
+    },
     {
       "id": "2137246492700094800",
       "handle": "elonmusk",
