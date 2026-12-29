@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-29T00:41:43.443Z",
+  "updatedAt": "2026-12-29T13:48:20.813Z",
   "meta": {
-    "lastRun": "2026-12-29T00:41:43.443Z",
-    "addedThisRun": 5,
-    "totalTweets": 406,
+    "lastRun": "2026-12-29T13:48:20.813Z",
+    "addedThisRun": 7,
+    "totalTweets": 413,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -36,9 +36,93 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 71
+    "runs": 72
   },
   "tweets": [
+    {
+      "id": "2137887926231183871",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2137887926231183871",
+      "publishedAt": 1798547176000,
+      "text": "2026 很精彩，2027 会更精彩",
+      "quoteAuthor": "杀破狼 WolfyXBT",
+      "quoteText": "我让 AI 总结我了眼中的 2026\n\n主力模型 @claudeai Opus 5.6\n图像生成 @ChatGPT Codex ImageGen\n信息收集 @build Grok Build\n视频框架 @Remotion\n3D 场景 @threejs\n天才提示词工程师 @wolfyxbt",
+      "mediaCount": 0,
+      "firstSeenAt": 1798552097791
+    },
+    {
+      "id": "2137862207279161833",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2137862207279161833",
+      "publishedAt": 1798541044000,
+      "text": "abc conjecture. Still open. #JustinSunPrize",
+      "quoteAuthor": "The Justin Sun Prize",
+      "quoteText": "Open problem: the abc conjecture (JSP-000010), proposed by Masser and Oesterlé in 1985. For coprime positive integers a + b = c and any ε > 0, are there only a finite number of triples with c > rad(abc)^(1+ε)? Status: open, no Lean proof. #JustinSunPrize",
+      "mediaCount": 0,
+      "firstSeenAt": 1798552097791
+    },
+    {
+      "id": "2137802452158263564",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137802452158263564",
+      "publishedAt": 1798526797000,
+      "text": "True",
+      "quoteAuthor": "arcane",
+      "quoteText": "The Reason Slavery Ended Is Because the British Empire Ended It” — Konstantin Kisin Destroys the Audience at Doha Debates\n\nKonstantin Kisin: Let’s be very clear. The reason there is no slavery in the world today. I mean, there’s a lot of slavery in the world today, but in the parts of the world where there’s no slavery… is because the British Empire ended it. That’s why there is no slavery.\n\nThat is… well, look, the fact that you are uneducated about history doesn’t mean it’s funny. So let me educate you now. Let me educate you now. Let me educate you now. I know that the woke narrative and the anti-Western narrative on slavery well, you’re not practicing free speech very well, are you? You’re not practicing free speech very well, are you? The longer I say something you don’t like, you’re not practicing free speech very well, are you?\n\nRemona Aly (moderator): Let’s finish the point, and then I’m going to… and then I will bring it to the onstage audience. Thank you. The anti-West narrative…\n\nKonstantin Kisin: …on slavery is there was no slavery, and then the British or the Americans came along, and they started slavery. Slaves were the first good that were ever traded between human beings, ever. They were the first good ever traded. Native Americans had slaves, Ottomans had slaves, Africans had slaves. Everybody had slaves.\n\nThe reason there is no slavery in the West is the British Empire, having practiced slavery for a long time, like everybody else, ended it. Not only that, not only that, the British Empire then spent a tremendous amount of blood and treasure to force the Middle Eastern slave traders, with the Trans-Saharan slave trade being much worse than the Trans-Atlantic slave trade. It was much worse. He spent a tremendous amount of blood and treasure to stop it. That’s the true history of slavery.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798552099312
+    },
+    {
+      "id": "2137788867923292511",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2137788867923292511",
+      "publishedAt": 1798523558000,
+      "text": "USDD PSM is fully lived on @Uniswap",
+      "quoteAuthor": "Uniswap",
+      "quoteText": "Uniswap now routes through USDD PSM\n\nThat means users can swap between USDD and USDT at a 1:1 rate with zero slippage\n\nLive in the Uniswap Web App, Wallet, and API",
+      "mediaCount": 0,
+      "firstSeenAt": 1798552097791
+    },
+    {
+      "id": "2137788089527636032",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2137788089527636032",
+      "publishedAt": 1798523373000,
+      "text": "挺写实的",
+      "quoteAuthor": "乘平安X",
+      "quoteText": "8岁的孙宇晨在校门口等妈妈送饭，等来的却是长大后的自己。\n\n“那咱们后来……赢过吗？”\n\n他讲了自己如何考上北大，如何白手起家，如何花了456万美元和巴菲特吃了一顿饭。\n\n可当他说起这辈子最想再吃一次的那顿饭时，8岁的自己摸了摸口袋。\n\n原来，这顿饭，我也请得起。",
+      "mediaCount": 0,
+      "firstSeenAt": 1798552097791
+    },
+    {
+      "id": "2137772820138786909",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137772820138786909",
+      "publishedAt": 1798519732000,
+      "text": "Best year ever",
+      "quoteAuthor": "SpaceX",
+      "quoteText": "Catching Super Heavy and Starship on Tower 2 at Starbase on Flight 16",
+      "mediaCount": 0,
+      "firstSeenAt": 1798552099312
+    },
+    {
+      "id": "2137710156620169245",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137710156620169245",
+      "publishedAt": 1798504792000,
+      "text": "This is the way to advertise",
+      "quoteAuthor": "Business",
+      "quoteText": "Less clicking. More launching.\n\nJust tell your agent what you want, X Ads MCP does the rest.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798552099312
+    },
     {
       "id": "2137708650168992166",
       "handle": "elonmusk",

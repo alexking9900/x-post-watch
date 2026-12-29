@@ -1,6 +1,6 @@
 ========== 2026-12-29  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 6 条
-生成：2026-12-29T00:41:43.520Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 13 条
+生成：2026-12-29T13:48:20.817Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 00:29  @elonmusk  id=2137586762100748749 ----------------------------
 There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year
 
@@ -36,3 +36,45 @@ This is somehow not parody
 
 [引用 @Not the Bee] Unemployed migrant pedophile wins lawsuit against Britain because his free housing had stairs (he was supposed to be deported 11 years ago) https://notthebee.com/article/unemployed-migrant-pedophile-wins-lawsuit-against-britain-because-his-free-housing-had-stairs-he-was-supposed-to-be-deported-11-years-ago
 [链接] https://x.com/elonmusk/status/2137708650168992166
+
+--- 08:39  @elonmusk  id=2137710156620169245 ----------------------------
+This is the way to advertise
+
+[引用 @Business] Less clicking. More launching. Just tell your agent what you want, X Ads MCP does the rest.
+[链接] https://x.com/elonmusk/status/2137710156620169245
+
+--- 12:48  @elonmusk  id=2137772820138786909 ----------------------------
+Best year ever
+
+[引用 @SpaceX] Catching Super Heavy and Starship on Tower 2 at Starbase on Flight 16
+[链接] https://x.com/elonmusk/status/2137772820138786909
+
+--- 13:49  @justinsuntron  id=2137788089527636032 -----------------------
+挺写实的
+
+[引用 @乘平安X] 8岁的孙宇晨在校门口等妈妈送饭，等来的却是长大后的自己。 “那咱们后来……赢过吗？” 他讲了自己如何考上北大，如何白手起家，如何花了456万美元和巴菲特吃了一顿饭。 可当他说起这辈子最想再吃一次的那顿饭时，8岁的自己摸了摸口袋。 原来，这顿饭，我也请得起。
+[链接] https://x.com/justinsuntron/status/2137788089527636032
+
+--- 13:52  @justinsuntron  id=2137788867923292511 -----------------------
+USDD PSM is fully lived on @Uniswap
+
+[引用 @Uniswap] Uniswap now routes through USDD PSM That means users can swap between USDD and USDT at a 1:1 rate with zero slippage Live in the Uniswap Web App, Wallet, and API
+[链接] https://x.com/justinsuntron/status/2137788867923292511
+
+--- 14:46  @elonmusk  id=2137802452158263564 ----------------------------
+True
+
+[引用 @arcane] The Reason Slavery Ended Is Because the British Empire Ended It” — Konstantin Kisin Destroys the Audience at Doha Debates Konstantin Kisin: Let’s be very clear. The reason there is no slavery in the world today. I mean, there’s a lot of slavery in the world today, but in the parts of the world where there’s no slavery… is because the British Empire ended it. That’s why there is no slavery. That is… well, look, the fact that you are uneducated about history doesn’t mean it’s funny. So let me educ
+[链接] https://x.com/elonmusk/status/2137802452158263564
+
+--- 18:44  @justinsuntron  id=2137862207279161833 -----------------------
+abc conjecture. Still open. #JustinSunPrize
+
+[引用 @The Justin Sun Prize] Open problem: the abc conjecture (JSP-000010), proposed by Masser and Oesterlé in 1985. For coprime positive integers a + b = c and any ε > 0, are there only a finite number of triples with c > rad(abc)^(1+ε)? Status: open, no Lean proof. #JustinSunPrize
+[链接] https://x.com/justinsuntron/status/2137862207279161833
+
+--- 20:26  @justinsuntron  id=2137887926231183871 -----------------------
+2026 很精彩，2027 会更精彩
+
+[引用 @杀破狼 WolfyXBT] 我让 AI 总结我了眼中的 2026 主力模型 @claudeai Opus 5.6 图像生成 @ChatGPT Codex ImageGen 信息收集 @build Grok Build 视频框架 @Remotion 3D 场景 @threejs 天才提示词工程师 @wolfyxbt
+[链接] https://x.com/justinsuntron/status/2137887926231183871
