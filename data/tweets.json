@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-29T13:48:20.813Z",
+  "updatedAt": "2026-12-29T19:38:48.472Z",
   "meta": {
-    "lastRun": "2026-12-29T13:48:20.813Z",
-    "addedThisRun": 7,
-    "totalTweets": 413,
+    "lastRun": "2026-12-29T19:38:48.472Z",
+    "addedThisRun": 1,
+    "totalTweets": 414,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -36,9 +36,21 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 72
+    "runs": 73
   },
   "tweets": [
+    {
+      "id": "2137927938163269646",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2137927938163269646",
+      "publishedAt": 1798556715000,
+      "text": "𝕏 is growing super fast!",
+      "quoteAuthor": "X Freeze",
+      "quoteText": "Time spent on 𝕏 is skyrocketing both inside and outside the US\n\nAverage daily time spent per user since January 2026:\n• US — UP 37%\n• Outside the US — UP 21%\n\nOutside the US, 𝕏 recorded roughly 4 TIMES Instagram’s growth, while TikTok, YouTube and Reddit all declined",
+      "mediaCount": 0,
+      "firstSeenAt": 1798573126971
+    },
     {
       "id": "2137887926231183871",
       "handle": "justinsuntron",
