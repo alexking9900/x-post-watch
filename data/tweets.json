@@ -3,17 +3,17 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-30T13:45:47.167Z",
+  "updatedAt": "2026-12-30T19:39:47.994Z",
   "meta": {
-    "lastRun": "2026-12-30T13:45:47.168Z",
-    "addedThisRun": 5,
-    "totalTweets": 420,
+    "lastRun": "2026-12-30T19:39:47.995Z",
+    "addedThisRun": 4,
+    "totalTweets": 424,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
         "ok": false,
-        "status": 502,
-        "note": ""
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
       },
       {
         "name": "rsshub:rsshub.bestblogs.dev",
@@ -24,8 +24,8 @@
       {
         "name": "rsshub:rsshub.ktachibana.party",
         "ok": false,
-        "status": 503,
-        "note": ""
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
       },
       {
         "name": "rsshub:rsshub.rssforever.com",
@@ -35,6 +35,18 @@
       },
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -42,9 +54,57 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 75
+    "runs": 76
   },
   "tweets": [
+    {
+      "id": "2138338241606565984",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138338241606565984",
+      "publishedAt": 1798654539000,
+      "text": "Make sure to claim your child’s account!",
+      "quoteAuthor": "Brad Gerstner",
+      "quoteText": "70 million open. 15 million claimed!  A new birthright forevermore where every American is a shareholder.  America’s 250th bday 2026 - Capitalism 2.0.  🇺🇸🚀📈",
+      "mediaCount": 0,
+      "firstSeenAt": 1798659586493
+    },
+    {
+      "id": "2138331916348661985",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138331916348661985",
+      "publishedAt": 1798653031000,
+      "text": "I kinda miss the mad ramblings of Dan O’Dowd. Is he still alive?",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1798659586493
+    },
+    {
+      "id": "2138329390882951476",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138329390882951476",
+      "publishedAt": 1798652429000,
+      "text": "💯",
+      "quoteAuthor": "Katie Miller",
+      "quoteText": "The NYT does one psy-op after the next.\n\nIt’s just pure propaganda",
+      "mediaCount": 0,
+      "firstSeenAt": 1798659586493
+    },
+    {
+      "id": "2138328384832942308",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138328384832942308",
+      "publishedAt": 1798652189000,
+      "text": "Tesla owners are the happiest ❤️",
+      "quoteAuthor": "Barron's",
+      "quoteText": "Tesla topped the latest Consumer Reports owner satisfaction ranking, with 86% of surveyed owners saying they would buy their car again. https://www.barrons.com/articles/bounce/bounce-tesla-stock-elon-musk-electric-vehicles-95c6e66a?mod=ANLink&utm_campaign=mrf-twitter-barronsonline&utm_source=twitter&utm_medium=social&mrfcid=202612306b321701d24b0101174c497d",
+      "mediaCount": 0,
+      "firstSeenAt": 1798659586493
+    },
     {
       "id": "2138236156324274388",
       "handle": "justinsuntron",
