@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-29T19:38:48.472Z",
+  "updatedAt": "2026-12-30T00:23:42.627Z",
   "meta": {
-    "lastRun": "2026-12-29T19:38:48.472Z",
+    "lastRun": "2026-12-30T00:23:42.627Z",
     "addedThisRun": 1,
-    "totalTweets": 414,
+    "totalTweets": 415,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -36,9 +36,21 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 73
+    "runs": 74
   },
   "tweets": [
+    {
+      "id": "2138061014746997185",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138061014746997185",
+      "publishedAt": 1798588443000,
+      "text": "Important to have Internet & GPS for the Moon civilization!",
+      "quoteAuthor": "Shane Ross",
+      "quoteText": "SpaceX has asked the FCC to license hundreds of satellites around the Moon and in high Earth orbit. It's called Lunarlink.\n\nI rebuilt the orbits from the filing to see what's being proposed. One surprise: the 48 \"cyclers\" aren't true cyclers.\n\nDetails and sources below.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798590221126
+    },
     {
       "id": "2137927938163269646",
       "handle": "elonmusk",
