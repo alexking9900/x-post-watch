@@ -3,17 +3,17 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-30T00:23:42.627Z",
+  "updatedAt": "2026-12-30T13:45:47.167Z",
   "meta": {
-    "lastRun": "2026-12-30T00:23:42.627Z",
-    "addedThisRun": 1,
-    "totalTweets": 415,
+    "lastRun": "2026-12-30T13:45:47.168Z",
+    "addedThisRun": 5,
+    "totalTweets": 420,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
         "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
+        "status": 502,
+        "note": ""
       },
       {
         "name": "rsshub:rsshub.bestblogs.dev",
@@ -23,6 +23,12 @@
       },
       {
         "name": "rsshub:rsshub.ktachibana.party",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.rssforever.com",
         "ok": true,
         "status": 0,
         "note": ""
@@ -36,9 +42,69 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 74
+    "runs": 75
   },
   "tweets": [
+    {
+      "id": "2138236156324274388",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138236156324274388",
+      "publishedAt": 1798630200000,
+      "text": "Kimi K3.2 Flash on @BAI_AGI.",
+      "quoteAuthor": "B.AI",
+      "quoteText": "📢 Kimi K3.2 Flash Is Now Live on http://B.AI\n\nAs @Kimi_Moonshot’s first Flash model, it delivers speed and cost efficiency with a 1M context window and native image & video inputs. Combining coding, reasoning, and agentic capabilities, it fits everyday work, scientific and investment research, and browser use.\n\nNow available on both http://B.AI API and Chat!\n\n👉 Try now: https://chat.b.ai/chat\n🔗 Learn more: https://docs.b.ai/llmservice/models/kimi-k3.2-flash/",
+      "mediaCount": 0,
+      "firstSeenAt": 1798638332117
+    },
+    {
+      "id": "2138226602639278244",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138226602639278244",
+      "publishedAt": 1798627923000,
+      "text": "2027 年会有更多进步",
+      "quoteAuthor": "OxPink💎🌞",
+      "quoteText": "15大主流币，14个下跌，居然只有TRX上涨\n\n今年是考验持币者耐心的一年。\n\n我整理了一份2026年主流币价格变化数据，对比年初和现在的价格，在这15个主流币种中，TRX竟然是唯一取得正收益的币种。\n\n避险黄金无疑了。\n\n要知道，这不是在一堆小市值币里面找出来的一个幸存者，而是在BTC、ETH、BNB、SOL、XRP等一众主流资产中，TRX成为了唯一一个保持正收益的币种。\n\n选择TRX，不是因为它涨了多少，而是因为当大家都在下跌的时候，它竟然成了那个没有跟着跌的例外。\n\n@justinsuntron #TRONEcoStar",
+      "mediaCount": 0,
+      "firstSeenAt": 1798638332117
+    },
+    {
+      "id": "2138217280278524041",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138217280278524041",
+      "publishedAt": 1798625700000,
+      "text": "The Prize does not claim ownership of awarded mathematical work. #JustinSunPrize",
+      "quoteAuthor": "The Justin Sun Prize",
+      "quoteText": "Who owns the work behind a Justin Sun Prize award?\n\nThe Prize does not claim ownership of awarded mathematical work. It may share your name and results to announce and promote its awards.\n\nhttps://www.hejustinsun.com/prize/rules #JustinSunPrize",
+      "mediaCount": 0,
+      "firstSeenAt": 1798638332117
+    },
+    {
+      "id": "2138139517064564824",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138139517064564824",
+      "publishedAt": 1798607160000,
+      "text": "TRONt on @HTX_Global for tokenized U.S. stocks.",
+      "quoteAuthor": "HTX",
+      "quoteText": "One token. Multiple chains. One trading pair.\n\nWith TRONt now live, HTX becomes the first major CEX to offer unified tickers, unified trading pairs and multi-chain support for multiple tokenized U.S. stocks.\n\nUnified liquidity. Seamless cross-chain access.\n\nBringing Wall Street further onchain.\n🔗 https://www.htx.com/support/25052508293239",
+      "mediaCount": 0,
+      "firstSeenAt": 1798638332117
+    },
+    {
+      "id": "2138088310027563104",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138088310027563104",
+      "publishedAt": 1798594951000,
+      "text": "Join us!",
+      "quoteAuthor": "Mark Hill",
+      "quoteText": "I recently joined @SpaceXSI to work on the new C++ training stack. It’s been really exciting working across the stack, from CUDA kernels to cluster networking. My work directly impacts the shape and capability of future models, which then build things like future Starship and Starlink generations!\n\nThank you to everyone at Etched, it was great learning from you all and building inference hardware. Writing performant C++ for accelerator firmware prepared me well for optimizing the custom C++ training codebase\n\nIf you want to join the team, reach out!",
+      "mediaCount": 0,
+      "firstSeenAt": 1798638345666
+    },
     {
       "id": "2138061014746997185",
       "handle": "elonmusk",
