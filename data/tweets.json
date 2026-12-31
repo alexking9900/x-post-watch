@@ -3,44 +3,20 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-31T13:47:37.867Z",
+  "updatedAt": "2026-12-31T19:30:26.159Z",
   "meta": {
-    "lastRun": "2026-12-31T13:47:37.867Z",
-    "addedThisRun": 8,
-    "totalTweets": 434,
+    "lastRun": "2026-12-31T19:30:26.160Z",
+    "addedThisRun": 2,
+    "totalTweets": 436,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -48,9 +24,33 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 78
+    "runs": 79
   },
   "tweets": [
+    {
+      "id": "2138663024864960964",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138663024864960964",
+      "publishedAt": 1798731974000,
+      "text": "The Third QuestionTo the TRON community, our friends, and my colleagues:\nI want to start this year’s letter with something I missed.\n⠀\nIn November 2022, on the eve of FTX’s bankruptcy, I was one of the buyers willing to step in.\nDuring due diligence, FTX sent over a spreadsheet of its assets, close to $10 billion in all. One line jumped out at me: $500 million in a company called Anthropic.\nI had never seen the name before. I asked two questions on the spot:\nWhat’s Anthropic?\nWhy have you invested $500 million into this company?The first asked who they were. The second asked what made them worth it. Back then, AI still meant cameras and computer vision to me. How could a company that new be worth that much money? I even wondered if it was a sweetheart deal. Time was short. The person walking me through it hadn’t worked on that investment and couldn’t really tell me what was so special about the company.\nThere was a third question. I never asked it.\nNineteen days after FTX filed for bankruptcy, ChatGPT came out.\nWe missed Anthropic.\nIf we had bought FTX’s stake, we would have owned about 13 percent of the company.\nIt was a hundred-billion-dollar miss, and it cost us a head start in AI. All we can do now is make sure we don’t miss anything bigger, and bring this one up at every post-mortem, so none of us forgets what arrogance, complacency and ignorance can cost.\n⠀\nFour years on, the details don’t matter much anymore. But three things have stayed with me.\nThe first is about arrogance. It doesn’t matter how far a company has come. When a new wave of technology hits, the first position to get liquidated is always arrogance. That day I thought I understood AI. All I really understood was cameras. Stay humble, keep learning, keep an open mind. If you build new things for a living, you never graduate from that.\nThe second is about crisis. That week, a huge number of people had their savings stuck in FTX, and our whole industry was having its Lehman moment. Everyone was staring at the hole in the balance sheet, me included. But one line on that same sheet was the future. Nobody had hidden it. It was right in front of me.\nEveryone will tell you there’s opportunity in a crisis. When it actually landed on my desk, I didn’t recognize it.\nThe third is about what one person can do. If I had asked one more question that day, or if the person across from me had kept talking for a few more minutes, things might have turned out a little differently.\nEvery effort matters.⠀\nAs this year was winding down, the name came up again. In late November, Anthropic published several cryptography papers produced with the help of AI, one of them on a quantum attack. Within days, the US government was pushing for a faster move to new cryptographic algorithms, the crypto market was panicking, and bitcoin had fallen to its lowest point in nearly three years. The cryptography we all use had not been broken. Still, people started to worry that a quantum computer could empty their wallets overnight.\nA lot of people are asking whether crypto can survive AI. Can companies like ours?\nI believe we can.\nSocrates spent his life questioning other people, and himself. The unexamined life, he said, is not worth living. I feel the same way about winning. If nothing ever tested you, it doesn’t mean much. Crypto got here one fight at a time. We had to make the business work, solve the technical problems and get through the regulatory ones. None of it was easy, and it made us who we are. We never signed up for a quiet life. This team is used to hard fights. When the problem is a technical one, solving it is our job, and I’m confident we can.\nAI doesn’t play favorites. Crypto was just one of the first industries to get hit. Government agencies, banks and the rest of traditional finance will get hit too. This month alone, hackers using AI broke into nearly 80 federal, state and local government agencies in the US, and the big banks are on high alert. We started out in technology, we move fast, and we put AI first. I believe we’ll handle this crisis faster and better than traditional finance will, and more responsibly.\nThis year, we kept our users’ assets safe. That’s our job, and we don’t expect credit for it. TRON’s post-quantum signatures are already running on testnet, and we plan to bring them to mainnet in the first quarter of next year. New algorithms won’t settle this for good. We’ll have to keep checking, and keep upgrading. What we want is for people to feel comfortable keeping their money here, even when the seas get rough.\n⠀\nTRON’s vision is freedom of money for all eight billion people in the world. For years, we’ve been using blockchain to get there. If you have a phone, you can send and receive money, no matter how far you are from the nearest bank. But eight billion is a lot of people. We’re nowhere near that yet, and nobody has done this before.\nA lot of people see AI as a threat to crypto. I see it as the best tool we have for getting this done, and the best teacher. Every time AI tests our protocols, they’ll come out stronger, and truer to the promise of decentralization we started with.\nSo how did we do this year? TRON now has more than 420 million accounts. Over the year, the network brought in $2.6 billion in protocol revenue and settled more than $8.4 trillion in stablecoins. USDD, the decentralized stablecoin, has more than $1.4 billion in circulation. Some of that was hard work. Some of it was luck.\nThe exchange business hit some rough patches, and we were slow to react to some of the changes. But we caught up quickly, launching US stock perpetuals and spot trading in tokenized US stocks. I still see plenty of room to grow in the new year, because what we do is part of everyday life for ordinary people all over the world.\n⠀\nBut whether we’re still here years from now depends on how we use AI.\nAI is going to upend this whole industry, and that includes everything we do: the exchange business, the TRON blockchain, BitTorrent, JUST, SunX, WINkLink, B.AI and the listed company. It will touch every job here.\nStarting today, getting more out of AI is everyone’s top priority. It comes down to two things: how much of your work you do with AI, and how much you’ve learned about it. We expect this of everyone here, me included.\nI spent a big part of this year trying to understand AI, and I’ve put it to work on the front lines of our business. In 2027 we’ll be putting even more into AI, with bigger moves to come.\nNoah built his ark before the rain. For us, it’s already raining, so we have to move faster. I want every one of my colleagues on board with me. Please hurry.\nAnd once we’re on board, where are we headed? The same place as always: freedom of money for all eight billion people in the world. We have blockchain, we have AI, and we’ve never been this close. We want a financial system where anyone can start with a single dollar, money moves in seconds, and people everywhere have a part to play in what comes next.\nThat puts a responsibility on us. Where a new technology ends up often depends on who gets good at it first, and what they do with it. If we learn it first, we have a chance to put it to good use, and we’ll be in a position to bring others along. It starts with me. Then my colleagues, then the community, then the rest of the eight billion, one person at a time.\nWe owe that to the public, and to everyone in blockchain.\n⠀\nAI is making answers cheap. You can get one anywhere. The cheaper answers get, the more a good question is worth. Machines will keep getting better at answering. But what to ask, why it’s worth asking, and whether you have the nerve to prove yourself wrong: all of that still has to do with human beings.\nI only learned later what the word “anthropic” means: having to do with human beings.\nTo our users: thank you for using what we build, and for believing in it.\nTo our supporters in the community: thank you. Every time you criticize us, or just keep an eye on us, you’re asking a question we forgot to ask.\nTo my colleagues: thank you for everything you put into this year.\nI also have a favor to ask of you. When I think I already understand something, please keep talking for a few more minutes.\n⠀\nBefore I finish, let me go back to that spreadsheet.\nFour years ago, one line jumped out at me. I asked two questions and let it go. Missing Anthropic was the first price I paid for overlooking AI, and a steep one. What unsettles me most is that on the day I paid it, I didn’t feel a thing. If we underestimate AI, or brush off something new in our own industry, or start to coast, we’ll pay for it the same way, without noticing.\nThe first two questions were for someone else. The third was one I should have asked myself:\nWhat if I’m wrong?Four years ago, I never asked.\nI’m putting this story out here for everyone to see. AI will keep changing, and new technologies will keep coming. The only way to meet them is with humility and an open mind. I’ve paid this price once. Once is enough.\nBut I don’t want to end on a lesson. I’ll only be 37 next year. Bitcoin turns 18 in a few days. We’re still young, and we still have a shot. People ask if we’ll survive. The fact that you’re reading this letter is an answer in itself. We’re still here, and we still have hope.\nI want to go for it one more time, with all of you.\nIn the new year, if something jumps out at you and you don’t understand it, don’t be too quick to let it go.\nAsk the third question.\nHappy New Year.\n⠀\nJustin Sun\nhttps://www.hejustinsun.com/\nhttps://github.com/HEJustinSun",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1798745423116
+    },
+    {
+      "id": "2138660385679159452",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138660385679159452",
+      "publishedAt": 1798731344000,
+      "text": "第三个问题各位波场社区用户、朋友们、各位同事：\n今年的信，我想从一件自己错过的事讲起。\n⠀\n2022年11月，FTX崩溃的前夜，我是愿意出手的买家之一。\n尽调的时候，对方发来一张表格，FTX的资产都列在上面，加起来近百亿美元。有一行一下子跳到我眼前：5亿美元，投给了一家叫Anthropic的公司。\n那是我人生中第一次看到这个名字。我当场问了两个问题：\nWhat’s Anthropic?\nWhy have you invested $500 million into this company?第一句问它是谁，第二句问它凭什么。那时我对AI的理解，还停留在摄像头和视觉算法。一家刚成立不久的公司，怎么可能值这么多钱？我甚至想过，这里面有没有利益输送。时间很紧，跟我对接的人没有经手过这笔投资，也说不清这家公司到底好在哪里。\n第三个问题，我再也没有问出口。\nFTX申请破产十九天后，ChatGPT发布。\n我们错过了Anthropic。\n如果当时接下FTX手里的这笔份额，我们会持有这家公司约13%的股份。\n这是一次千亿美元的错过，也让我们失去了进入AI时代的优先权。我们唯一能做的，是不再让更大的错过发生，把这一笔永远留在复盘里，记住傲慢、懈怠和无知的代价。\n⠀\n四年过去，当时的细节已经不重要，这件事却一直在提醒我三点。\n第一，关于傲慢。无论一家公司走到哪个阶段，当新的科技浪潮来临，最先被清算的资产，永远是傲慢。那天我以为自己懂AI，其实我懂的只是摄像头。保持谦逊，保持学习，保持开放，是创新者永恒的宿命。\n第二，关于危机。那几天，无数用户的积蓄困在FTX里，整个行业走到了自己的雷曼时刻。所有人都盯着那张资产负债表上的窟窿，我也一样。可是就在同一张表上，有一行写着未来。它没有藏起来，就在我眼前。\n危中有机这句话人人都会说，真摆到我面前，我没认出来。\n第三，关于每一个人。如果那天我多问一句，如果跟我对接的人多讲几分钟，后来的历史也许会有些不同。\nEvery effort matters.⠀\n今年冬天，这个名字又一次来到我面前。11月底，Anthropic公布了几篇借助AI完成的密码学论文。几天之内，美国政府敦促加快更换密码算法，加密市场一片恐慌，比特币跌到近三年来的低点。现在用的密码系统并没有因此被攻破，可是所有人都开始担心，自己的币会不会一夜之间被量子计算机转走。\n很多人在问：AI的浪潮这么大，加密行业还活得下来吗？我们这些公司，还活得下来吗？\n我坚信可以。\n苏格拉底一生都在追问别人，也追问自己。他说，未经审视的生活不值得过。同样，没有经历过大挑战的胜利，也没有意义。加密行业能有今天，是一仗一仗打过来的，商业的难关打过，技术的难关算过，监管的难关也熬过。关关难过，关关过，才成就了今天的我们。平静的日子，本来就不是我们的选择。我们这支队伍打惯了硬仗，有责任、也有信心，去解决任何一个技术难题。\nAI对众生是平等的，加密行业只是最先受到冲击的一个，传统金融机构、银行和政府机构也躲不过。就在这个月，近80家美国政府机构被黑客借助AI攻破，各大银行也如临大敌。我相信，有技术基因、迭代快、AI优先的我们，在应对这场危机上，会比传统金融做得更快、更好、更负责任。\n今年，我们守住了用户资产的安全。这是本分，算不上功劳。波场的抗量子签名已经在测试网上运行，计划明年一季度走向主网。换了新算法也不等于一劳永逸，以后还要接着查，接着换。我们想做到的是，风浪再大的时候，人们仍然放心把钱放在这里。\n⠀\n波场的愿景，是让全世界80亿人实现金融自由。这些年，我们靠的是区块链。一个人只要有一部手机，哪怕离最近的银行很远，也能收到一笔钱，付出一笔钱。可是离80亿人还有很长的路，而这条路，以前没有人走过。\n很多人把AI看成加密行业的威胁。在我看来，它是我们完成这项使命最好的工具，也是最好的老师。我们的区块链协议，会随着AI的考验，越来越坚韧，越来越牢固，越来越对得起当初我们去中心化的承诺。\n先看看我们自己。这一年，波场账户超过4.2亿个，全年协议收入26亿美元，全年结算的稳定币超过8.4万亿美元，去中心化稳定币USDD流通量超过14亿美元，这里面有努力，也有运气。\n交易所业务遇到一些挑战与瓶颈，有些变化我们反应慢了，但是我们很快上线了美股合约和美股现货，迎头赶上。新的一年，我们的业务仍有良好的增长前景，因为我们做的事，和全世界普通人的生活息息相关。\n⠀\n但未来，我们能否继续走下去，将取决于我们怎么用AI。\n它会给整个行业带来革命性的变化，从交易所业务、公链，到BitTorrent、JUST、SunX、WINkLink、B.AI，再到上市公司，每一个岗位都在其中。\n从今天起，怎样让AI发挥更大的作用，就是我们每个人工作中的头等大事。具体说有两条：自己的产出里，有多少是和AI一起完成的；自己对AI，又学到了什么程度。这是我们对每一位同事的明确要求，我自己也不例外。\n这一年，我把大量时间花在理解AI上，也把它用到了业务的第一线。2027年，我们对AI的投入只会增加，不会减少，还会有更大的动作。\n诺亚造船，是在下雨之前。现在雨已经下起来了，我们只能更快。我愿意带着每一位同事一起上船，也请大家带着紧迫感来。\n上了船，往哪里去？还是那个愿景，让全世界80亿人实现金融自由。我们手里有区块链，也有AI，离这个目标从来没有这样近过。我们想让金融小到可以从一块钱开始，快到几秒钟就能完成，让每一个角落的人，都能在这场变化里找到属于自己的角色。\n所以，我们是带着责任去学的。一项新技术最后走向哪里，往往取决于谁先掌握它，拿它来做什么。我们先学会，才有机会让它用在好的地方，也才有资格带着更多人一起走。从我自己开始，到每一位同事，到社区里的每一个人，再到全世界80亿人，一个一个地学会，一个一个地上船。\n这是我们对公众的责任，也是对区块链世界里每一个人的责任。\n⠀\n有了AI，答案会越来越便宜，随手就能得到一个。答案越便宜，问题就越贵重。机器会回答得越来越好，可是问什么，为什么问，问过之后敢不敢推翻自己，仍然是与人有关的事。\n后来我才知道，Anthropic这个词的意思，是“与人有关的”。\n谢谢每一位用户，谢谢你们的使用与认可。\n谢谢社区的支持者们，你们的每一次批评与关注，都是在替我们多问一句。\n谢谢每一位同事，这一年辛苦了。\n我对同事们还有一个请求：当我自以为已经懂了的时候，请你们多讲几分钟。\n⠀\n写到最后，我想再回到开头那张表格。\n四年前，有一行字跳到我眼前，我问了两句，就让它过去了。错过Anthropic，是我为忽视AI交的第一笔学费，非常惨痛。最让我警醒的是，付出去的那一天，我毫无察觉。轻视AI，轻视行业里的新机会，或者在工作中有所懈怠，代价都会这样，在不知不觉中付出去。\n前两个问题，我问的都是别人。第三个问题，我本该问自己：\nWhat if I’m wrong?如果我错了呢？四年前，我没有问出口。\n我把这段经历写在这里，就是想请大家看一看。AI还会变，新的技术还会一个接一个地来。面对它们，我们只有一种姿态，就是谦卑地学习，把自己打开。这样的代价，有我付过这一次就够了。\n但我不想把这封信停在教训上。明年我才37岁。再过几天，比特币也才满18岁。我们都还年轻，都还有机会。有人问，我们还活得下来吗？今天大家还能读到这封信，本身就是一个回答：我们还在，我们还有希望。\n我想带着大家，再冲一次。\n新的一年，要是又有什么看不懂的东西跳到你眼前，先别急着让它过去。\n问出第三个问题。\n新年快乐。\n⠀\n孙宇晨\nhttps://www.hejustinsun.com/\nhttps://github.com/HEJustinSun",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1798745423116
+    },
     {
       "id": "2138587699913380016",
       "handle": "justinsuntron",
