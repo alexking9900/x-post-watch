@@ -1,6 +1,6 @@
 ========== 2026-12-31  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 6 条
-生成：2026-12-31T00:25:27.479Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 14 条
+生成：2026-12-31T13:47:37.870Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 01:36  @elonmusk  id=2138328384832942308 ----------------------------
 Tesla owners are the happiest ❤️
 
@@ -34,3 +34,55 @@ Yeah
 
 [引用 @The Rabbit Hole] The New York Times is captured by the Woke Mind Virus
 [链接] https://x.com/elonmusk/status/2138387477874213348
+
+--- 09:01  @elonmusk  id=2138440381725319215 ----------------------------
+The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better.
+
+Makes sense to call it Grok 5.
+
+We have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.
+[链接] https://x.com/elonmusk/status/2138440381725319215
+
+--- 11:22  @elonmusk  id=2138475914967330927 ----------------------------
+Most people still don’t realize that Grok @Bot can both save and earn you money.
+
+A friend of mine had Bot call him to cancel a gym membership to see what it was like and Bot was relentless 😂
+
+[引用 @WARREN] Everyone shares what they use @GrokBot for. Here's mine. My mom paid $64.99/mo for Frontier Fiber 500. I pay $19.99 for the same plan 5 min away. Grok Bot found a $25 add-on she didn't need, got her OK, and called Frontier retention. 28 minutes later: $19.99/mo. $540/yr saved. While I was at the gym!
+[链接] https://x.com/elonmusk/status/2138475914967330927
+
+--- 11:43  @elonmusk  id=2138481029321310304 ----------------------------
+Cybercab is a gamechanger
+
+[引用 @The All-In Podcast] All-In's 2026 Bestie Awards On the year's final episode, The Besties cover the best, worst, and most shocking of 2026. (0:00) Friedberg's objection (2:44) US bombs Cuba (8:18) Biggest Winner: Business (10:56) Biggest Loser: Business (15:35) Biggest Surprise: Business (20:30) Biggest Winner: Politics (24:36) Biggest Loser: Politics (28:04) Biggest Surprise: Politics (31:45) Biggest Breakthrough (46:30) Best CEO (Not Named Elon Musk) (49:33) Best New Tech (55:19) Biggest Flash in the Pan (1:04:22)
+[链接] https://x.com/elonmusk/status/2138481029321310304
+
+--- 13:19  @justinsuntron  id=2138505342875320712 -----------------------
+Passkeys and post-quantum security on TRON.
+
+[引用 @TRON DAO] In @NOWPayments_io’s 2026 Crypto Industry Report, @thesamreynolds, Research Lead at TRON DAO, explores how passkeys, post-quantum security testing, and emerging token standards are advancing payment infrastructure on TRON. Read the full perspective 👇 https://report.nowpayments.io/partners/tron/
+[链接] https://x.com/justinsuntron/status/2138505342875320712
+
+--- 14:21  @justinsuntron  id=2138520779314631071 -----------------------
+Big 2026 for #JustinSunPrize. Looking forward to even more milestones in 2027.
+
+[引用 @The Justin Sun Prize] Every milestone deserves to be remembered. ✍️ From the launch of the #JustinSunPrize and its onchain prize pool to the MathDB pilot and an independently verified Lean formalization of the Riemann Hypothesis proof. The exploration continues.
+[链接] https://x.com/justinsuntron/status/2138520779314631071
+
+--- 14:32  @elonmusk  id=2138523654501683429 ----------------------------
+It’s that good
+
+[引用 @DJ] My Grok Bots began looking into a network issue that’s been plaguing my home for years. After running some tests, my Bot discovered it was packet loss originating from a bad Fios ONT box outside our house. The Bot called Verizon, relayed and escalated the issue, then booked the appointment. Today, the tech arrived and replaced the box, for free. We finally have stable internet after years of dealing with varying degrees of human troubleshooting! Thanks Grok Bot!
+[链接] https://x.com/elonmusk/status/2138523654501683429
+
+--- 14:51  @justinsuntron  id=2138528530237706577 -----------------------
+勤奋只是 AI 时代取得成功的一个充分不必要条件而已，其他条件还包括对于 AI 认知的深刻洞察与提前布局、对于公司战略毫无保留的快速执行，以及一点小小的运气
+
+[引用 @能活哥] 不得不说，孙哥是真的拼。 有幸曾在 Huobi 新加坡 Office 工作过，那时候他基本每天中午 12 点到公司，一直工作到凌晨 1 点，几乎全年无休。 不懂就问，币圈多少亿万富翁赚完一波就开始豪宅、游艇、美女相伴，享受人生了？ 到了孙哥这个财富量级，还能保持如此高强度的工作节奏，常年奋战在行业一线。无论外界如何评价他，单论勤奋、精力和事业心，确实值得佩服。@justinsuntron @trondao @KuiGas
+[链接] https://x.com/justinsuntron/status/2138528530237706577
+
+--- 18:46  @justinsuntron  id=2138587699913380016 -----------------------
+PT-sUSDD/USDT is live on @Morpho with @gauntlet_xyz.
+
+[引用 @DecentralizedUSD] 🔥 DeFi strategies just got another upgrade! The PT-sUSDD/USDT market is now live on @Morpho, supported by Gauntlet @gauntlet_xyz. ✨ Key Benefits: 📌 PT-sUSDD is the principal token of sUSDD on Pendle, with a current APY of 8.41%. Users can purchase PT-sUSDD on Pendle to lock in fixed yields, then deposit it into Morpho as collateral to borrow USDT at the current low-cost variable interest rate, combining fixed yields with liquidity. 📌 The market supports PT-sUSDD looping strategies (PT Looping
+[链接] https://x.com/justinsuntron/status/2138587699913380016

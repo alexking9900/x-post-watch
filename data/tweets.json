@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-31T00:25:27.476Z",
+  "updatedAt": "2026-12-31T13:47:37.867Z",
   "meta": {
-    "lastRun": "2026-12-31T00:25:27.476Z",
-    "addedThisRun": 2,
-    "totalTweets": 426,
+    "lastRun": "2026-12-31T13:47:37.867Z",
+    "addedThisRun": 8,
+    "totalTweets": 434,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -23,75 +23,15 @@
       },
       {
         "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
+        "ok": true,
         "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:hub.slarker.me",
-        "ok": false,
-        "status": 502,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.net",
-        "ok": false,
-        "status": 410,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.poast.org",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "nitter:xcancel.com",
-        "ok": false,
-        "status": 451,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.privacydev.net",
-        "ok": false,
-        "status": 0,
-        "note": "ECONNREFUSED"
-      },
-      {
-        "name": "nitter:nitter.tiekoetter.com",
-        "ok": false,
-        "status": 403,
         "note": ""
       },
       {
         "name": "rsshub:hub.slarker.me",
         "ok": false,
-        "status": 502,
-        "note": ""
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
       },
       {
         "name": "rsshub:rsshub.bestblogs.dev",
@@ -108,9 +48,105 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 77
+    "runs": 78
   },
   "tweets": [
+    {
+      "id": "2138587699913380016",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138587699913380016",
+      "publishedAt": 1798714015000,
+      "text": "PT-sUSDD/USDT is live on @Morpho with @gauntlet_xyz.",
+      "quoteAuthor": "DecentralizedUSD",
+      "quoteText": "🔥 DeFi strategies just got another upgrade! The PT-sUSDD/USDT market is now live on @Morpho, supported by Gauntlet @gauntlet_xyz.\n\n✨ Key Benefits:\n\n📌 PT-sUSDD is the principal token of sUSDD on Pendle, with a current APY of 8.41%. Users can purchase PT-sUSDD on Pendle to lock in fixed yields, then deposit it into Morpho as collateral to borrow USDT at the current low-cost variable interest rate, combining fixed yields with liquidity.\n\n📌 The market supports PT-sUSDD looping strategies (PT Looping), allowing users to recursively purchase PT to amplify yield exposure and improve capital efficiency. Leveraged strategies carry interest rate fluctuation and liquidation risks, and are available for users to choose based on their own risk tolerance.\n\n🚀 The strategy is ready. Start your journey toward more efficient yield generation with USDD! 💚\n\n🔗 https://app.morpho.org/ethereum/variable/0x1922c630d3d33a7020de10dd3fdd66d811535da98b8420afe264cccf8af49de6/usdt-pt-susdd-25feb2027?utm_source=app.morpho.org&utm_medium=vault_exposure&utm_campaign=fixed-rate-cross-link",
+      "mediaCount": 0,
+      "firstSeenAt": 1798724824133
+    },
+    {
+      "id": "2138528530237706577",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138528530237706577",
+      "publishedAt": 1798699908000,
+      "text": "勤奋只是 AI 时代取得成功的一个充分不必要条件而已，其他条件还包括对于 AI 认知的深刻洞察与提前布局、对于公司战略毫无保留的快速执行，以及一点小小的运气",
+      "quoteAuthor": "能活哥",
+      "quoteText": "不得不说，孙哥是真的拼。\n\n有幸曾在 Huobi 新加坡 Office 工作过，那时候他基本每天中午 12 点到公司，一直工作到凌晨 1 点，几乎全年无休。\n\n不懂就问，币圈多少亿万富翁赚完一波就开始豪宅、游艇、美女相伴，享受人生了？\n\n到了孙哥这个财富量级，还能保持如此高强度的工作节奏，常年奋战在行业一线。无论外界如何评价他，单论勤奋、精力和事业心，确实值得佩服。@justinsuntron @trondao @KuiGas",
+      "mediaCount": 0,
+      "firstSeenAt": 1798724824133
+    },
+    {
+      "id": "2138523654501683429",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138523654501683429",
+      "publishedAt": 1798698745000,
+      "text": "It’s that good",
+      "quoteAuthor": "DJ",
+      "quoteText": "My Grok Bots began looking into a network issue that’s been plaguing my home for years. After running some tests, my Bot discovered it was packet loss originating from a bad Fios ONT box outside our house. The Bot called Verizon, relayed and escalated the issue, then booked the appointment. Today, the tech arrived and replaced the box, for free.\n\nWe finally have stable internet after years of dealing with varying degrees of human troubleshooting!\n\nThanks Grok Bot!",
+      "mediaCount": 0,
+      "firstSeenAt": 1798724856365
+    },
+    {
+      "id": "2138520779314631071",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138520779314631071",
+      "publishedAt": 1798698060000,
+      "text": "Big 2026 for #JustinSunPrize. Looking forward to even more milestones in 2027.",
+      "quoteAuthor": "The Justin Sun Prize",
+      "quoteText": "Every milestone deserves to be remembered. ✍️\n\nFrom the launch of the #JustinSunPrize and its onchain prize pool to the MathDB pilot and an independently verified Lean formalization of the Riemann Hypothesis proof.\n\nThe exploration continues.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798724824133
+    },
+    {
+      "id": "2138505342875320712",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138505342875320712",
+      "publishedAt": 1798694379000,
+      "text": "Passkeys and post-quantum security on TRON.",
+      "quoteAuthor": "TRON DAO",
+      "quoteText": "In @NOWPayments_io’s 2026 Crypto Industry Report, @thesamreynolds, Research Lead at TRON DAO, explores how passkeys, post-quantum security testing, and emerging token standards are advancing payment infrastructure on TRON.\n\nRead the full perspective 👇\nhttps://report.nowpayments.io/partners/tron/",
+      "mediaCount": 0,
+      "firstSeenAt": 1798724824133
+    },
+    {
+      "id": "2138481029321310304",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138481029321310304",
+      "publishedAt": 1798688583000,
+      "text": "Cybercab is a gamechanger",
+      "quoteAuthor": "The All-In Podcast",
+      "quoteText": "All-In's 2026 Bestie Awards\n\nOn the year's final episode, The Besties cover the best, worst, and most shocking of 2026.\n\n(0:00) Friedberg's objection\n\n(2:44) US bombs Cuba\n\n(8:18) Biggest Winner: Business\n\n(10:56) Biggest Loser: Business\n\n(15:35) Biggest Surprise: Business\n\n(20:30) Biggest Winner: Politics\n\n(24:36) Biggest Loser: Politics\n\n(28:04) Biggest Surprise: Politics\n\n(31:45) Biggest Breakthrough\n\n(46:30) Best CEO (Not Named Elon Musk)\n\n(49:33) Best New Tech\n\n(55:19) Biggest Flash in the Pan\n\n(1:04:22) Best Turnaround\n\n(1:09:16) Best Meme\n\n(1:12:31) Favorite Media",
+      "mediaCount": 0,
+      "firstSeenAt": 1798724856365
+    },
+    {
+      "id": "2138475914967330927",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138475914967330927",
+      "publishedAt": 1798687363000,
+      "text": "Most people still don’t realize that Grok @Bot can both save and earn you money.\n\nA friend of mine had Bot call him to cancel a gym membership to see what it was like and Bot was relentless 😂",
+      "quoteAuthor": "WARREN",
+      "quoteText": "Everyone shares what they use @GrokBot for. Here's mine.\n\nMy mom paid $64.99/mo for Frontier Fiber 500. I pay $19.99 for the same plan 5 min away.\n\nGrok Bot found a $25 add-on she didn't need, got her OK, and called Frontier retention.\n\n28 minutes later: $19.99/mo. $540/yr saved.\n\nWhile I was at the gym!",
+      "mediaCount": 0,
+      "firstSeenAt": 1798724856365
+    },
+    {
+      "id": "2138440381725319215",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138440381725319215",
+      "publishedAt": 1798678891000,
+      "text": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better.\n\nMakes sense to call it Grok 5.\n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1798724856365
+    },
     {
       "id": "2138387477874213348",
       "handle": "elonmusk",
