@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-30T19:39:47.994Z",
+  "updatedAt": "2026-12-31T00:25:27.476Z",
   "meta": {
-    "lastRun": "2026-12-30T19:39:47.995Z",
-    "addedThisRun": 4,
-    "totalTweets": 424,
+    "lastRun": "2026-12-31T00:25:27.476Z",
+    "addedThisRun": 2,
+    "totalTweets": 426,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -29,15 +29,69 @@
       },
       {
         "name": "rsshub:rsshub.rssforever.com",
-        "ok": true,
+        "ok": false,
         "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.liumingye.cn",
+        "ok": false,
+        "status": 403,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.app",
+        "ok": false,
+        "status": 404,
+        "note": ""
+      },
+      {
+        "name": "rsshub-retry:hub.slarker.me",
+        "ok": false,
+        "status": 502,
+        "note": ""
+      },
+      {
+        "name": "rsshub-retry:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "nitter:nitter.net",
+        "ok": false,
+        "status": 410,
+        "note": ""
+      },
+      {
+        "name": "nitter:nitter.poast.org",
+        "ok": false,
+        "status": 0,
+        "note": "ENOTFOUND"
+      },
+      {
+        "name": "nitter:xcancel.com",
+        "ok": false,
+        "status": 451,
+        "note": ""
+      },
+      {
+        "name": "nitter:nitter.privacydev.net",
+        "ok": false,
+        "status": 0,
+        "note": "ECONNREFUSED"
+      },
+      {
+        "name": "nitter:nitter.tiekoetter.com",
+        "ok": false,
+        "status": 403,
         "note": ""
       },
       {
         "name": "rsshub:hub.slarker.me",
         "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
+        "status": 502,
+        "note": ""
       },
       {
         "name": "rsshub:rsshub.bestblogs.dev",
@@ -54,9 +108,33 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 76
+    "runs": 77
   },
   "tweets": [
+    {
+      "id": "2138387477874213348",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138387477874213348",
+      "publishedAt": 1798666278000,
+      "text": "💯",
+      "quoteAuthor": "The Rabbit Hole",
+      "quoteText": "The New York Times is captured by the Woke Mind Virus",
+      "mediaCount": 0,
+      "firstSeenAt": 1798676725974
+    },
+    {
+      "id": "2138377405211246993",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138377405211246993",
+      "publishedAt": 1798663877000,
+      "text": "Yeah",
+      "quoteAuthor": "S.E. Robinson, Jr.",
+      "quoteText": "Elon just set the New York Times story straight.\n\nThe story the Times told framed it as if some secret copying of code was taking place and SpaceX suddenly shut it down. The size Time mentioned of the Anthropic coding examples made the whole thing irrelevant compared to the scale of Grok's training.\n\nBut something was shut down and Elon was the one who made that call.\n\nHe briefly cut off Anthropic at SpaceX and Tesla, over \"tainted data\". But the real issue was over who owns the data.\n\nElon says, and I would say all agree, that using AI tools from Anthropic, OpenAI or Google can't give those companies ownership of SpaceX or Tesla data, any more than using engineering software gives that software company your IP.\n\nAs AI touches more and more data, he says a rule like that would leave no one able to use anything, which is 100% true.\n\nThe issue with Anthropic is already resolved and he restored access within a few days. That's it. No secret copying of code.\n\nWant to know what the real story is? Elon said Tesla signed a long-term usage agreement with Anthropic last week! Can't wait for the details on this one",
+      "mediaCount": 0,
+      "firstSeenAt": 1798676725974
+    },
     {
       "id": "2138338241606565984",
       "handle": "elonmusk",
