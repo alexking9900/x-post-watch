@@ -1,5 +1,5 @@
 ========== 2026-12-31  X 帖子归档（中文翻译版）==========
-账号：孙宇晨 @justinsuntron、埃隆·马斯克 @elonmusk　共 4 条
+账号：孙宇晨 @justinsuntron、埃隆·马斯克 @elonmusk　共 6 条
 说明：英文原文取自 GitHub 中继（Actions 在境外采集）；中文由本机本地模型翻译，机器译文仅供快速阅读
 
 --- 01:36  埃隆·马斯克 @elonmusk  id=2138328384832942308 ---
@@ -24,3 +24,15 @@
 【中文】[object Object]
 【引用 @Brad Gerstner】70 million open. 15 million claimed!  A new birthright forevermore where every American is a shareholder.  America’s 250th bday 2026 - Capitalism 2.0.  🇺🇸🚀📈
 【链接】https://x.com/elonmusk/status/2138338241606565984
+
+--- 04:51  埃隆·马斯克 @elonmusk  id=2138377405211246993 ---
+【原文】Yeah
+【中文】[object Object]
+【引用 @S.E. Robinson, Jr.】Elon just set the New York Times story straight. The story the Times told framed it as if some secret copying of code was taking place and SpaceX suddenly shut it down. The size Time mentioned of the Anthropic coding examples made the whole thing irrelevant compared to the scale of Grok's training. But something was shut down and Elon was the one who made that call. He briefly cut off Anthropic at SpaceX and Tesla, over "tainted data". But the real issue was over who owns the data. Elon says, an
+【链接】https://x.com/elonmusk/status/2138377405211246993
+
+--- 05:31  埃隆·马斯克 @elonmusk  id=2138387477874213348 ---
+【原文】💯
+【中文】[object Object]
+【引用 @The Rabbit Hole】The New York Times is captured by the Woke Mind Virus
+【链接】https://x.com/elonmusk/status/2138387477874213348
