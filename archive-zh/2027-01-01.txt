@@ -1,5 +1,5 @@
 ========== 2027-01-01  X 帖子归档（中文翻译版）==========
-账号：孙宇晨 @justinsuntron、埃隆·马斯克 @elonmusk　共 5 条
+账号：孙宇晨 @justinsuntron、埃隆·马斯克 @elonmusk　共 13 条
 说明：英文原文取自 GitHub 中继（Actions 在境外采集）；中文由本机本地模型翻译，机器译文仅供快速阅读
 
 --- 04:56  埃隆·马斯克 @elonmusk  id=2138741044728733747 ---
@@ -38,3 +38,100 @@ Community feedback and additions are most welcome.
 【中文】[object Object]
 【引用 @Ethan Reid】Grok 5 swarm shotted racing through all of SF. go check out your SF home @SpaceXSI
 【链接】https://x.com/elonmusk/status/2138791546082505005
+
+--- 08:56  埃隆·马斯克 @elonmusk  id=2138801526424707371 ---
+【原文】Exactly
+【中文】[object Object]
+【引用 @Dylan Patel】People keep saying Grok 5 is distilled from Anthropic It very clearly isn't It scores very different in different domains on GDPx Vibes are also different using it The failure mode analysis we did, shows different intelligences failing in very different ways
+【链接】https://x.com/elonmusk/status/2138801526424707371
+
+--- 15:24  埃隆·马斯克 @elonmusk  id=2138899035448611061 ---
+【原文】Happy 2027. This year will be a banger!
+【中文】[object Object]
+【链接】https://x.com/elonmusk/status/2138899035448611061
+
+--- 16:30  孙宇晨 @justinsuntron  id=2138915810945216809 ---
+【原文】Post-quantum security roadmap from @HTX_Global.
+【中文】[object Object]
+【引用 @HTX】🛡️ HTX Unveils Post-Quantum Security Roadmap Your asset security is our top priority. As quantum computing evolves, we're taking proactive steps to stay ahead of future security challenges. Our roadmap outlines phased security upgrades across four key areas: 🔹Phased migration of Bitcoin cold wallets 🔹Post-quantum signature verification 🔹Gradual integration with public blockchains 🔹Upgrades to platform communications and cryptographic protocols For now, there's no need to transfer your asset
+【链接】https://x.com/justinsuntron/status/2138915810945216809
+
+--- 18:30  孙宇晨 @justinsuntron  id=2138945830438457680 ---
+【原文】How winning teams claim and split an award. #JustinSunPrize
+【中文】[object Object]
+【引用 @The Justin Sun Prize】When a team wins a Justin Sun Prize award, who claims it? Teams name an authorized representative and lawful payee. Leads or PR submitters cannot automatically claim for the team—co-recipients submit a signed written split. FAQ Q14: https://www.hejustinsun.com/prize/faq
+【链接】https://x.com/justinsuntron/status/2138945830438457680
+
+--- 18:31  孙宇晨 @justinsuntron  id=2138946327522214270 ---
+【原文】【波场官方】2027 开年重磅：全新服务 JustGas 正式上线！
+
+官方网址：http://justgas.io
+
+在波场上转一笔 USDT，直接烧 TRX 大约要 6.5 个，在 JustGas 买能量只要 1.3 个，省 80%！
+
+能量单价从 36 sun 直降到 20 sun。不用质押，买完就能用，18 亿多能量，敞开供应。
+
+这是波场新年的第一项惠民服务。走过路过，不要错过。
+
+转 USDT，先上 JustGas。
+【中文】【波场官方】2027 开年重磅：全新服务 JustGas 正式上线！
+
+官方网址：http://justgas.io
+
+在波场上转一笔 USDT，直接烧 TRX 大约要 6.5 个，在 JustGas 买能量只要 1.3 个，省 80%！
+
+能量单价从 36 sun 直降到 20 sun。不用质押，买完就能用，18 亿多能量，敞开供应。
+
+这是波场新年的第一项惠民服务。走过路过，不要错过。
+
+转 USDT，先上 JustGas。
+【媒体】1 个
+【链接】https://x.com/justinsuntron/status/2138946327522214270
+
+--- 18:34  孙宇晨 @justinsuntron  id=2138946839588327797 ---
+【原文】Official from TRON:  JustGas is live.
+
+Our first big launch of 2027 makes sending USDT on TRON a lot cheaper.
+
+Burning TRX costs about 6.5 TRX a transfer. With JustGas it's about 1.3.
+
+That's 80% less.
+
+We just cut the energy price from 36 sun to 20.
+
+No staking, no waiting, and over 1.8 billion energy ready to go.
+
+Need gas? Just Gas.
+
+Official site:  http://justgas.io
+【中文】[object Object]
+【媒体】1 个
+【链接】https://x.com/justinsuntron/status/2138946839588327797
+
+--- 22:01  孙宇晨 @justinsuntron  id=2138999076456661439 ---
+【原文】纳斯达克上市公司 Tron Inc. 的股票代币 TRONt，现在可以在 http://SUN.io 上交易了。@TRON_INC
+
+这是 Tron Inc. 的一小步，却是整个波场区块链的一大步。
+
+接下来，越来越多的美股代币化现货将陆续登陆 http://SUN.io，请大家多多关注。
+
+合约：TCz9xAap1MC63SAj2CGcsGMxdevi6JTnzi
+【中文】纳斯达克上市公司 Tron Inc. 的股票代币 TRONt，现在可以在 http://SUN.io 上交易了。@TRON_INC
+
+这是 Tron Inc. 的一小步，却是整个波场区块链的一大步。
+
+接下来，越来越多的美股代币化现货将陆续登陆 http://SUN.io，请大家多多关注。
+
+合约：TCz9xAap1MC63SAj2CGcsGMxdevi6JTnzi
+【媒体】1 个
+【链接】https://x.com/justinsuntron/status/2138999076456661439
+
+--- 22:05  孙宇晨 @justinsuntron  id=2139000046301721075 ---
+【原文】TRONt, the tokenized stock of Nasdaq-listed Tron Inc. @TRON_INC , is now trading on https://SUN.io.
+
+One small step for Tron Inc., one giant leap for the TRON blockchain.
+
+More tokenized U.S. stocks are on the way to https://SUN.io. Stay tuned.
+【中文】[object Object]
+【媒体】1 个
+【链接】https://x.com/justinsuntron/status/2139000046301721075
