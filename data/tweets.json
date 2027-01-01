@@ -3,50 +3,20 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2027-01-01T13:46:13.377Z",
+  "updatedAt": "2027-01-01T19:31:30.691Z",
   "meta": {
-    "lastRun": "2027-01-01T13:46:13.377Z",
+    "lastRun": "2027-01-01T19:31:30.691Z",
     "addedThisRun": 6,
-    "totalTweets": 447,
+    "totalTweets": 453,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
         "ok": true,
         "status": 0,
         "note": ""
@@ -54,9 +24,81 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 81
+    "runs": 82
   },
   "tweets": [
+    {
+      "id": "2139067487882977765",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139067487882977765",
+      "publishedAt": 1798828405000,
+      "text": "Graphics from first principles",
+      "quoteAuthor": "JUMPERZ",
+      "quoteText": "do you guys realise grok 5 literally made all of this without even touching blender..\n\nit casually wrote its own 3d engine from scratch for each scene and everything runs in real time in your browser using webgpu..\n\nlike look even the way the manta rays swim is based on how they move in real life and the fish actually react to them passing by lol\n\nthe fact that we’re getting this level of detail from code alone is genuinely insane to me..",
+      "mediaCount": 0,
+      "firstSeenAt": 1798831889189
+    },
+    {
+      "id": "2139066448525865413",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139066448525865413",
+      "publishedAt": 1798828157000,
+      "text": "All super intelligence companies are experiencing the same curve",
+      "quoteAuthor": "Andrew Carr 🤸",
+      "quoteText": "This may be the most impressive figure of the bunch.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798831889189
+    },
+    {
+      "id": "2139038028416823437",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139038028416823437",
+      "publishedAt": 1798821382000,
+      "text": "This is the way",
+      "quoteAuthor": "Alex Finn",
+      "quoteText": "How to get WAY more out of Grok 5:\n\nSend it videos of things that inspire you before you build. It appears Grok 5's vision is amazing\n\nI wanted it to build a Matrix game. So I sent it a trailer of the movie and it recreated it perfectly. 0 slop\n\nI wanted it to make a Blade Runner simulator, so I sent it the link of a tweet with a similar demo in it. Recreated perfectly\n\nThe vision appears to be the best yet with an AI model. Sending it videos of UI, trailers, or really anything seems to completely take ALL slop out of the output\n\nBefore you get access make sure you bookmark all tweets you see with amazing videos in it\n\nIncredible achievement by SpaceXSI",
+      "mediaCount": 0,
+      "firstSeenAt": 1798831889189
+    },
+    {
+      "id": "2139037877510250866",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139037877510250866",
+      "publishedAt": 1798821346000,
+      "text": "Grok 5",
+      "quoteAuthor": "Max Blade",
+      "quoteText": "Grok 5 built this entire game in a couple hours.\n\nlive on stream.\n\nzero game engine, in the browser, people in chat were getting over 300 fps on discrete graphics cards.\n\ni have no words 🤯",
+      "mediaCount": 0,
+      "firstSeenAt": 1798831889189
+    },
+    {
+      "id": "2139000046301721075",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2139000046301721075",
+      "publishedAt": 1798812326000,
+      "text": "TRONt, the tokenized stock of Nasdaq-listed Tron Inc. @TRON_INC , is now trading on https://SUN.io.\n\nOne small step for Tron Inc., one giant leap for the TRON blockchain.\n\nMore tokenized U.S. stocks are on the way to https://SUN.io. Stay tuned.",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1798831887635
+    },
+    {
+      "id": "2138999076456661439",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138999076456661439",
+      "publishedAt": 1798812095000,
+      "text": "纳斯达克上市公司 Tron Inc. 的股票代币 TRONt，现在可以在 http://SUN.io 上交易了。@TRON_INC\n\n这是 Tron Inc. 的一小步，却是整个波场区块链的一大步。\n\n接下来，越来越多的美股代币化现货将陆续登陆 http://SUN.io，请大家多多关注。\n\n合约：TCz9xAap1MC63SAj2CGcsGMxdevi6JTnzi",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1798831887635
+    },
     {
       "id": "2138946839588327797",
       "handle": "justinsuntron",
