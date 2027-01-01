@@ -1,0 +1,27 @@
+========== 2027-01-02  X 帖子归档（中文翻译版）==========
+账号：孙宇晨 @justinsuntron、埃隆·马斯克 @elonmusk　共 4 条
+说明：英文原文取自 GitHub 中继（Actions 在境外采集）；中文由本机本地模型翻译，机器译文仅供快速阅读
+
+--- 00:35  埃隆·马斯克 @elonmusk  id=2139037877510250866 ---
+【原文】Grok 5
+【中文】[object Object]
+【引用 @Max Blade】Grok 5 built this entire game in a couple hours. live on stream. zero game engine, in the browser, people in chat were getting over 300 fps on discrete graphics cards. i have no words 🤯
+【链接】https://x.com/elonmusk/status/2139037877510250866
+
+--- 00:36  埃隆·马斯克 @elonmusk  id=2139038028416823437 ---
+【原文】This is the way
+【中文】[object Object]
+【引用 @Alex Finn】How to get WAY more out of Grok 5: Send it videos of things that inspire you before you build. It appears Grok 5's vision is amazing I wanted it to build a Matrix game. So I sent it a trailer of the movie and it recreated it perfectly. 0 slop I wanted it to make a Blade Runner simulator, so I sent it the link of a tweet with a similar demo in it. Recreated perfectly The vision appears to be the best yet with an AI model. Sending it videos of UI, trailers, or really anything seems to completely t
+【链接】https://x.com/elonmusk/status/2139038028416823437
+
+--- 02:29  埃隆·马斯克 @elonmusk  id=2139066448525865413 ---
+【原文】All super intelligence companies are experiencing the same curve
+【中文】[object Object]
+【引用 @Andrew Carr 🤸】This may be the most impressive figure of the bunch.
+【链接】https://x.com/elonmusk/status/2139066448525865413
+
+--- 02:33  埃隆·马斯克 @elonmusk  id=2139067487882977765 ---
+【原文】Graphics from first principles
+【中文】[object Object]
+【引用 @JUMPERZ】do you guys realise grok 5 literally made all of this without even touching blender.. it casually wrote its own 3d engine from scratch for each scene and everything runs in real time in your browser using webgpu.. like look even the way the manta rays swim is based on how they move in real life and the fish actually react to them passing by lol the fact that we’re getting this level of detail from code alone is genuinely insane to me..
+【链接】https://x.com/elonmusk/status/2139067487882977765
