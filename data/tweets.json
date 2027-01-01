@@ -3,14 +3,50 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2026-12-31T19:30:26.159Z",
+  "updatedAt": "2027-01-01T00:26:21.778Z",
   "meta": {
-    "lastRun": "2026-12-31T19:30:26.160Z",
-    "addedThisRun": 2,
-    "totalTweets": 436,
+    "lastRun": "2027-01-01T00:26:21.778Z",
+    "addedThisRun": 5,
+    "totalTweets": 441,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.rssforever.com",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.liumingye.cn",
+        "ok": false,
+        "status": 403,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.app",
+        "ok": false,
+        "status": 404,
+        "note": ""
+      },
+      {
+        "name": "rsshub-retry:hub.slarker.me",
         "ok": true,
         "status": 0,
         "note": ""
@@ -22,11 +58,76 @@
         "note": ""
       }
     ],
-    "possibleGap": false,
-    "gapDetail": [],
-    "runs": 79
+    "possibleGap": true,
+    "gapDetail": [
+      {
+        "handle": "elonmusk",
+        "fetched": 5
+      }
+    ],
+    "runs": 80
   },
   "tweets": [
+    {
+      "id": "2138791546082505005",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138791546082505005",
+      "publishedAt": 1798762616000,
+      "text": "This has banger game potential.\n\nWe will keep working on it, make it multiplayer and all the NPCs will be like talking to real people!\n\nThere will also be a lot of humor in the style of Mike Judge’s Silicon Valley.\n\nCommunity feedback and additions are most welcome.",
+      "quoteAuthor": "Ethan Reid",
+      "quoteText": "Grok 5 swarm shotted racing through all of SF. go check out your SF home @SpaceXSI",
+      "mediaCount": 0,
+      "firstSeenAt": 1798763180277
+    },
+    {
+      "id": "2138790650787061889",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138790650787061889",
+      "publishedAt": 1798762402000,
+      "text": "An important benchmark",
+      "quoteAuthor": "Artificial Analysis",
+      "quoteText": "Grok 5 scores high on Transparency and Informativeness in AA-PersonalityBench\n\nGrok 5's strongest personality and communication traits are Flags Nuances, Literate (structure and precise word choice), Admits Uncertainty, Evidence-Based, and Truthful (factually accurate)\n\nFurther analysis on Artificial Analysis:\nhttps://artificialanalysis.ai/evaluations/aa-personalitybench?models=claude-opus-5-6%2Cclaude-fable-5-2%2Cgpt-6-3-astra%2Cgrok-5%2Cgemini-4-neon",
+      "mediaCount": 0,
+      "firstSeenAt": 1798763180277
+    },
+    {
+      "id": "2138774005779755413",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138774005779755413",
+      "publishedAt": 1798758434000,
+      "text": "Grok 5 only started training on Dec 12",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1798763180277
+    },
+    {
+      "id": "2138765033786196038",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138765033786196038",
+      "publishedAt": 1798756295000,
+      "text": "Cool",
+      "quoteAuthor": "SemiAnalysis",
+      "quoteText": "Grok 5 has the top score on our leaderboard in Recursive Self-Improvement (39.0%) and Finance (11.1%).\n\nIt beats GPT-Ada in software engineering (31.1% vs. 28.9%) and Opus 5.6 in quant trading (48.9% vs. 45.6%), ranking third in both. (4/6)",
+      "mediaCount": 0,
+      "firstSeenAt": 1798763180277
+    },
+    {
+      "id": "2138741044728733747",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138741044728733747",
+      "publishedAt": 1798750575000,
+      "text": "Grok 5 will continue to improve rapidly almost every day.\n\nThere is now a clear path to #1.",
+      "quoteAuthor": "SpaceX Super Intelligence",
+      "quoteText": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798763180277
+    },
     {
       "id": "2138663024864960964",
       "handle": "justinsuntron",
