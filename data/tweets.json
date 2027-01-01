@@ -3,12 +3,30 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2027-01-01T00:26:21.778Z",
+  "updatedAt": "2027-01-01T13:46:13.377Z",
   "meta": {
-    "lastRun": "2027-01-01T00:26:21.778Z",
-    "addedThisRun": 5,
-    "totalTweets": 441,
+    "lastRun": "2027-01-01T13:46:13.377Z",
+    "addedThisRun": 6,
+    "totalTweets": 447,
     "sources": [
+      {
+        "name": "rsshub:hub.slarker.me",
+        "ok": false,
+        "status": 0,
+        "note": "The operation was aborted due to timeout"
+      },
+      {
+        "name": "rsshub:rsshub.bestblogs.dev",
+        "ok": false,
+        "status": 503,
+        "note": ""
+      },
+      {
+        "name": "rsshub:rsshub.ktachibana.party",
+        "ok": true,
+        "status": 0,
+        "note": ""
+      },
       {
         "name": "rsshub:hub.slarker.me",
         "ok": false,
@@ -29,45 +47,88 @@
       },
       {
         "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:hub.slarker.me",
-        "ok": true,
-        "status": 0,
-        "note": ""
-      },
-      {
-        "name": "rsshub:hub.slarker.me",
         "ok": true,
         "status": 0,
         "note": ""
       }
     ],
-    "possibleGap": true,
-    "gapDetail": [
-      {
-        "handle": "elonmusk",
-        "fetched": 5
-      }
-    ],
-    "runs": 80
+    "possibleGap": false,
+    "gapDetail": [],
+    "runs": 81
   },
   "tweets": [
+    {
+      "id": "2138946839588327797",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138946839588327797",
+      "publishedAt": 1798799640000,
+      "text": "Official from TRON:  JustGas is live.\n\nOur first big launch of 2027 makes sending USDT on TRON a lot cheaper.\n\nBurning TRX costs about 6.5 TRX a transfer. With JustGas it's about 1.3.\n\nThat's 80% less.\n\nWe just cut the energy price from 36 sun to 20.\n\nNo staking, no waiting, and over 1.8 billion energy ready to go.\n\nNeed gas? Just Gas.\n\nOfficial site:  http://justgas.io",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1798811109303
+    },
+    {
+      "id": "2138946327522214270",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138946327522214270",
+      "publishedAt": 1798799518000,
+      "text": "【波场官方】2027 开年重磅：全新服务 JustGas 正式上线！\n\n官方网址：http://justgas.io\n\n在波场上转一笔 USDT，直接烧 TRX 大约要 6.5 个，在 JustGas 买能量只要 1.3 个，省 80%！\n\n能量单价从 36 sun 直降到 20 sun。不用质押，买完就能用，18 亿多能量，敞开供应。\n\n这是波场新年的第一项惠民服务。走过路过，不要错过。\n\n转 USDT，先上 JustGas。",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1798811109303
+    },
+    {
+      "id": "2138945830438457680",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138945830438457680",
+      "publishedAt": 1798799400000,
+      "text": "How winning teams claim and split an award. #JustinSunPrize",
+      "quoteAuthor": "The Justin Sun Prize",
+      "quoteText": "When a team wins a Justin Sun Prize award, who claims it?\n\nTeams name an authorized representative and lawful payee. Leads or PR submitters cannot automatically claim for the team—co-recipients submit a signed written split.\n\nFAQ Q14: https://www.hejustinsun.com/prize/faq",
+      "mediaCount": 0,
+      "firstSeenAt": 1798811109303
+    },
+    {
+      "id": "2138915810945216809",
+      "handle": "justinsuntron",
+      "author": "H.E. Justin Sun 👨‍🚀 🌞",
+      "link": "https://x.com/justinsuntron/status/2138915810945216809",
+      "publishedAt": 1798792243000,
+      "text": "Post-quantum security roadmap from @HTX_Global.",
+      "quoteAuthor": "HTX",
+      "quoteText": "🛡️ HTX Unveils Post-Quantum Security Roadmap\n\nYour asset security is our top priority. As quantum computing evolves, we're taking proactive steps to stay ahead of future security challenges.\n\nOur roadmap outlines phased security upgrades across four key areas:\n🔹Phased migration of Bitcoin cold wallets\n🔹Post-quantum signature verification\n🔹Gradual integration with public blockchains\n🔹Upgrades to platform communications and cryptographic protocols\n\nFor now, there's no need to transfer your assets or change your deposit addresses. We simply recommend updating your HTX app to the latest version.\n\nFor your safety, please stay alert to “quantum upgrade” scams. Never send funds to addresses claiming to handle such upgrades, and never share your private keys or seed phrases with anyone.\n\nRead the full roadmap:\nhttps://www.htx.org.pl/en-us/support/25052936806064",
+      "mediaCount": 0,
+      "firstSeenAt": 1798811109303
+    },
+    {
+      "id": "2138899035448611061",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138899035448611061",
+      "publishedAt": 1798788243000,
+      "text": "Happy 2027. This year will be a banger!",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1798811171875
+    },
+    {
+      "id": "2138801526424707371",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2138801526424707371",
+      "publishedAt": 1798764995000,
+      "text": "Exactly",
+      "quoteAuthor": "Dylan Patel",
+      "quoteText": "People keep saying Grok 5 is distilled from Anthropic\nIt very clearly isn't\nIt scores very different in different domains on GDPx\nVibes are also different using it\nThe failure mode analysis we did, shows different intelligences failing in very different ways",
+      "mediaCount": 0,
+      "firstSeenAt": 1798811171875
+    },
     {
       "id": "2138791546082505005",
       "handle": "elonmusk",

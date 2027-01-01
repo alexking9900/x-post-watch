@@ -1,6 +1,6 @@
 ========== 2027-01-01  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 5 条
-生成：2027-01-01T00:26:21.781Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 11 条
+生成：2027-01-01T13:46:13.380Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 04:56  @elonmusk  id=2138741044728733747 ----------------------------
 Grok 5 will continue to improve rapidly almost every day.
 
@@ -36,3 +36,59 @@ Community feedback and additions are most welcome.
 
 [引用 @Ethan Reid] Grok 5 swarm shotted racing through all of SF. go check out your SF home @SpaceXSI
 [链接] https://x.com/elonmusk/status/2138791546082505005
+
+--- 08:56  @elonmusk  id=2138801526424707371 ----------------------------
+Exactly
+
+[引用 @Dylan Patel] People keep saying Grok 5 is distilled from Anthropic It very clearly isn't It scores very different in different domains on GDPx Vibes are also different using it The failure mode analysis we did, shows different intelligences failing in very different ways
+[链接] https://x.com/elonmusk/status/2138801526424707371
+
+--- 15:24  @elonmusk  id=2138899035448611061 ----------------------------
+Happy 2027. This year will be a banger!
+[链接] https://x.com/elonmusk/status/2138899035448611061
+
+--- 16:30  @justinsuntron  id=2138915810945216809 -----------------------
+Post-quantum security roadmap from @HTX_Global.
+
+[引用 @HTX] 🛡️ HTX Unveils Post-Quantum Security Roadmap Your asset security is our top priority. As quantum computing evolves, we're taking proactive steps to stay ahead of future security challenges. Our roadmap outlines phased security upgrades across four key areas: 🔹Phased migration of Bitcoin cold wallets 🔹Post-quantum signature verification 🔹Gradual integration with public blockchains 🔹Upgrades to platform communications and cryptographic protocols For now, there's no need to transfer your asset
+[链接] https://x.com/justinsuntron/status/2138915810945216809
+
+--- 18:30  @justinsuntron  id=2138945830438457680 -----------------------
+How winning teams claim and split an award. #JustinSunPrize
+
+[引用 @The Justin Sun Prize] When a team wins a Justin Sun Prize award, who claims it? Teams name an authorized representative and lawful payee. Leads or PR submitters cannot automatically claim for the team—co-recipients submit a signed written split. FAQ Q14: https://www.hejustinsun.com/prize/faq
+[链接] https://x.com/justinsuntron/status/2138945830438457680
+
+--- 18:31  @justinsuntron  id=2138946327522214270 -----------------------
+【波场官方】2027 开年重磅：全新服务 JustGas 正式上线！
+
+官方网址：http://justgas.io
+
+在波场上转一笔 USDT，直接烧 TRX 大约要 6.5 个，在 JustGas 买能量只要 1.3 个，省 80%！
+
+能量单价从 36 sun 直降到 20 sun。不用质押，买完就能用，18 亿多能量，敞开供应。
+
+这是波场新年的第一项惠民服务。走过路过，不要错过。
+
+转 USDT，先上 JustGas。
+[媒体] 1 个
+[链接] https://x.com/justinsuntron/status/2138946327522214270
+
+--- 18:34  @justinsuntron  id=2138946839588327797 -----------------------
+Official from TRON:  JustGas is live.
+
+Our first big launch of 2027 makes sending USDT on TRON a lot cheaper.
+
+Burning TRX costs about 6.5 TRX a transfer. With JustGas it's about 1.3.
+
+That's 80% less.
+
+We just cut the energy price from 36 sun to 20.
+
+No staking, no waiting, and over 1.8 billion energy ready to go.
+
+Need gas? Just Gas.
+
+Official site:  http://justgas.io
+[媒体] 1 个
+[链接] https://x.com/justinsuntron/status/2138946839588327797
