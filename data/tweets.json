@@ -3,11 +3,11 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2027-01-02T00:27:00.140Z",
+  "updatedAt": "2027-01-02T13:35:24.231Z",
   "meta": {
-    "lastRun": "2027-01-02T00:27:00.140Z",
-    "addedThisRun": 0,
-    "totalTweets": 453,
+    "lastRun": "2027-01-02T13:35:24.231Z",
+    "addedThisRun": 4,
+    "totalTweets": 457,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
@@ -23,68 +23,8 @@
       },
       {
         "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
+        "ok": true,
         "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub-retry:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.net",
-        "ok": false,
-        "status": 410,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.poast.org",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "nitter:xcancel.com",
-        "ok": false,
-        "status": 451,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.privacydev.net",
-        "ok": false,
-        "status": 0,
-        "note": "ECONNREFUSED"
-      },
-      {
-        "name": "nitter:nitter.tiekoetter.com",
-        "ok": false,
-        "status": 403,
         "note": ""
       },
       {
@@ -101,76 +41,64 @@
       },
       {
         "name": "rsshub:rsshub.ktachibana.party",
-        "ok": false,
+        "ok": true,
         "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.rssforever.com",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.liumingye.cn",
-        "ok": false,
-        "status": 403,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.app",
-        "ok": false,
-        "status": 404,
-        "note": ""
-      },
-      {
-        "name": "rsshub-retry:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub-retry:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.net",
-        "ok": false,
-        "status": 410,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.poast.org",
-        "ok": false,
-        "status": 0,
-        "note": "ENOTFOUND"
-      },
-      {
-        "name": "nitter:xcancel.com",
-        "ok": false,
-        "status": 451,
-        "note": ""
-      },
-      {
-        "name": "nitter:nitter.privacydev.net",
-        "ok": false,
-        "status": 0,
-        "note": "ECONNREFUSED"
-      },
-      {
-        "name": "nitter:nitter.tiekoetter.com",
-        "ok": false,
-        "status": 403,
         "note": ""
       }
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 83
+    "runs": 84
   },
   "tweets": [
+    {
+      "id": "2139349448174010729",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139349448174010729",
+      "publishedAt": 1798895630000,
+      "text": "We’re working on it",
+      "quoteAuthor": "GastonFasito",
+      "quoteText": "@elonmusk Elon, why don't you create a website where we can all upload Grok 5 games and play them?",
+      "mediaCount": 0,
+      "firstSeenAt": 1798896922731
+    },
+    {
+      "id": "2139349153503199602",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139349153503199602",
+      "publishedAt": 1798895560000,
+      "text": "High praise for Grok 5 from a tough judge",
+      "quoteAuthor": "jacob",
+      "quoteText": "Almost no one has shipped a model I’d actually call good besides Anthropic’s over the last couple years. Astra 6/6.3 and Neon had solid capabilities, but were not good models. Anthropic had plenty of misses too (Opus 5.6). Grok 5 is the first non-Anthropic model I’d put in the “actually good” category. GPT-4 was as well. Pretty elite set.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798896922731
+    },
+    {
+      "id": "2139348825852543401",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139348825852543401",
+      "publishedAt": 1798895481000,
+      "text": "Which means you can immediately turn anime into an interactive game",
+      "quoteAuthor": "lauren",
+      "quoteText": "everything is code",
+      "mediaCount": 0,
+      "firstSeenAt": 1798896922731
+    },
+    {
+      "id": "2139348006834999339",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139348006834999339",
+      "publishedAt": 1798895286000,
+      "text": "Cool",
+      "quoteAuthor": "Ryan Florence",
+      "quoteText": "I've heard and seen enough! Grok 5 is my new musician.\n\nGave Grok 5, Opus 5.6, and Astra (all top effort) the same prompt to compose an \"original, boundary-pushing song\" using the physics-modeling instrument library I've been creating.\n\n1 Grok\n2 Opus\n3 Astra\n\nPrompt in next post",
+      "mediaCount": 0,
+      "firstSeenAt": 1798896922731
+    },
     {
       "id": "2139067487882977765",
       "handle": "elonmusk",

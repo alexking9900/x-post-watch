@@ -1,6 +1,6 @@
 ========== 2027-01-02  X 帖子归档（中国时间 Asia/Shanghai）==========
-账号：@justinsuntron、@elonmusk　共 4 条
-生成：2027-01-01T19:31:30.697Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
+账号：@justinsuntron、@elonmusk　共 8 条
+生成：2027-01-02T13:35:24.235Z　（由 GitHub Actions 每小时采集，按帖子发布时间分天）
 --- 00:35  @elonmusk  id=2139037877510250866 ----------------------------
 Grok 5
 
@@ -24,3 +24,27 @@ Graphics from first principles
 
 [引用 @JUMPERZ] do you guys realise grok 5 literally made all of this without even touching blender.. it casually wrote its own 3d engine from scratch for each scene and everything runs in real time in your browser using webgpu.. like look even the way the manta rays swim is based on how they move in real life and the fish actually react to them passing by lol the fact that we’re getting this level of detail from code alone is genuinely insane to me..
 [链接] https://x.com/elonmusk/status/2139067487882977765
+
+--- 21:08  @elonmusk  id=2139348006834999339 ----------------------------
+Cool
+
+[引用 @Ryan Florence] I've heard and seen enough! Grok 5 is my new musician. Gave Grok 5, Opus 5.6, and Astra (all top effort) the same prompt to compose an "original, boundary-pushing song" using the physics-modeling instrument library I've been creating. 1 Grok 2 Opus 3 Astra Prompt in next post
+[链接] https://x.com/elonmusk/status/2139348006834999339
+
+--- 21:11  @elonmusk  id=2139348825852543401 ----------------------------
+Which means you can immediately turn anime into an interactive game
+
+[引用 @lauren] everything is code
+[链接] https://x.com/elonmusk/status/2139348825852543401
+
+--- 21:12  @elonmusk  id=2139349153503199602 ----------------------------
+High praise for Grok 5 from a tough judge
+
+[引用 @jacob] Almost no one has shipped a model I’d actually call good besides Anthropic’s over the last couple years. Astra 6/6.3 and Neon had solid capabilities, but were not good models. Anthropic had plenty of misses too (Opus 5.6). Grok 5 is the first non-Anthropic model I’d put in the “actually good” category. GPT-4 was as well. Pretty elite set.
+[链接] https://x.com/elonmusk/status/2139349153503199602
+
+--- 21:13  @elonmusk  id=2139349448174010729 ----------------------------
+We’re working on it
+
+[引用 @GastonFasito] @elonmusk Elon, why don't you create a website where we can all upload Grok 5 games and play them?
+[链接] https://x.com/elonmusk/status/2139349448174010729
