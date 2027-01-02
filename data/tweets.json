@@ -3,44 +3,20 @@
     "justinsuntron",
     "elonmusk"
   ],
-  "updatedAt": "2027-01-02T13:35:24.231Z",
+  "updatedAt": "2027-01-02T19:26:52.141Z",
   "meta": {
-    "lastRun": "2027-01-02T13:35:24.231Z",
+    "lastRun": "2027-01-02T19:26:52.141Z",
     "addedThisRun": 4,
-    "totalTweets": 457,
+    "totalTweets": 461,
     "sources": [
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
       },
       {
         "name": "rsshub:hub.slarker.me",
-        "ok": false,
-        "status": 0,
-        "note": "The operation was aborted due to timeout"
-      },
-      {
-        "name": "rsshub:rsshub.bestblogs.dev",
-        "ok": false,
-        "status": 503,
-        "note": ""
-      },
-      {
-        "name": "rsshub:rsshub.ktachibana.party",
         "ok": true,
         "status": 0,
         "note": ""
@@ -48,9 +24,57 @@
     ],
     "possibleGap": false,
     "gapDetail": [],
-    "runs": 84
+    "runs": 85
   },
   "tweets": [
+    {
+      "id": "2139415410613358733",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139415410613358733",
+      "publishedAt": 1798911356000,
+      "text": "Grok 5 game based on Asimov’s Foundation books",
+      "quoteAuthor": "geoff",
+      "quoteText": "Foundation by Isaac Asimov, all 48 chapters voiced and playable, made with Grok 5 on MAX. Guide a self-running galaxy of 180 sectors, project its future in a separate view and steer one shared galaxy in live co-op for up to six.\n\nhttps://labs.ghuntley.com/games/foundation/",
+      "mediaCount": 0,
+      "firstSeenAt": 1798918010640
+    },
+    {
+      "id": "2139414905128177666",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139414905128177666",
+      "publishedAt": 1798911236000,
+      "text": "Grok 5 take top position on RSI",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 1,
+      "firstSeenAt": 1798918010640
+    },
+    {
+      "id": "2139411754383716761",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139411754383716761",
+      "publishedAt": 1798910485000,
+      "text": "Sign up for the Grok Ultra plan if you want early access the beta",
+      "quoteAuthor": "",
+      "quoteText": "",
+      "mediaCount": 0,
+      "firstSeenAt": 1798918010640
+    },
+    {
+      "id": "2139410869876322421",
+      "handle": "elonmusk",
+      "author": "Elon Musk",
+      "link": "https://x.com/elonmusk/status/2139410869876322421",
+      "publishedAt": 1798910274000,
+      "text": "True",
+      "quoteAuthor": "Niki Georgiev",
+      "quoteText": "Grok 5 trails Opus 5.6 by 5 points on Artificial Analysis. On private tests built to be hard to train on, it leads by 4.1.\n\nBenchAudit only scores models on private, freshly refreshed evaluations. Grok 5 got 78.0, Opus 5.6 got 73.9 and GPT-6.3 Astra got 70.1.\n\nThe sample is still small, 11 private evals for Grok 5 against 44 for Opus. If the lead holds as more come in, I think the public leaderboards are underrating it.",
+      "mediaCount": 0,
+      "firstSeenAt": 1798918010640
+    },
     {
       "id": "2139349448174010729",
       "handle": "elonmusk",
